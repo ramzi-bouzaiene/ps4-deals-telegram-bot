@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T20:46:17.659Z",
+  "fetchedAt": "2026-11-29T01:54:16.603Z",
   "region": "FR",
   "deals": [
     {
@@ -340,19 +340,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/3023/PnqfxnHGmf9E826ECuEM9niQ.jpg"
     },
     {
-      "id": "EP0001-CUSA04294_00-WD2FULLGAME00000",
-      "title": "Watch Dogs®2",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 7.49,
-      "originalPrice": 49.99,
-      "currency": "EUR",
-      "discountPercentage": 85,
-      "url": "https://store.playstation.com/fr-fr/product/EP0001-CUSA04294_00-WD2FULLGAME00000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/0900/8027gzUNUKdpdqHy6s016ewt.jpg"
-    },
-    {
       "id": "EP0177-PPSA10873_00-APPLICATION00000",
       "title": "Persona 3 Reload PS4 et PS5",
       "platform": "PS4",
@@ -377,6 +364,19 @@
       "discountPercentage": 55,
       "url": "https://store.playstation.com/fr-fr/product/EP3969-PPSA01769_00-WOADELUXEEDITION",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202311/1608/5f5dadf7e5e2ad33d1ad76b8dbb178026d0bfb588a2aa9dc.png"
+    },
+    {
+      "id": "EP0001-CUSA04294_00-WD2FULLGAME00000",
+      "title": "Watch Dogs®2",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 7.49,
+      "originalPrice": 49.99,
+      "currency": "EUR",
+      "discountPercentage": 85,
+      "url": "https://store.playstation.com/fr-fr/product/EP0001-CUSA04294_00-WD2FULLGAME00000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/0900/8027gzUNUKdpdqHy6s016ewt.jpg"
     },
     {
       "id": "EP0001-CUSA05625_00-GAMEACEMPIRE0000",
@@ -470,17 +470,17 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202304/1016/66eb1ad90edf540651444d04f0476a463a80a81ba0b46ea0.png"
     },
     {
-      "id": "EP0001-PPSA07231_00-EDITIONSTANDARD0",
-      "title": "Assassin's Creed® Mirage",
+      "id": "EP0006-CUSA19515_00-METR000000000000",
+      "title": "Mass Effect™ Édition Légendaire",
       "platform": "PS4",
       "store": "PlayStation Store",
       "region": "FR",
-      "currentPrice": 14.99,
-      "originalPrice": 49.99,
+      "currentPrice": 10.49,
+      "originalPrice": 69.99,
       "currency": "EUR",
-      "discountPercentage": 70,
-      "url": "https://store.playstation.com/fr-fr/product/EP0001-PPSA07231_00-EDITIONSTANDARD0",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1718/1YHRDsi3voapHSwJfDMneZXV.jpg"
+      "discountPercentage": 85,
+      "url": "https://store.playstation.com/fr-fr/product/EP0006-CUSA19515_00-METR000000000000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202102/0118/Ls1Bvpx6CbOayoFte2GGiu4m.png"
     },
     {
       "id": "EP0002-PPSA07950_00-CODBO6CROSSGEN01",
@@ -496,17 +496,17 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2921/05a08ddb076656e71324f6d578bdbaa16c8925ab01dc3046.png"
     },
     {
-      "id": "EP0006-CUSA19515_00-METR000000000000",
-      "title": "Mass Effect™ Édition Légendaire",
+      "id": "EP0001-PPSA07231_00-EDITIONSTANDARD0",
+      "title": "Assassin's Creed® Mirage",
       "platform": "PS4",
       "store": "PlayStation Store",
       "region": "FR",
-      "currentPrice": 10.49,
-      "originalPrice": 69.99,
+      "currentPrice": 14.99,
+      "originalPrice": 49.99,
       "currency": "EUR",
-      "discountPercentage": 85,
-      "url": "https://store.playstation.com/fr-fr/product/EP0006-CUSA19515_00-METR000000000000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202102/0118/Ls1Bvpx6CbOayoFte2GGiu4m.png"
+      "discountPercentage": 70,
+      "url": "https://store.playstation.com/fr-fr/product/EP0001-PPSA07231_00-EDITIONSTANDARD0",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1718/1YHRDsi3voapHSwJfDMneZXV.jpg"
     },
     {
       "id": "EP1018-PPSA01619_00-00MORTALKOMBAT11",
@@ -522,19 +522,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2000/aPVbncDz3LjjQpNQW6LhzNSK.jpg"
     },
     {
-      "id": "EP1018-PPSA01865_00-LEGOSWTSSGE00000",
-      "title": "LEGO® Star Wars™: La Saga Skywalker Édition Galactique",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 7.99,
-      "originalPrice": 79.99,
-      "currency": "EUR",
-      "discountPercentage": 90,
-      "url": "https://store.playstation.com/fr-fr/product/EP1018-PPSA01865_00-LEGOSWTSSGE00000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202210/1320/Z8k6gplRa9RaMoenEPbmi0R5.png"
-    },
-    {
       "id": "EP4064-PPSA01528_00-0538983162460184",
       "title": "Overcooked! All You Can Eat",
       "platform": "PS4",
@@ -546,6 +533,19 @@
       "discountPercentage": 66,
       "url": "https://store.playstation.com/fr-fr/product/EP4064-PPSA01528_00-0538983162460184",
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202109/2814/KBjM7tWNPQIy2nca7OhRRwlf.jpg"
+    },
+    {
+      "id": "EP1018-PPSA01865_00-LEGOSWTSSGE00000",
+      "title": "LEGO® Star Wars™: La Saga Skywalker Édition Galactique",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 7.99,
+      "originalPrice": 79.99,
+      "currency": "EUR",
+      "discountPercentage": 90,
+      "url": "https://store.playstation.com/fr-fr/product/EP1018-PPSA01865_00-LEGOSWTSSGE00000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202210/1320/Z8k6gplRa9RaMoenEPbmi0R5.png"
     },
     {
       "id": "EP0001-PPSA01870_00-FC6EDSTANDARD000",
@@ -717,6 +717,19 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1509/ae542bf18d46b89403c2f6aacdd41caf2bd866f244615c4d.jpg"
     },
     {
+      "id": "EP0001-CUSA05847_00-FARCRY5GOLD00000",
+      "title": "Far Cry® 5 Édition Gold",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 13.49,
+      "originalPrice": 89.99,
+      "currency": "EUR",
+      "discountPercentage": 85,
+      "url": "https://store.playstation.com/fr-fr/product/EP0001-CUSA05847_00-FARCRY5GOLD00000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0522/469e32e3e6fe47e9644ba345fb6500566f50bf7bd4d9cb75.jpg"
+    },
+    {
       "id": "EP1018-PPSA07571_00-MKELDERGODBUNDLE",
       "title": "Mortal Kombat : Lot Dieu Ancien",
       "platform": "PS4",
@@ -741,19 +754,6 @@
       "discountPercentage": 80,
       "url": "https://store.playstation.com/fr-fr/product/EP0082-CUSA23981_00-8850820434007043",
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202106/1514/Nz4Wyunro1obQMfhHlIQesJw.jpg"
-    },
-    {
-      "id": "EP0001-CUSA05847_00-FARCRY5GOLD00000",
-      "title": "Far Cry® 5 Édition Gold",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 13.49,
-      "originalPrice": 89.99,
-      "currency": "EUR",
-      "discountPercentage": 85,
-      "url": "https://store.playstation.com/fr-fr/product/EP0001-CUSA05847_00-FARCRY5GOLD00000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0522/469e32e3e6fe47e9644ba345fb6500566f50bf7bd4d9cb75.jpg"
     },
     {
       "id": "EP0006-PPSA02199_00-RESPAWNSWBIRDDOG",
@@ -793,6 +793,19 @@
       "discountPercentage": 70,
       "url": "https://store.playstation.com/fr-fr/product/EP0177-PPSA03832_00-SONICRANGERS0000",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1716/dxgDgttaTe0ejLqoVtZyHwhH.png"
+    },
+    {
+      "id": "EP0001-PPSA07231_00-EDITIONMENTOR000",
+      "title": "Assassin's Creed Mirage - Master Assassin Edition",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 26.99,
+      "originalPrice": 89.99,
+      "currency": "EUR",
+      "discountPercentage": 70,
+      "url": "https://store.playstation.com/fr-fr/product/EP0001-PPSA07231_00-EDITIONMENTOR000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/1616/d403d95681fb6a0104887d064ab7fc13c8fbb86293a72544.jpg"
     },
     {
       "id": "EP0006-CUSA02387_00-BATTLEFIELD01000",
@@ -847,19 +860,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202109/2905/BsyOuTznBTzf69sT48EunZzf.jpg"
     },
     {
-      "id": "EP4467-PPSA05004_00-3353269409144813",
-      "title": "The Outlast Trials",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 3.69,
-      "originalPrice": 36.99,
-      "currency": "EUR",
-      "discountPercentage": 90,
-      "url": "https://store.playstation.com/fr-fr/product/EP4467-PPSA05004_00-3353269409144813",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/0718/05e49179d755a43fd332d13d086f24a4b752ef804059952b.png"
-    },
-    {
       "id": "EP1004-CUSA09172_00-LANOIRE000000PS4",
       "title": "L. A. Noire",
       "platform": "PS4",
@@ -870,19 +870,6 @@
       "currency": "EUR",
       "discountPercentage": 50,
       "url": "https://store.playstation.com/fr-fr/product/EP1004-CUSA09172_00-LANOIRE000000PS4"
-    },
-    {
-      "id": "EP0001-PPSA07231_00-EDITIONMENTOR000",
-      "title": "Assassin's Creed Mirage - Master Assassin Edition",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 26.99,
-      "originalPrice": 89.99,
-      "currency": "EUR",
-      "discountPercentage": 70,
-      "url": "https://store.playstation.com/fr-fr/product/EP0001-PPSA07231_00-EDITIONMENTOR000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/1616/d403d95681fb6a0104887d064ab7fc13c8fbb86293a72544.jpg"
     },
     {
       "id": "EP0634-PPSA04677_00-9725862811759774",
@@ -922,6 +909,19 @@
       "discountPercentage": 90,
       "url": "https://store.playstation.com/fr-fr/product/EP4062-CUSA11407_00-METROSAGABUNDLE0",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202102/2615/PZohlQbUfgMqBaGycBzVqX3M.png"
+    },
+    {
+      "id": "EP4467-PPSA05004_00-3353269409144813",
+      "title": "The Outlast Trials",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 3.69,
+      "originalPrice": 36.99,
+      "currency": "EUR",
+      "discountPercentage": 90,
+      "url": "https://store.playstation.com/fr-fr/product/EP4467-PPSA05004_00-3353269409144813",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/0718/05e49179d755a43fd332d13d086f24a4b752ef804059952b.png"
     },
     {
       "id": "EP0001-CUSA10326_00-FARCRY3REMASTER0",
@@ -1092,6 +1092,18 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/0205/fc4a63a0f6cf08c95c08dbf08a6c9fb007bc81dc3d57b04c.png"
     },
     {
+      "id": "EP0700-CUSA04909_00-JOJOEOHDGTLED001",
+      "title": "JoJo's Bizarre Adventure: Eyes of Heaven",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 11.19,
+      "originalPrice": 69.99,
+      "currency": "EUR",
+      "discountPercentage": 84,
+      "url": "https://store.playstation.com/fr-fr/product/EP0700-CUSA04909_00-JOJOEOHDGTLED001"
+    },
+    {
       "id": "EP0001-CUSA04294_00-WD2GOLDPOSTLAUNC",
       "title": "Watch Dogs®2 - Gold Edition",
       "platform": "PS4",
@@ -1118,16 +1130,17 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1223/TPknlBAbAXGaQWcyi6YCKjCS.jpg"
     },
     {
-      "id": "EP0700-CUSA04909_00-JOJOEOHDGTLED001",
-      "title": "JoJo's Bizarre Adventure: Eyes of Heaven",
+      "id": "EP0006-CUSA23265_00-NEEDFORSPEEDHPR0",
+      "title": "Need for Speed™ Hot Pursuit Remastered",
       "platform": "PS4",
       "store": "PlayStation Store",
       "region": "FR",
-      "currentPrice": 11.19,
-      "originalPrice": 69.99,
+      "currentPrice": 7.99,
+      "originalPrice": 39.99,
       "currency": "EUR",
-      "discountPercentage": 84,
-      "url": "https://store.playstation.com/fr-fr/product/EP0700-CUSA04909_00-JOJOEOHDGTLED001"
+      "discountPercentage": 80,
+      "url": "https://store.playstation.com/fr-fr/product/EP0006-CUSA23265_00-NEEDFORSPEEDHPR0",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202210/3122/txVKaQ8ow2Eu0f7yZUTdIpEt.png"
     },
     {
       "id": "EP4040-CUSA11487_00-ASSETTOCORSASPEC",
@@ -1207,19 +1220,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202212/0812/McOIKUJoR81ovuXpJFauCzDC.jpg"
     },
     {
-      "id": "EP0006-CUSA23265_00-NEEDFORSPEEDHPR0",
-      "title": "Need for Speed™ Hot Pursuit Remastered",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 7.99,
-      "originalPrice": 39.99,
-      "currency": "EUR",
-      "discountPercentage": 80,
-      "url": "https://store.playstation.com/fr-fr/product/EP0006-CUSA23265_00-NEEDFORSPEEDHPR0",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202210/3122/txVKaQ8ow2Eu0f7yZUTdIpEt.png"
-    },
-    {
       "id": "EP2566-PPSA03001_00-4693207696815642",
       "title": "Sifu",
       "platform": "PS4",
@@ -1231,18 +1231,6 @@
       "discountPercentage": 75,
       "url": "https://store.playstation.com/fr-fr/product/EP2566-PPSA03001_00-4693207696815642",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202202/1010/7kMfw9oRuKC4fYFOXUbRh5ry.png"
-    },
-    {
-      "id": "EP0177-CUSA11115_00-TEAMSONICRACING1",
-      "title": "Team Sonic Racing™",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 11.99,
-      "originalPrice": 39.99,
-      "currency": "EUR",
-      "discountPercentage": 70,
-      "url": "https://store.playstation.com/fr-fr/product/EP0177-CUSA11115_00-TEAMSONICRACING1"
     },
     {
       "id": "EP1004-CUSA08519_00-REDEMPTION000002",
@@ -1297,6 +1285,19 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202212/2115/wgggsSGQU934Xqd41AH6S8Fk.jpg"
     },
     {
+      "id": "EP0700-CUSA09884_00-SC6GAME000000001",
+      "title": "SOULCALIBUR Ⅵ",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 11.19,
+      "originalPrice": 69.99,
+      "currency": "EUR",
+      "discountPercentage": 84,
+      "url": "https://store.playstation.com/fr-fr/product/EP0700-CUSA09884_00-SC6GAME000000001",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/0916/l6FrjJ5QjiAL1sINrjwuUbNQ.jpg"
+    },
+    {
       "id": "UP8274-PPSA13211_00-0497797529623691",
       "title": "Little Kitty, Big City",
       "platform": "PS4",
@@ -1348,6 +1349,18 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1214/5592b2772cecb6e3cf2a03b82db877aa71ac744edee2e07c.jpg"
     },
     {
+      "id": "EP0177-CUSA11115_00-TEAMSONICRACING1",
+      "title": "Team Sonic Racing™",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 11.99,
+      "originalPrice": 39.99,
+      "currency": "EUR",
+      "discountPercentage": 70,
+      "url": "https://store.playstation.com/fr-fr/product/EP0177-CUSA11115_00-TEAMSONICRACING1"
+    },
+    {
       "id": "EP2911-PPSA02262_00-DL2GAME0000000EU",
       "title": "Dying Light 2 Stay Human PS4&PS5",
       "platform": "PS4",
@@ -1374,19 +1387,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2621/wHbcaseWhBzpjJd3oUPoOcT6.png"
     },
     {
-      "id": "EP1003-PPSA09017_00-FO4ANNIVERSARYED",
-      "title": "Fallout 4: Anniversary Edition",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 29.99,
-      "originalPrice": 59.99,
-      "currency": "EUR",
-      "discountPercentage": 50,
-      "url": "https://store.playstation.com/fr-fr/product/EP1003-PPSA09017_00-FO4ANNIVERSARYED",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2920/8c4d07dd4c20f73e4b23ffa28942958d810f0e73f393dc16.jpg"
-    },
-    {
       "id": "EP4389-CUSA08652_00-WRECKFESTCE000EU",
       "title": "Wreckfest - Complete Edition",
       "platform": "PS4",
@@ -1400,6 +1400,19 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202011/1215/rBG2J4Wo3S4kgWiAe0gfqZUd.jpg"
     },
     {
+      "id": "EP1003-PPSA09017_00-FO4ANNIVERSARYED",
+      "title": "Fallout 4: Anniversary Edition",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 29.99,
+      "originalPrice": 59.99,
+      "currency": "EUR",
+      "discountPercentage": 50,
+      "url": "https://store.playstation.com/fr-fr/product/EP1003-PPSA09017_00-FO4ANNIVERSARYED",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2920/8c4d07dd4c20f73e4b23ffa28942958d810f0e73f393dc16.jpg"
+    },
+    {
       "id": "EP0001-CUSA05526_00-STEEPGAMEEEFIGS1",
       "title": "STEEP",
       "platform": "PS4",
@@ -1411,6 +1424,19 @@
       "discountPercentage": 80,
       "url": "https://store.playstation.com/fr-fr/product/EP0001-CUSA05526_00-STEEPGAMEEEFIGS1",
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1322/fOeMEwWg21Hho24aKqoaErbR.jpg"
+    },
+    {
+      "id": "EP0002-CUSA14876_00-CTRCBTBUNDLE0001",
+      "title": "Pack Crash Bandicoot™ - N. Sane Trilogy + CTR Nitro-Fueled",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 24.49,
+      "originalPrice": 69.99,
+      "currency": "EUR",
+      "discountPercentage": 65,
+      "url": "https://store.playstation.com/fr-fr/product/EP0002-CUSA14876_00-CTRCBTBUNDLE0001",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2621/6wZ4EbMA1kDwiQQ9dSsunRVA.png"
     },
     {
       "id": "EP0001-PPSA01870_00-FC6EDGOTY0000000",
@@ -1465,17 +1491,17 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1000/auqYooOnEVlukA0NtXMQIp5E.jpg"
     },
     {
-      "id": "EP0700-CUSA09884_00-SC6GAME000000001",
-      "title": "SOULCALIBUR Ⅵ",
+      "id": "EP0082-PPSA01750_00-DXM0000000000001",
+      "title": "Marvel's Guardians of the Galaxy pour PS4 et PS5",
       "platform": "PS4",
       "store": "PlayStation Store",
       "region": "FR",
-      "currentPrice": 11.19,
+      "currentPrice": 10.49,
       "originalPrice": 69.99,
       "currency": "EUR",
-      "discountPercentage": 84,
-      "url": "https://store.playstation.com/fr-fr/product/EP0700-CUSA09884_00-SC6GAME000000001",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/0916/l6FrjJ5QjiAL1sINrjwuUbNQ.jpg"
+      "discountPercentage": 85,
+      "url": "https://store.playstation.com/fr-fr/product/EP0082-PPSA01750_00-DXM0000000000001",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202106/1008/Mep2H6xVIIc6W5VmkMG0YXOA.jpg"
     },
     {
       "id": "EP0177-PPSA05110_00-P3P4P5COLLECTION",
@@ -1514,32 +1540,6 @@
       "discountPercentage": 60,
       "url": "https://store.playstation.com/fr-fr/product/UP0177-PPSA19461_00-SHINOBIAOV000001",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2223/1296b4982d47256a2fb94a9aa3545f62cbc75638d6cf6ccd.png"
-    },
-    {
-      "id": "EP0082-PPSA01750_00-DXM0000000000001",
-      "title": "Marvel's Guardians of the Galaxy pour PS4 et PS5",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 10.49,
-      "originalPrice": 69.99,
-      "currency": "EUR",
-      "discountPercentage": 85,
-      "url": "https://store.playstation.com/fr-fr/product/EP0082-PPSA01750_00-DXM0000000000001",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202106/1008/Mep2H6xVIIc6W5VmkMG0YXOA.jpg"
-    },
-    {
-      "id": "EP0002-CUSA14876_00-CTRCBTBUNDLE0001",
-      "title": "Pack Crash Bandicoot™ - N. Sane Trilogy + CTR Nitro-Fueled",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 24.49,
-      "originalPrice": 69.99,
-      "currency": "EUR",
-      "discountPercentage": 65,
-      "url": "https://store.playstation.com/fr-fr/product/EP0002-CUSA14876_00-CTRCBTBUNDLE0001",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2621/6wZ4EbMA1kDwiQQ9dSsunRVA.png"
     },
     {
       "id": "EP4062-PPSA01749_00-METROEXODUS0GEN9",
@@ -1736,6 +1736,19 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202110/2120/2KQGdakzZUUjR0yqXFfAG87t.png"
     },
     {
+      "id": "EP4040-CUSA01796_00-SNIPERELITE30000",
+      "title": "Sniper Elite 3 ULTIMATE EDITION",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 7.49,
+      "originalPrice": 49.99,
+      "currency": "EUR",
+      "discountPercentage": 85,
+      "url": "https://store.playstation.com/fr-fr/product/EP4040-CUSA01796_00-SNIPERELITE30000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/HC4OJH9vRR1baUl7oJ1Grd0v.png"
+    },
+    {
       "id": "EP0006-CUSA00049_00-BATTLEFIELD40000",
       "title": "Battlefield 4™",
       "platform": "PS4",
@@ -1746,6 +1759,19 @@
       "currency": "EUR",
       "discountPercentage": 75,
       "url": "https://store.playstation.com/fr-fr/product/EP0006-CUSA00049_00-BATTLEFIELD40000"
+    },
+    {
+      "id": "EP0002-CUSA14876_00-CTRSRTBUNDLE0001",
+      "title": "Pack Crash™ Team Racing Nitro-Fueled + Spyro™",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 24.49,
+      "originalPrice": 69.99,
+      "currency": "EUR",
+      "discountPercentage": 65,
+      "url": "https://store.playstation.com/fr-fr/product/EP0002-CUSA14876_00-CTRSRTBUNDLE0001",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2621/6wZ4EbMA1kDwiQQ9dSsunRVA.png"
     },
     {
       "id": "EP0001-PPSA17419_00-GAME000000000000",
@@ -1826,19 +1852,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202011/0212/j7gOgxnWL1WCZWoApZcyW5qu.png"
     },
     {
-      "id": "EP4040-CUSA01796_00-SNIPERELITE30000",
-      "title": "Sniper Elite 3 ULTIMATE EDITION",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 7.49,
-      "originalPrice": 49.99,
-      "currency": "EUR",
-      "discountPercentage": 85,
-      "url": "https://store.playstation.com/fr-fr/product/EP4040-CUSA01796_00-SNIPERELITE30000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/HC4OJH9vRR1baUl7oJ1Grd0v.png"
-    },
-    {
       "id": "EP4062-PPSA28731_00-0405812491993057",
       "title": "Kingdom Come: Deliverance",
       "platform": "PS4",
@@ -1878,19 +1891,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/GCPYSm0EA8mGvDA8P83XdoKE.jpg"
     },
     {
-      "id": "EP4062-PPSA02807_00-SAINTSROW00PS5EU",
-      "title": "Saints Row PS4&PS5",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 4.49,
-      "originalPrice": 29.99,
-      "currency": "EUR",
-      "discountPercentage": 85,
-      "url": "https://store.playstation.com/fr-fr/product/EP4062-PPSA02807_00-SAINTSROW00PS5EU",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202108/0608/fg3HTSV9GR0SqrLWsGhvE1MQ.png"
-    },
-    {
       "id": "EP1018-CUSA00053_00-SHADOWOFMORDOR01",
       "title": "La Terre du Milieu™ : L'Ombre du Mordor™",
       "platform": "PS4",
@@ -1917,6 +1917,19 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202103/1211/rz1NVnY7r2sR2ojOBmKowrB8.jpg"
     },
     {
+      "id": "EP4062-PPSA02807_00-SAINTSROW00PS5EU",
+      "title": "Saints Row PS4&PS5",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 4.49,
+      "originalPrice": 29.99,
+      "currency": "EUR",
+      "discountPercentage": 85,
+      "url": "https://store.playstation.com/fr-fr/product/EP4062-PPSA02807_00-SAINTSROW00PS5EU",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202108/0608/fg3HTSV9GR0SqrLWsGhvE1MQ.png"
+    },
+    {
       "id": "EP1001-PPSA17639_00-BLWARCHESTBUNDLE",
       "title": "Borderlands Collection : La boîte de Pandore",
       "platform": "PS4",
@@ -1941,6 +1954,19 @@
       "discountPercentage": 89,
       "url": "https://store.playstation.com/fr-fr/product/EP1018-CUSA00135_00-BAKPREMIUMED0000",
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2621/0F23tOnLGzrtp74JvhJdhtpy.png"
+    },
+    {
+      "id": "EP4529-CUSA04099_00-SNIPERELITE4DDE0",
+      "title": "Sniper Elite 4 Digital Deluxe Edition",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 9.99,
+      "originalPrice": 99.99,
+      "currency": "EUR",
+      "discountPercentage": 90,
+      "url": "https://store.playstation.com/fr-fr/product/EP4529-CUSA04099_00-SNIPERELITE4DDE0",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202009/3017/ow9NXdaiHDiKA1Zd9VbBh3Wr.jpg"
     },
     {
       "id": "EP2377-PPSA21789_00-F1MANAGER2400000",
@@ -2085,19 +2111,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1809/fc6715c79a7bef0beeb467f0e30fbada03f0678cd91a6726.png"
     },
     {
-      "id": "EP0002-CUSA14876_00-CTRSRTBUNDLE0001",
-      "title": "Pack Crash™ Team Racing Nitro-Fueled + Spyro™",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 24.49,
-      "originalPrice": 69.99,
-      "currency": "EUR",
-      "discountPercentage": 65,
-      "url": "https://store.playstation.com/fr-fr/product/EP0002-CUSA14876_00-CTRSRTBUNDLE0001",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2621/6wZ4EbMA1kDwiQQ9dSsunRVA.png"
-    },
-    {
       "id": "EP0001-CUSA08609_00-TC2GOLD200000000",
       "title": "The Crew® 2 Édition Gold",
       "platform": "PS4",
@@ -2109,19 +2122,6 @@
       "discountPercentage": 70,
       "url": "https://store.playstation.com/fr-fr/product/EP0001-CUSA08609_00-TC2GOLD200000000",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202106/1607/8rST8PGeGvXvSfZKl6NEVPT9.jpg"
-    },
-    {
-      "id": "EP4529-CUSA04099_00-SNIPERELITE4DDE0",
-      "title": "Sniper Elite 4 Digital Deluxe Edition",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 9.99,
-      "originalPrice": 99.99,
-      "currency": "EUR",
-      "discountPercentage": 90,
-      "url": "https://store.playstation.com/fr-fr/product/EP4529-CUSA04099_00-SNIPERELITE4DDE0",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202009/3017/ow9NXdaiHDiKA1Zd9VbBh3Wr.jpg"
     },
     {
       "id": "EP1018-CUSA05459_00-INJUSTICE2000000",
@@ -2186,19 +2186,6 @@
       "currency": "EUR",
       "discountPercentage": 75,
       "url": "https://store.playstation.com/fr-fr/product/EP0102-CUSA06212_00-BHR1HDBHR2BUNDLE"
-    },
-    {
-      "id": "EP0006-CUSA01866_00-NFS16SE000000001",
-      "title": "Need for Speed™",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 5.99,
-      "originalPrice": 19.99,
-      "currency": "EUR",
-      "discountPercentage": 70,
-      "url": "https://store.playstation.com/fr-fr/product/EP0006-CUSA01866_00-NFS16SE000000001",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/iw0aymSkWMtClRi9Dv6Oa49m.png"
     },
     {
       "id": "EP0001-CUSA02376_00-POSTLCHNGOLDEUR0",
@@ -2278,6 +2265,19 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/irgbmjAa3kKbt2gZjwElko3i.png"
     },
     {
+      "id": "EP0006-CUSA01866_00-NFS16SE000000001",
+      "title": "Need for Speed™",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 5.99,
+      "originalPrice": 19.99,
+      "currency": "EUR",
+      "discountPercentage": 70,
+      "url": "https://store.playstation.com/fr-fr/product/EP0006-CUSA01866_00-NFS16SE000000001",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/iw0aymSkWMtClRi9Dv6Oa49m.png"
+    },
+    {
       "id": "EP1063-CUSA08532_00-DANGANV3PS400000",
       "title": "Danganronpa V3: Killing Harmony",
       "platform": "PS4",
@@ -2288,18 +2288,6 @@
       "currency": "EUR",
       "discountPercentage": 70,
       "url": "https://store.playstation.com/fr-fr/product/EP1063-CUSA08532_00-DANGANV3PS400000"
-    },
-    {
-      "id": "EP4064-CUSA04022_00-WORMSWMD00000000",
-      "title": "Worms W.M.D",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 5.99,
-      "originalPrice": 29.99,
-      "currency": "EUR",
-      "discountPercentage": 80,
-      "url": "https://store.playstation.com/fr-fr/product/EP4064-CUSA04022_00-WORMSWMD00000000"
     },
     {
       "id": "EP1063-CUSA06720_00-DANGANRONPARLDEU",
@@ -2339,6 +2327,19 @@
       "discountPercentage": 50,
       "url": "https://store.playstation.com/fr-fr/product/EP4108-PPSA25468_00-YUMIA10000DDX000",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/0504/648129bda3c98700ce3a7d7c9f83df8816bc3dc425aaa0fd.png"
+    },
+    {
+      "id": "EP0001-PPSA01506_00-EDITIONGOLD00000",
+      "title": "IMMORTALS FENYX RISING - ÉDITION GOLD PS4 & PS5",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 14.99,
+      "originalPrice": 59.99,
+      "currency": "EUR",
+      "discountPercentage": 75,
+      "url": "https://store.playstation.com/fr-fr/product/EP0001-PPSA01506_00-EDITIONGOLD00000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/3100/SqSfGvTpcJyfYB1j8LTGFWIT.jpg"
     },
     {
       "id": "EP4529-PPSA04444_00-SNIPERELITE500CE",
@@ -2521,19 +2522,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202404/2321/ada3853181e63a01fd9e4f14aa05f88cf44153be7e3105cd.jpg"
     },
     {
-      "id": "EP0001-PPSA01506_00-EDITIONGOLD00000",
-      "title": "IMMORTALS FENYX RISING - ÉDITION GOLD PS4 & PS5",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 14.99,
-      "originalPrice": 59.99,
-      "currency": "EUR",
-      "discountPercentage": 75,
-      "url": "https://store.playstation.com/fr-fr/product/EP0001-PPSA01506_00-EDITIONGOLD00000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/3100/SqSfGvTpcJyfYB1j8LTGFWIT.jpg"
-    },
-    {
       "id": "EP0001-PPSA01488_00-WDLULTI000000000",
       "title": "Watch Dogs®: Legion Édition Ultime PS4 & PS5",
       "platform": "PS4",
@@ -2571,6 +2559,18 @@
       "discountPercentage": 75,
       "url": "https://store.playstation.com/fr-fr/product/EP6665-PPSA09253_00-RW00000000000000",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202409/2314/854da2b43f328b3fb761838f077f37544e59f7fe0538923b.jpg"
+    },
+    {
+      "id": "EP4064-CUSA04022_00-WORMSWMD00000000",
+      "title": "Worms W.M.D",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 5.99,
+      "originalPrice": 29.99,
+      "currency": "EUR",
+      "discountPercentage": 80,
+      "url": "https://store.playstation.com/fr-fr/product/EP4064-CUSA04022_00-WORMSWMD00000000"
     },
     {
       "id": "EP0700-CUSA06210_00-NARUTOUNS4RTB000",
@@ -2675,19 +2675,6 @@
       "url": "https://store.playstation.com/fr-fr/product/EP3717-CUSA15338_00-SLAYTHESPIREGAME"
     },
     {
-      "id": "EP4001-CUSA12747_00-DIRTRALLY2SDELUX",
-      "title": "DiRT Rally 2.0 - Game of the Year Edition",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 19.99,
-      "originalPrice": 49.99,
-      "currency": "EUR",
-      "discountPercentage": 60,
-      "url": "https://store.playstation.com/fr-fr/product/EP4001-CUSA12747_00-DIRTRALLY2SDELUX",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/oboqMPZEHLgMbR7bazjrfoqX.png"
-    },
-    {
       "id": "EP0700-PPSA15213_00-MAINGAME00000000",
       "title": "SPY×ANYA: Operation Memories PS4 & PS5",
       "platform": "PS4",
@@ -2751,6 +2738,19 @@
       "discountPercentage": 60,
       "url": "https://store.playstation.com/fr-fr/product/EP0002-CUSA20464_00-TH12RSTANDARD001",
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1603/HRV3O3hnPvraA5YR2nlw58g4.png"
+    },
+    {
+      "id": "UP0102-PPSA38272_00-CLASSICONIMUSHA0",
+      "title": "Onimusha: Dawn of Dreams",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 4.99,
+      "originalPrice": 9.99,
+      "currency": "EUR",
+      "discountPercentage": 50,
+      "url": "https://store.playstation.com/fr-fr/product/UP0102-PPSA38272_00-CLASSICONIMUSHA0",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/3004/958de0b95b44ab590f8f518b5ebbbd6f2d64b0684dc2cb4f.jpg"
     },
     {
       "id": "EP0006-CUSA04013_00-ULTIMA0000000000",
@@ -2817,6 +2817,32 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202402/1222/124fc9294a0b55beb98ca5665547f060ad80e45d24cfb0bd.jpg"
     },
     {
+      "id": "EP0700-CUSA09243_00-NNK2GAME00000000",
+      "title": "Ni no Kuni™ II: Revenant Kingdom",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 11.19,
+      "originalPrice": 69.99,
+      "currency": "EUR",
+      "discountPercentage": 84,
+      "url": "https://store.playstation.com/fr-fr/product/EP0700-CUSA09243_00-NNK2GAME00000000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/Mxg7it0jdi5OqitPHhFZEg9Q.png"
+    },
+    {
+      "id": "EP2377-PPSA05412_00-STRANDEDALIENDWN",
+      "title": "Stranded: Alien Dawn",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 17.49,
+      "originalPrice": 34.99,
+      "currency": "EUR",
+      "discountPercentage": 50,
+      "url": "https://store.playstation.com/fr-fr/product/EP2377-PPSA05412_00-STRANDEDALIENDWN",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202303/0115/b54dd3a08b9b064b8aeef08f9b27c24a78ab4c964d249900.jpg"
+    },
+    {
       "id": "EP0001-PPSA10528_00-MEMORYCOMPLETEDI",
       "title": "Prince of Persia™: The Lost Crown – Édition intégrale",
       "platform": "PS4",
@@ -2828,19 +2854,6 @@
       "discountPercentage": 60,
       "url": "https://store.playstation.com/fr-fr/product/EP0001-PPSA10528_00-MEMORYCOMPLETEDI",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202409/0420/2c51452bb36f690eebc4f710103f0cef8e15873653ca60bf.jpg"
-    },
-    {
-      "id": "EP4295-PPSA07498_00-ASTERIXXXL3PS5EU",
-      "title": "Astérix & Obélix XXL3: Le Menhir de Cristal",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 1.99,
-      "originalPrice": 19.99,
-      "currency": "EUR",
-      "discountPercentage": 90,
-      "url": "https://store.playstation.com/fr-fr/product/EP4295-PPSA07498_00-ASTERIXXXL3PS5EU",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202211/2415/Wl4stVFZcSQuF3mJwI1ZWsmN.png"
     },
     {
       "id": "EP0082-PPSA16097_00-VOMPS5EUDDX00006",
@@ -2920,17 +2933,17 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202108/1910/IzaVZ7PUk40TUH1ear2r0k1Y.png"
     },
     {
-      "id": "UP0102-PPSA38272_00-CLASSICONIMUSHA0",
-      "title": "Onimusha: Dawn of Dreams",
+      "id": "EP4295-PPSA07498_00-ASTERIXXXL3PS5EU",
+      "title": "Astérix & Obélix XXL3: Le Menhir de Cristal",
       "platform": "PS4",
       "store": "PlayStation Store",
       "region": "FR",
-      "currentPrice": 4.99,
-      "originalPrice": 9.99,
+      "currentPrice": 1.99,
+      "originalPrice": 19.99,
       "currency": "EUR",
-      "discountPercentage": 50,
-      "url": "https://store.playstation.com/fr-fr/product/UP0102-PPSA38272_00-CLASSICONIMUSHA0",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/3004/958de0b95b44ab590f8f518b5ebbbd6f2d64b0684dc2cb4f.jpg"
+      "discountPercentage": 90,
+      "url": "https://store.playstation.com/fr-fr/product/EP4295-PPSA07498_00-ASTERIXXXL3PS5EU",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202211/2415/Wl4stVFZcSQuF3mJwI1ZWsmN.png"
     },
     {
       "id": "EP4008-PPSA01363_00-0357122038405999",
@@ -3010,17 +3023,17 @@
       "url": "https://store.playstation.com/fr-fr/product/EP0102-CUSA01815_00-BHDOB00000000001"
     },
     {
-      "id": "EP2377-PPSA05412_00-STRANDEDALIENDWN",
-      "title": "Stranded: Alien Dawn",
+      "id": "EP4001-CUSA12747_00-DIRTRALLY2SDELUX",
+      "title": "DiRT Rally 2.0 - Game of the Year Edition",
       "platform": "PS4",
       "store": "PlayStation Store",
       "region": "FR",
-      "currentPrice": 17.49,
-      "originalPrice": 34.99,
+      "currentPrice": 19.99,
+      "originalPrice": 49.99,
       "currency": "EUR",
-      "discountPercentage": 50,
-      "url": "https://store.playstation.com/fr-fr/product/EP2377-PPSA05412_00-STRANDEDALIENDWN",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202303/0115/b54dd3a08b9b064b8aeef08f9b27c24a78ab4c964d249900.jpg"
+      "discountPercentage": 60,
+      "url": "https://store.playstation.com/fr-fr/product/EP4001-CUSA12747_00-DIRTRALLY2SDELUX",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/oboqMPZEHLgMbR7bazjrfoqX.png"
     },
     {
       "id": "EP3678-PPSA08025_00-8068170366465297",
@@ -3062,6 +3075,19 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/O18BNNXGObPjjMkiJewl8a9n.png"
     },
     {
+      "id": "EP0700-CUSA14896_00-TSUBASADELUXE000",
+      "title": "Captain Tsubasa: Rise of New Champions Édition Deluxe",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 9.59,
+      "originalPrice": 59.99,
+      "currency": "EUR",
+      "discountPercentage": 84,
+      "url": "https://store.playstation.com/fr-fr/product/EP0700-CUSA14896_00-TSUBASADELUXE000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/YZknttdAwt3tkIGlZiNIKTC3.png"
+    },
+    {
       "id": "EP3643-PPSA16786_00-0950123183894118",
       "title": "Neva",
       "platform": "PS4",
@@ -3101,17 +3127,17 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2910/6a83fdeb202c503bc6194d77989b6524dc475b53dbec9f32.png"
     },
     {
-      "id": "EP0700-CUSA14896_00-TSUBASADELUXE000",
-      "title": "Captain Tsubasa: Rise of New Champions Édition Deluxe",
+      "id": "JP0102-CUSA49799_00-ONIMUSHA1AND2SET",
+      "title": "Pack Onimusha 1+2",
       "platform": "PS4",
       "store": "PlayStation Store",
       "region": "FR",
-      "currentPrice": 9.59,
-      "originalPrice": 59.99,
+      "currentPrice": 19.49,
+      "originalPrice": 38.99,
       "currency": "EUR",
-      "discountPercentage": 84,
-      "url": "https://store.playstation.com/fr-fr/product/EP0700-CUSA14896_00-TSUBASADELUXE000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/YZknttdAwt3tkIGlZiNIKTC3.png"
+      "discountPercentage": 50,
+      "url": "https://store.playstation.com/fr-fr/product/JP0102-CUSA49799_00-ONIMUSHA1AND2SET",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2107/a6a78c23dfc59b0f6129e3beaa1526eb504a67765d473446.png"
     },
     {
       "id": "EP0177-CUSA12781_00-HOKUTOGOTOGB0000",
@@ -3124,19 +3150,6 @@
       "currency": "EUR",
       "discountPercentage": 75,
       "url": "https://store.playstation.com/fr-fr/product/EP0177-CUSA12781_00-HOKUTOGOTOGB0000"
-    },
-    {
-      "id": "JP0102-CUSA49799_00-ONIMUSHA1AND2SET",
-      "title": "Pack Onimusha 1+2",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 19.49,
-      "originalPrice": 38.99,
-      "currency": "EUR",
-      "discountPercentage": 50,
-      "url": "https://store.playstation.com/fr-fr/product/JP0102-CUSA49799_00-ONIMUSHA1AND2SET",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2107/a6a78c23dfc59b0f6129e3beaa1526eb504a67765d473446.png"
     },
     {
       "id": "EP4136-CUSA25074_00-BSECTORBAALSIEE1",
@@ -3162,19 +3175,6 @@
       "discountPercentage": 80,
       "url": "https://store.playstation.com/fr-fr/product/EP6665-PPSA08810_00-TT300DELUXE00001",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202303/1313/727fb854dae7cce687bf3778c0e1d1b5c805a46fa5bd433d.jpg"
-    },
-    {
-      "id": "EP0700-CUSA09243_00-NNK2GAME00000000",
-      "title": "Ni no Kuni™ II: Revenant Kingdom",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 11.19,
-      "originalPrice": 69.99,
-      "currency": "EUR",
-      "discountPercentage": 84,
-      "url": "https://store.playstation.com/fr-fr/product/EP0700-CUSA09243_00-NNK2GAME00000000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/Mxg7it0jdi5OqitPHhFZEg9Q.png"
     },
     {
       "id": "EP2649-PPSA33620_00-0028536997502628",
@@ -3397,6 +3397,18 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202402/1512/1957167e44a3c63687b85bc387b80efd512ff6d3d994bf87.jpg"
     },
     {
+      "id": "EP1018-CUSA13509_00-LEGOMOVIEDBLPACK",
+      "title": "Bundle La Grande Aventure LEGO® : Le Jeu Vidéo",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 7.79,
+      "originalPrice": 59.99,
+      "currency": "EUR",
+      "discountPercentage": 87,
+      "url": "https://store.playstation.com/fr-fr/product/EP1018-CUSA13509_00-LEGOMOVIEDBLPACK"
+    },
+    {
       "id": "EP0999-CUSA05198_00-0TRICKYTOWERSPS4",
       "title": "Tricky Towers",
       "platform": "PS4",
@@ -3408,6 +3420,19 @@
       "discountPercentage": 67,
       "url": "https://store.playstation.com/fr-fr/product/EP0999-CUSA05198_00-0TRICKYTOWERSPS4",
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/1rlCPvcsHXm3a84VJHRpfwF8.png"
+    },
+    {
+      "id": "EP4389-CUSA17245_00-KOAFATEEDITIONEU",
+      "title": "Kingdoms of Amalur: Re-Reckoning - Fate Edition",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 13.74,
+      "originalPrice": 54.99,
+      "currency": "EUR",
+      "discountPercentage": 75,
+      "url": "https://store.playstation.com/fr-fr/product/EP4389-CUSA17245_00-KOAFATEEDITIONEU",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/3Qv8BYadCG9vOx8FqKAvmZea.png"
     },
     {
       "id": "EP4389-PPSA03803_00-ELEX2EU000000000",
@@ -3434,6 +3459,19 @@
       "discountPercentage": 90,
       "url": "https://store.playstation.com/fr-fr/product/EP2054-CUSA01369_00-7598584263277541",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/0815/f15404b5f1b6a6288fb6b6648e094288b4d17f736e0bfbd6.jpg"
+    },
+    {
+      "id": "EP0281-PPSA15483_00-0554484255868355",
+      "title": "DreamWorks All-Star Kart Racing",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 9.99,
+      "originalPrice": 39.99,
+      "currency": "EUR",
+      "discountPercentage": 75,
+      "url": "https://store.playstation.com/fr-fr/product/EP0281-PPSA15483_00-0554484255868355",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202309/2010/2da03c299c2c14c356d175ec8050b67c0b786a59364543d7.jpg"
     },
     {
       "id": "EP2483-PPSA19591_00-0750842686438318",
@@ -3488,17 +3526,17 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202103/1109/5cOIui5hd8590ReYpmQzdgga.jpg"
     },
     {
-      "id": "EP1001-CUSA29441_00-MMSLEGENDARY0000",
-      "title": "Marvel's Midnight Suns Édition Légendaire sur PS4™",
+      "id": "EP4837-PPSA02962_00-DRGDELUXEPS5EU00",
+      "title": "Deep Rock Galactic - Deluxe Edition PS4 & PS5",
       "platform": "PS4",
       "store": "PlayStation Store",
       "region": "FR",
-      "currentPrice": 19.99,
-      "originalPrice": 99.99,
+      "currentPrice": 11.69,
+      "originalPrice": 38.99,
       "currency": "EUR",
-      "discountPercentage": 80,
-      "url": "https://store.playstation.com/fr-fr/product/EP1001-CUSA29441_00-MMSLEGENDARY0000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202205/2701/0cpZwWGnB4EUJVQZGHvnEAZs.jpg"
+      "discountPercentage": 70,
+      "url": "https://store.playstation.com/fr-fr/product/EP4837-PPSA02962_00-DRGDELUXEPS5EU00",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202111/2309/1JZ0nyQgI9sRKEltsOVfMM1Y.jpg"
     },
     {
       "id": "EP5609-PPSA28116_00-0316578846055774",
@@ -3579,18 +3617,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/0916/11O7XNf4QLDzVWZUaQol2SzT.png"
     },
     {
-      "id": "EP1018-CUSA13509_00-LEGOMOVIEDBLPACK",
-      "title": "Bundle La Grande Aventure LEGO® : Le Jeu Vidéo",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 7.79,
-      "originalPrice": 59.99,
-      "currency": "EUR",
-      "discountPercentage": 87,
-      "url": "https://store.playstation.com/fr-fr/product/EP1018-CUSA13509_00-LEGOMOVIEDBLPACK"
-    },
-    {
       "id": "EP1018-CUSA02979_00-LEGOWORLDS000001",
       "title": "LEGO® Worlds",
       "platform": "PS4",
@@ -3628,19 +3654,6 @@
       "discountPercentage": 90,
       "url": "https://store.playstation.com/fr-fr/product/EP1018-PPSA01696_00-BACK4BLOODULTIMA",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202011/2021/UiJId9D1RClF7iUebezMa97O.jpg"
-    },
-    {
-      "id": "EP4837-PPSA02962_00-DRGDELUXEPS5EU00",
-      "title": "Deep Rock Galactic - Deluxe Edition PS4 & PS5",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 11.69,
-      "originalPrice": 38.99,
-      "currency": "EUR",
-      "discountPercentage": 70,
-      "url": "https://store.playstation.com/fr-fr/product/EP4837-PPSA02962_00-DRGDELUXEPS5EU00",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202111/2309/1JZ0nyQgI9sRKEltsOVfMM1Y.jpg"
     },
     {
       "id": "UP8522-CUSA48868_00-000000000AGTSCE2",
@@ -3747,19 +3760,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202207/2009/d61osKeeb7cyefwIdwpP9TCO.jpg"
     },
     {
-      "id": "EP4389-CUSA17245_00-KOAFATEEDITIONEU",
-      "title": "Kingdoms of Amalur: Re-Reckoning - Fate Edition",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 13.74,
-      "originalPrice": 54.99,
-      "currency": "EUR",
-      "discountPercentage": 75,
-      "url": "https://store.playstation.com/fr-fr/product/EP4389-CUSA17245_00-KOAFATEEDITIONEU",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/3Qv8BYadCG9vOx8FqKAvmZea.png"
-    },
-    {
       "id": "EP1003-PPSA01670_00-DE1CDXDLOOPDELUX",
       "title": "DEATHLOOP Deluxe Edition",
       "platform": "PS4",
@@ -3838,19 +3838,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/1917/375ad062543d1b0cb5fa42b64b0ecc36b878e771a2352ab6.jpg"
     },
     {
-      "id": "EP0281-PPSA15483_00-0554484255868355",
-      "title": "DreamWorks All-Star Kart Racing",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 9.99,
-      "originalPrice": 39.99,
-      "currency": "EUR",
-      "discountPercentage": 75,
-      "url": "https://store.playstation.com/fr-fr/product/EP0281-PPSA15483_00-0554484255868355",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202309/2010/2da03c299c2c14c356d175ec8050b67c0b786a59364543d7.jpg"
-    },
-    {
       "id": "EP1063-PPSA04104_00-MRKDIGITALDELUXE",
       "title": "MONARK Digital Deluxe Edition",
       "platform": "PS4",
@@ -3903,6 +3890,19 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202305/3115/17dfd3075221daeceecdecfee246db62bd51430abbfd69e8.png"
     },
     {
+      "id": "EP1003-CUSA08779_00-BLKHRT0000000000",
+      "title": "Dishonored®: Death of the Outsider™",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 5.99,
+      "originalPrice": 29.99,
+      "currency": "EUR",
+      "discountPercentage": 80,
+      "url": "https://store.playstation.com/fr-fr/product/EP1003-CUSA08779_00-BLKHRT0000000000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2920/WGeG8QUapXBge9N3BTkP2vqp.png"
+    },
+    {
       "id": "EP0006-CUSA01934_00-PVZGW2BASEGAME00",
       "title": "Plants vs. Zombies™ Garden Warfare 2",
       "platform": "PS4",
@@ -3914,6 +3914,18 @@
       "discountPercentage": 70,
       "url": "https://store.playstation.com/fr-fr/product/EP0006-CUSA01934_00-PVZGW2BASEGAME00",
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2621/Rl9LyTXuDEgnwXsy1SzBTQmS.png"
+    },
+    {
+      "id": "EP4064-CUSA04022_00-WORMSDCBN0000000",
+      "title": "Worms Battlegrounds + Worms W.M.D",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 6.99,
+      "originalPrice": 34.99,
+      "currency": "EUR",
+      "discountPercentage": 80,
+      "url": "https://store.playstation.com/fr-fr/product/EP4064-CUSA04022_00-WORMSDCBN0000000"
     },
     {
       "id": "EP0082-CUSA23909_00-CHRONOCROSS00000",
@@ -3953,19 +3965,6 @@
       "discountPercentage": 50,
       "url": "https://store.playstation.com/fr-fr/product/EP0700-PPSA07930_00-UNKNOWN90000GAME",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202407/2914/c22f16bdd7899c8a03ff1184248be1ec07acd20cc87c7eb5.jpg"
-    },
-    {
-      "id": "EP2711-PPSA04892_00-TCHIA000000PS5EU",
-      "title": "Tchia (PS4 & PS5)",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 7.49,
-      "originalPrice": 29.99,
-      "currency": "EUR",
-      "discountPercentage": 75,
-      "url": "https://store.playstation.com/fr-fr/product/EP2711-PPSA04892_00-TCHIA000000PS5EU",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202301/2409/XwmZLLaR6ftglebvbHd8V3zz.JPG"
     },
     {
       "id": "EP3643-CUSA05773_00-0000000000000SSC",
@@ -4072,19 +4071,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/1408/9c55d908db9679e9f5ff31da8f04c67b42acfcd4ae0ecce9.jpg"
     },
     {
-      "id": "EP1003-CUSA08779_00-BLKHRT0000000000",
-      "title": "Dishonored®: Death of the Outsider™",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 5.99,
-      "originalPrice": 29.99,
-      "currency": "EUR",
-      "discountPercentage": 80,
-      "url": "https://store.playstation.com/fr-fr/product/EP1003-CUSA08779_00-BLKHRT0000000000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2920/WGeG8QUapXBge9N3BTkP2vqp.png"
-    },
-    {
       "id": "EP1003-CUSA04482_00-PREYPS4FULLGAME1",
       "title": "Prey",
       "platform": "PS4",
@@ -4121,6 +4107,19 @@
       "discountPercentage": 80,
       "url": "https://store.playstation.com/fr-fr/product/EP4389-CUSA08366_00-TITANQUEST000000",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202403/0716/421d0d36b53aff7eb5077c4d3e09a6fac84b003e6ab52840.jpg"
+    },
+    {
+      "id": "EP2711-PPSA04892_00-TCHIA000000PS5EU",
+      "title": "Tchia (PS4 & PS5)",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 7.49,
+      "originalPrice": 29.99,
+      "currency": "EUR",
+      "discountPercentage": 75,
+      "url": "https://store.playstation.com/fr-fr/product/EP2711-PPSA04892_00-TCHIA000000PS5EU",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202301/2409/XwmZLLaR6ftglebvbHd8V3zz.JPG"
     },
     {
       "id": "EP0177-PPSA16196_00-P5TPS5EU00DELUXE",
@@ -4378,6 +4377,18 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0312/683bf181bafe3d863e6bf19c6bade77411196c29c8e37a0c.jpg"
     },
     {
+      "id": "EP4108-CUSA06639_00-PIECEGAMEEU00000",
+      "title": "DYNASTY WARRIORS: Godseekers",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 17.99,
+      "originalPrice": 59.99,
+      "currency": "EUR",
+      "discountPercentage": 70,
+      "url": "https://store.playstation.com/fr-fr/product/EP4108-CUSA06639_00-PIECEGAMEEU00000"
+    },
+    {
       "id": "EP0177-PPSA06455_00-RYUISHINDX000000",
       "title": "Like a Dragon: Ishin! Digital Deluxe Edition PS4 & PS5",
       "platform": "PS4",
@@ -4415,16 +4426,17 @@
       "url": "https://store.playstation.com/fr-fr/product/EP4947-CUSA15055_00-CONCEPTION1EU000"
     },
     {
-      "id": "EP4064-CUSA04022_00-WORMSDCBN0000000",
-      "title": "Worms Battlegrounds + Worms W.M.D",
+      "id": "EP0082-CUSA00250_00-B000000000000923",
+      "title": "Thief",
       "platform": "PS4",
       "store": "PlayStation Store",
       "region": "FR",
-      "currentPrice": 6.99,
-      "originalPrice": 34.99,
+      "currentPrice": 2.99,
+      "originalPrice": 19.99,
       "currency": "EUR",
-      "discountPercentage": 80,
-      "url": "https://store.playstation.com/fr-fr/product/EP4064-CUSA04022_00-WORMSDCBN0000000"
+      "discountPercentage": 85,
+      "url": "https://store.playstation.com/fr-fr/product/EP0082-CUSA00250_00-B000000000000923",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202309/0517/c166ea6133806a6607845a4444aa17d6977c85ed72b5a2bb.png"
     },
     {
       "id": "EP3862-PPSA15554_00-DEADCELLSPS5SIEE",
@@ -4453,17 +4465,16 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202507/3116/e88b7311db2c53cb96bf11a8cf730609cfdac8dc0fa4eb83.jpg"
     },
     {
-      "id": "EP0082-PPSA09452_00-STRASHDXEPS50001",
-      "title": "Infinity Strash: DRAGON QUEST The Adventure of Dai - Édition numérique deluxe PS4 & PS5",
+      "id": "EP0006-CUSA00168_00-NFS14000PS4000EU",
+      "title": "Need for Speed™ Rivals",
       "platform": "PS4",
       "store": "PlayStation Store",
       "region": "FR",
-      "currentPrice": 25.99,
-      "originalPrice": 64.99,
+      "currentPrice": 5.99,
+      "originalPrice": 19.99,
       "currency": "EUR",
-      "discountPercentage": 60,
-      "url": "https://store.playstation.com/fr-fr/product/EP0082-PPSA09452_00-STRASHDXEPS50001",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2407/4f1578af7bbed5aa4bb5343ce253b2115302cfc9dfe91f94.jpg"
+      "discountPercentage": 70,
+      "url": "https://store.playstation.com/fr-fr/product/EP0006-CUSA00168_00-NFS14000PS4000EU"
     },
     {
       "id": "EP6468-CUSA26347_00-3105465408023069",
@@ -4582,17 +4593,17 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202107/2717/6kocG7zxW91SotaqXs1bgQ1E.jpg"
     },
     {
-      "id": "EP0082-CUSA00250_00-B000000000000923",
-      "title": "Thief",
+      "id": "EP1001-CUSA29441_00-MMSLEGENDARY0000",
+      "title": "Marvel's Midnight Suns Édition Légendaire sur PS4™",
       "platform": "PS4",
       "store": "PlayStation Store",
       "region": "FR",
-      "currentPrice": 2.99,
-      "originalPrice": 19.99,
+      "currentPrice": 19.99,
+      "originalPrice": 99.99,
       "currency": "EUR",
-      "discountPercentage": 85,
-      "url": "https://store.playstation.com/fr-fr/product/EP0082-CUSA00250_00-B000000000000923",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202309/0517/c166ea6133806a6607845a4444aa17d6977c85ed72b5a2bb.png"
+      "discountPercentage": 80,
+      "url": "https://store.playstation.com/fr-fr/product/EP1001-CUSA29441_00-MMSLEGENDARY0000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202205/2701/0cpZwWGnB4EUJVQZGHvnEAZs.jpg"
     },
     {
       "id": "EP8204-PPSA28507_00-IREMCOLLECT03PS5",
@@ -4658,6 +4669,19 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202205/1307/dDYNE8QNuXQw6s7JA8j2vk8J.png"
     },
     {
+      "id": "EP0082-PPSA09452_00-STRASHDXEPS50001",
+      "title": "Infinity Strash: DRAGON QUEST The Adventure of Dai - Édition numérique deluxe PS4 & PS5",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 25.99,
+      "originalPrice": 64.99,
+      "currency": "EUR",
+      "discountPercentage": 60,
+      "url": "https://store.playstation.com/fr-fr/product/EP0082-PPSA09452_00-STRASHDXEPS50001",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2407/4f1578af7bbed5aa4bb5343ce253b2115302cfc9dfe91f94.jpg"
+    },
+    {
       "id": "EP0082-CUSA01836_00-DXMANKINDIVIDED0",
       "title": "Deus Ex: Mankind Divided",
       "platform": "PS4",
@@ -4720,18 +4744,6 @@
       "discountPercentage": 75,
       "url": "https://store.playstation.com/fr-fr/product/EP4139-CUSA17732_00-EMPIREOFSINEU001",
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/0815/ZqFslrYFZ8KMkQDyjHg0AggZ.png"
-    },
-    {
-      "id": "EP0006-CUSA00168_00-NFS14000PS4000EU",
-      "title": "Need for Speed™ Rivals",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 5.99,
-      "originalPrice": 19.99,
-      "currency": "EUR",
-      "discountPercentage": 70,
-      "url": "https://store.playstation.com/fr-fr/product/EP0006-CUSA00168_00-NFS14000PS4000EU"
     },
     {
       "id": "EP0700-CUSA18683_00-GUNDAMVSMBENG001",
@@ -4862,6 +4874,19 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202604/1012/6c116b2a2d50263e96694386bd20f81a4eef608a4cd42f5a.jpg"
     },
     {
+      "id": "EP0082-PPSA07275_00-VEPS5DDXEP000001",
+      "title": "VALKYRIE ELYSIUM - Digital Deluxe Edition PS4 & PS5",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 33.99,
+      "originalPrice": 84.99,
+      "currency": "EUR",
+      "discountPercentage": 60,
+      "url": "https://store.playstation.com/fr-fr/product/EP0082-PPSA07275_00-VEPS5DDXEP000001",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202203/0406/AiGtpzAtguXcaEjQjpf88s6Q.png"
+    },
+    {
       "id": "EP2005-PPSA07613_00-0851281021336523",
       "title": "Sword and Fairy: Together Forever PS4™ & PS5™",
       "platform": "PS4",
@@ -4953,18 +4978,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/2G7FtAqWxKiJvUMESgyAIml5.png"
     },
     {
-      "id": "EP1018-CUSA13509_00-THELEGOMOVIE2019",
-      "title": "La Grande Aventure LEGO 2 : Le Jeu Vidéo",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 5.19,
-      "originalPrice": 39.99,
-      "currency": "EUR",
-      "discountPercentage": 87,
-      "url": "https://store.playstation.com/fr-fr/product/EP1018-CUSA13509_00-THELEGOMOVIE2019"
-    },
-    {
       "id": "EP2377-CUSA09991_00-JWEPARKEDITION00",
       "title": "Jurassic World Evolution : Édition Jurassic Park",
       "platform": "PS4",
@@ -5040,19 +5053,6 @@
       "discountPercentage": 85,
       "url": "https://store.playstation.com/fr-fr/product/EP0700-CUSA10246_00-CODEVEINDELUXE00",
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202009/2919/163X7w87V0fD5okYWNBgyQDV.png"
-    },
-    {
-      "id": "EP1001-CUSA29441_00-CODA000000000000",
-      "title": "Marvel's Midnight Suns sur PS4™",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 10.49,
-      "originalPrice": 69.99,
-      "currency": "EUR",
-      "discountPercentage": 85,
-      "url": "https://store.playstation.com/fr-fr/product/EP1001-CUSA29441_00-CODA000000000000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0721/JxMLUNWYIKHYsyj9DbQgJwbg.png"
     },
     {
       "id": "EP0082-CUSA29510_00-CIRSBASEGAMESIEE",
@@ -5169,19 +5169,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202210/2618/mS0WV2h3oKayiuUYmwoMM4T6.jpg"
     },
     {
-      "id": "EP4133-PPSA02981_00-GREEDFALLGOLDEDI",
-      "title": "GreedFall - Gold Edition",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 9.99,
-      "originalPrice": 39.99,
-      "currency": "EUR",
-      "discountPercentage": 75,
-      "url": "https://store.playstation.com/fr-fr/product/EP4133-PPSA02981_00-GREEDFALLGOLDEDI",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202106/2214/JrWJjjCXqHRWXFgMzbWZZVuC.jpg"
-    },
-    {
       "id": "EP0001-PPSA01516_00-STANDARDEDITION0",
       "title": "Tom Clancy’s Rainbow Six® Extraction PS4 & PS5",
       "platform": "PS4",
@@ -5218,6 +5205,19 @@
       "discountPercentage": 80,
       "url": "https://store.playstation.com/fr-fr/product/EP1024-CUSA06937_00-ZEROESCAPE999ZEN",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202203/2518/uc7qZXvpOhoJnm29IgotWTKL.png"
+    },
+    {
+      "id": "UP1018-PPSA05834_00-QUIDDITCH0000000",
+      "title": "Harry Potter: Champions de Quidditch PS4 & PS5",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 4.49,
+      "originalPrice": 29.99,
+      "currency": "EUR",
+      "discountPercentage": 85,
+      "url": "https://store.playstation.com/fr-fr/product/UP1018-PPSA05834_00-QUIDDITCH0000000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202411/0518/f88f03bdf825341c718d22854e3e055f5d4455664addd207.png"
     },
     {
       "id": "EP2104-PPSA01503_00-BSNAX60962576975",
@@ -5347,32 +5347,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202109/3014/3zIO2wwbMzHeM9e2akYdXE0m.jpg"
     },
     {
-      "id": "EP0082-PPSA03840_00-TORDPEPS5EU00000",
-      "title": "Tactics Ogre: Reborn Digital Premium Edition PS4&PS5",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 17.99,
-      "originalPrice": 59.99,
-      "currency": "EUR",
-      "discountPercentage": 70,
-      "url": "https://store.playstation.com/fr-fr/product/EP0082-PPSA03840_00-TORDPEPS5EU00000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/0210/R33Y7MgniAwG00hFFSHxBw9o.png"
-    },
-    {
-      "id": "EP0290-CUSA26922_00-GODFALLULTIMATE0",
-      "title": "Godfall Ultimate Edition",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 13.99,
-      "originalPrice": 39.99,
-      "currency": "EUR",
-      "discountPercentage": 65,
-      "url": "https://store.playstation.com/fr-fr/product/EP0290-CUSA26922_00-GODFALLULTIMATE0",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2822/GAh3Cq2LoAxkvaokXTxQCuG2.jpg"
-    },
-    {
       "id": "EP8204-CUSA20681_00-DARIUSBURSTACEEU",
       "title": "DARIUSBURST: Another Chronicle EX+",
       "platform": "PS4",
@@ -5448,6 +5422,19 @@
       "discountPercentage": 60,
       "url": "https://store.playstation.com/fr-fr/product/EP0082-CUSA27400_00-VOCTIDR000000001",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202106/1417/8zCvNv2N7F3WSjDtj5Yywsas.png"
+    },
+    {
+      "id": "EP1001-CUSA29441_00-CODA000000000000",
+      "title": "Marvel's Midnight Suns sur PS4™",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 10.49,
+      "originalPrice": 69.99,
+      "currency": "EUR",
+      "discountPercentage": 85,
+      "url": "https://store.playstation.com/fr-fr/product/EP1001-CUSA29441_00-CODA000000000000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0721/JxMLUNWYIKHYsyj9DbQgJwbg.png"
     },
     {
       "id": "EP2866-PPSA07226_00-PSCATANBOARDGAME",
@@ -5550,6 +5537,19 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202312/0518/61f6b74f63ff1f16bf8ff2a1ad73f0627632cf72d7467725.png"
     },
     {
+      "id": "EP0177-CUSA16429_00-SAKURAWARS000000",
+      "title": "Sakura Wars",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 8.99,
+      "originalPrice": 59.99,
+      "currency": "EUR",
+      "discountPercentage": 85,
+      "url": "https://store.playstation.com/fr-fr/product/EP0177-CUSA16429_00-SAKURAWARS000000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/b4AaOEp1swZGx25i0riWlNlF.png"
+    },
+    {
       "id": "EB0909-CUSA48859_00-0312319978879254",
       "title": "Taxi Simulator Driver: NY City Rides",
       "platform": "PS4",
@@ -5563,17 +5563,17 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202410/1013/f338f2d98baf04bc3996b52c810539695f944143aef96837.jpg"
     },
     {
-      "id": "UP1018-PPSA05834_00-QUIDDITCH0000000",
-      "title": "Harry Potter: Champions de Quidditch PS4 & PS5",
+      "id": "EP4133-PPSA02981_00-GREEDFALLGOLDEDI",
+      "title": "GreedFall - Gold Edition",
       "platform": "PS4",
       "store": "PlayStation Store",
       "region": "FR",
-      "currentPrice": 4.49,
-      "originalPrice": 29.99,
+      "currentPrice": 9.99,
+      "originalPrice": 39.99,
       "currency": "EUR",
-      "discountPercentage": 85,
-      "url": "https://store.playstation.com/fr-fr/product/UP1018-PPSA05834_00-QUIDDITCH0000000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202411/0518/f88f03bdf825341c718d22854e3e055f5d4455664addd207.png"
+      "discountPercentage": 75,
+      "url": "https://store.playstation.com/fr-fr/product/EP4133-PPSA02981_00-GREEDFALLGOLDEDI",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202106/2214/JrWJjjCXqHRWXFgMzbWZZVuC.jpg"
     },
     {
       "id": "EP0700-CUSA05033_00-SWORDARTHR0000EU",
@@ -5627,19 +5627,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202412/1306/ece4f610bbded85590c3890739fc0da2c6e9528d00c68f95.jpg"
     },
     {
-      "id": "EP7860-CUSA34949_00-0509191498721696",
-      "title": "Adventure Llama Bundle",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 6.24,
-      "originalPrice": 24.99,
-      "currency": "EUR",
-      "discountPercentage": 75,
-      "url": "https://store.playstation.com/fr-fr/product/EP7860-CUSA34949_00-0509191498721696",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202507/1116/c71975f8704c256eb1add37885ad25ae2c1826a34bf064a0.png"
-    },
-    {
       "id": "EP0700-CUSA12452_00-MKD0000000000001",
       "title": "TOKYO GHOUL:re [CALL to EXIST]",
       "platform": "PS4",
@@ -5665,6 +5652,18 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202009/2921/dWk9C2fxY1rYlsIoj3KBJXG9.png"
     },
     {
+      "id": "EP1018-CUSA13509_00-THELEGOMOVIE2019",
+      "title": "La Grande Aventure LEGO 2 : Le Jeu Vidéo",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 5.19,
+      "originalPrice": 39.99,
+      "currency": "EUR",
+      "discountPercentage": 87,
+      "url": "https://store.playstation.com/fr-fr/product/EP1018-CUSA13509_00-THELEGOMOVIE2019"
+    },
+    {
       "id": "EP6344-CUSA24490_00-TOYSOLDIERSHDPS4",
       "title": "Toy Soldiers HD",
       "platform": "PS4",
@@ -5676,6 +5675,19 @@
       "discountPercentage": 67,
       "url": "https://store.playstation.com/fr-fr/product/EP6344-CUSA24490_00-TOYSOLDIERSHDPS4",
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202110/2213/5HPV6dfCEu84gypnvc79NIOL.png"
+    },
+    {
+      "id": "UP3643-PPSA15319_00-0262243401895881",
+      "title": "The Plucky Squire x The Swords of Ditto: Mormo's Curse Bundle",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 8.74,
+      "originalPrice": 34.99,
+      "currency": "EUR",
+      "discountPercentage": 75,
+      "url": "https://store.playstation.com/fr-fr/product/UP3643-PPSA15319_00-0262243401895881",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2623/a8851d2e9a0db0f62fd5d1628939563edaffbdfff05efb3e.png"
     },
     {
       "id": "EP5205-CUSA34152_00-0472824749946652",
@@ -5857,6 +5869,19 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/1914/b16c22f37b81019d12a627f1149d892a0b6420cf8853123b.jpg"
     },
     {
+      "id": "EP0290-CUSA26922_00-GODFALLULTIMATE0",
+      "title": "Godfall Ultimate Edition",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 13.99,
+      "originalPrice": 39.99,
+      "currency": "EUR",
+      "discountPercentage": 65,
+      "url": "https://store.playstation.com/fr-fr/product/EP0290-CUSA26922_00-GODFALLULTIMATE0",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2822/GAh3Cq2LoAxkvaokXTxQCuG2.jpg"
+    },
+    {
       "id": "EP5938-CUSA44213_00-BLAZINGSTRIKEPS4",
       "title": "Blazing Strike",
       "platform": "PS4",
@@ -5997,19 +6022,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2013/5196c205575943057a12f05682297e60942478935ae03b58.jpg"
     },
     {
-      "id": "EP0082-PPSA07275_00-VEPS5DDXEP000001",
-      "title": "VALKYRIE ELYSIUM - Digital Deluxe Edition PS4 & PS5",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 33.99,
-      "originalPrice": 84.99,
-      "currency": "EUR",
-      "discountPercentage": 60,
-      "url": "https://store.playstation.com/fr-fr/product/EP0082-PPSA07275_00-VEPS5DDXEP000001",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202203/0406/AiGtpzAtguXcaEjQjpf88s6Q.png"
-    },
-    {
       "id": "EP3392-PPSA10602_00-9426288420472068",
       "title": "After the Fall® - Complete Edition",
       "platform": "PS4",
@@ -6124,19 +6136,6 @@
       "discountPercentage": 60,
       "url": "https://store.playstation.com/fr-fr/product/EP5609-CUSA48965_00-0491636107761153",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202412/0511/a5fa19009289ae66723b3d27bf143d9ccdae84767140949e.jpg"
-    },
-    {
-      "id": "EP8204-PPSA16530_00-IREMCOLL000001EU",
-      "title": "Irem Collection Volume 1 PS4 & PS5",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 6.24,
-      "originalPrice": 24.99,
-      "currency": "EUR",
-      "discountPercentage": 75,
-      "url": "https://store.playstation.com/fr-fr/product/EP8204-PPSA16530_00-IREMCOLL000001EU",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/1615/509fb845daa787467f4b9f9b3f05df5137c1c0aaba772928.jpg"
     },
     {
       "id": "EP1063-CUSA20034_00-DIGITALDELUXE000",
@@ -6292,19 +6291,6 @@
       "url": "https://store.playstation.com/fr-fr/product/EP0082-CUSA09651_00-SAGASCARLETHD001"
     },
     {
-      "id": "EP0177-CUSA16429_00-SAKURAWARS000000",
-      "title": "Sakura Wars",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 8.99,
-      "originalPrice": 59.99,
-      "currency": "EUR",
-      "discountPercentage": 85,
-      "url": "https://store.playstation.com/fr-fr/product/EP0177-CUSA16429_00-SAKURAWARS000000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/b4AaOEp1swZGx25i0riWlNlF.png"
-    },
-    {
       "id": "EP3678-PPSA03947_00-9125680150485744",
       "title": "DreamWorks Dragons : Légendes des neuf royaumes",
       "platform": "PS4",
@@ -6367,6 +6353,19 @@
       "currency": "EUR",
       "discountPercentage": 84,
       "url": "https://store.playstation.com/fr-fr/product/EP0700-CUSA08054_00-SEVENDEADLYSINS0"
+    },
+    {
+      "id": "EP3111-PPSA24213_00-JANDUSOFT0000001",
+      "title": "Abathor",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 7.49,
+      "originalPrice": 14.99,
+      "currency": "EUR",
+      "discountPercentage": 50,
+      "url": "https://store.playstation.com/fr-fr/product/EP3111-PPSA24213_00-JANDUSOFT0000001",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/2709/4e100e11777f395a7e9b20bbd1268e45ab8689fbbbbadcfb.jpg"
     },
     {
       "id": "HP5035-PPSA23836_00-LOVETOOEASILY000",
@@ -6537,6 +6536,19 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202012/0422/LQzvDNPaooCaeyoDObu6mVfO.png"
     },
     {
+      "id": "EP1063-PPSA14428_00-CRYDIGITALDELUXE",
+      "title": "CRYMACHINA Digital Deluxe Edition",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 31.99,
+      "originalPrice": 79.99,
+      "currency": "EUR",
+      "discountPercentage": 60,
+      "url": "https://store.playstation.com/fr-fr/product/EP1063-PPSA14428_00-CRYDIGITALDELUXE",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202309/0800/c8dc003a50dc8087f9a63ba769442f2f13a3b3349a505953.png"
+    },
+    {
       "id": "EP4108-CUSA16896_00-APPA15DX00000000",
       "title": "Atelier Escha & Logy: Alchemists of the Dusk Sky DX",
       "platform": "PS4",
@@ -6584,6 +6596,19 @@
       "discountPercentage": 60,
       "url": "https://store.playstation.com/fr-fr/product/EP0082-CUSA30487_00-VOCTFM0000000001",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202112/1708/ZJ2qm9JanX27vYhs6poD6aJ9.png"
+    },
+    {
+      "id": "EP4947-CUSA31380_00-AI20000000000000",
+      "title": "AI: THE SOMNIUM FILES - nirvanA Initiative",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 9.99,
+      "originalPrice": 39.99,
+      "currency": "EUR",
+      "discountPercentage": 75,
+      "url": "https://store.playstation.com/fr-fr/product/EP4947-CUSA31380_00-AI20000000000000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202203/2203/1TwmcUL5fhe2au9NDzeHzRuj.jpg"
     },
     {
       "id": "EP6260-PPSA05916_00-2963558463989144",
@@ -6651,6 +6676,18 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2623/caa27633839d1a6a82a36b20dd4a8045c5cea0e982efea2e.png"
     },
     {
+      "id": "EP1156-CUSA04094_00-CRYPTNECRODANCER",
+      "title": "Crypt of the NecroDancer",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 2.99,
+      "originalPrice": 14.99,
+      "currency": "EUR",
+      "discountPercentage": 80,
+      "url": "https://store.playstation.com/fr-fr/product/EP1156-CUSA04094_00-CRYPTNECRODANCER"
+    },
+    {
       "id": "EP6665-CUSA33241_00-VTMS000000000000",
       "title": "Vampire: The Masquerade - Swansong",
       "platform": "PS4",
@@ -6677,19 +6714,6 @@
       "imageUrl": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA05778_00/4/i_27f4ca30f73acaffd4f4f58bf0059667498da057801469ac44bc71360b31726b/i/pic0.png"
     },
     {
-      "id": "EP4008-CUSA12214_00-PFSSIEE000000000",
-      "title": "Pro Fishing Simulator",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 0.99,
-      "originalPrice": 9.99,
-      "currency": "EUR",
-      "discountPercentage": 90,
-      "url": "https://store.playstation.com/fr-fr/product/EP4008-CUSA12214_00-PFSSIEE000000000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/1513/1SzCPUj3L9cZqxgmprMCjPqc.jpg"
-    },
-    {
       "id": "EP0917-CUSA25663_00-2877587790065279",
       "title": "Shadow Man Remastered",
       "platform": "PS4",
@@ -6714,6 +6738,19 @@
       "discountPercentage": 86,
       "url": "https://store.playstation.com/fr-fr/product/EP8204-CUSA32874_00-TURRICANCONSOLE1",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202207/0715/nwqNn1aFWcEmkdTLxiwGbbip.jpg"
+    },
+    {
+      "id": "EP4008-CUSA12214_00-PFSSIEE000000000",
+      "title": "Pro Fishing Simulator",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 0.99,
+      "originalPrice": 9.99,
+      "currency": "EUR",
+      "discountPercentage": 90,
+      "url": "https://store.playstation.com/fr-fr/product/EP4008-CUSA12214_00-PFSSIEE000000000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/1513/1SzCPUj3L9cZqxgmprMCjPqc.jpg"
     },
     {
       "id": "EP3678-PPSA15420_00-0358604349384690",
@@ -6752,6 +6789,19 @@
       "discountPercentage": 70,
       "url": "https://store.playstation.com/fr-fr/product/EP1965-CUSA43438_00-HAVEANICEDEATH00",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202312/0100/4b723cf4ed785842f27018eae4b0fc51ebeaa0c971c467dc.png"
+    },
+    {
+      "id": "EP1662-PPSA03556_00-0215549468794198",
+      "title": "Isonzo",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 7.49,
+      "originalPrice": 29.99,
+      "currency": "EUR",
+      "discountPercentage": 75,
+      "url": "https://store.playstation.com/fr-fr/product/EP1662-PPSA03556_00-0215549468794198",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202110/1210/SmYS03sh1aqEnJauHODwA3kT.png"
     },
     {
       "id": "EP1063-CUSA14697_00-LAPISLABYRINTHEU",
@@ -6829,19 +6879,6 @@
       "url": "https://store.playstation.com/fr-fr/product/EP1063-CUSA11854_00-APP0000000000001"
     },
     {
-      "id": "UP3643-PPSA15319_00-0262243401895881",
-      "title": "The Plucky Squire x The Swords of Ditto: Mormo's Curse Bundle",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 8.74,
-      "originalPrice": 34.99,
-      "currency": "EUR",
-      "discountPercentage": 75,
-      "url": "https://store.playstation.com/fr-fr/product/UP3643-PPSA15319_00-0262243401895881",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2623/a8851d2e9a0db0f62fd5d1628939563edaffbdfff05efb3e.png"
-    },
-    {
       "id": "EP5151-CUSA26704_00-FNORTHATLANTIC00",
       "title": "Fishing: North Atlantic",
       "platform": "PS4",
@@ -6902,19 +6939,6 @@
       "currency": "EUR",
       "discountPercentage": 85,
       "url": "https://store.playstation.com/fr-fr/product/EP0700-CUSA03415_00-GETEVENGAME00001"
-    },
-    {
-      "id": "EP2236-PPSA02854_00-THEPEDESTRIAN002",
-      "title": "The Pedestrian",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 3.99,
-      "originalPrice": 15.99,
-      "currency": "EUR",
-      "discountPercentage": 75,
-      "url": "https://store.playstation.com/fr-fr/product/EP2236-PPSA02854_00-THEPEDESTRIAN002",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202011/0922/ak4zMWDeKU7GGsGweFrc26oN.jpg"
     },
     {
       "id": "EP6665-PPSA03340_00-TDF2100000000000",
@@ -7032,19 +7056,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/3013/1e85db434e348bd4fcf475fa212eaff0c7fcb674d408fda4.jpg"
     },
     {
-      "id": "EP3111-PPSA24213_00-JANDUSOFT0000001",
-      "title": "Abathor",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 7.49,
-      "originalPrice": 14.99,
-      "currency": "EUR",
-      "discountPercentage": 50,
-      "url": "https://store.playstation.com/fr-fr/product/EP3111-PPSA24213_00-JANDUSOFT0000001",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/2709/4e100e11777f395a7e9b20bbd1268e45ab8689fbbbbadcfb.jpg"
-    },
-    {
       "id": "EP6665-PPSA05057_00-CLASHDELUXE00001",
       "title": "Clash - Zeno Edition",
       "platform": "PS4",
@@ -7071,18 +7082,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202012/0422/LQzvDNPaooCaeyoDObu6mVfO.png"
     },
     {
-      "id": "EP1156-CUSA04094_00-CRYPTNECRODANCER",
-      "title": "Crypt of the NecroDancer",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 2.99,
-      "originalPrice": 14.99,
-      "currency": "EUR",
-      "discountPercentage": 80,
-      "url": "https://store.playstation.com/fr-fr/product/EP1156-CUSA04094_00-CRYPTNECRODANCER"
-    },
-    {
       "id": "EP1003-CUSA13094_00-YOUNGBLOODDELUXE",
       "title": "Wolfenstein: Youngblood Deluxe Edition (Version internationale)",
       "platform": "PS4",
@@ -7096,6 +7095,19 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202012/2112/VejHXSUSHXNmSU8YwlHDHUv6.jpg"
     },
     {
+      "id": "EP2236-PPSA02854_00-THEPEDESTRIAN002",
+      "title": "The Pedestrian",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 3.99,
+      "originalPrice": 15.99,
+      "currency": "EUR",
+      "discountPercentage": 75,
+      "url": "https://store.playstation.com/fr-fr/product/EP2236-PPSA02854_00-THEPEDESTRIAN002",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202011/0922/ak4zMWDeKU7GGsGweFrc26oN.jpg"
+    },
+    {
       "id": "UB1012-CUSA52873_00-0588931754516203",
       "title": "THE POOLS",
       "platform": "PS4",
@@ -7107,6 +7119,19 @@
       "discountPercentage": 55,
       "url": "https://store.playstation.com/fr-fr/product/UB1012-CUSA52873_00-0588931754516203",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202412/1710/b75a06041fa702bf7e09bec6440f87225509d94119bc66d4.jpg"
+    },
+    {
+      "id": "EP2363-PPSA24196_00-EU0DSINKER000PS5",
+      "title": "Dragon Sinker: Descendants of Legend",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 7.49,
+      "originalPrice": 14.99,
+      "currency": "EUR",
+      "discountPercentage": 50,
+      "url": "https://store.playstation.com/fr-fr/product/EP2363-PPSA24196_00-EU0DSINKER000PS5",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202407/1008/5b3e1955b55bff431f995199e6005d2c859be67b0a5a5628.png"
     },
     {
       "id": "JP0013-PPSA24127_00-JP0DTAKERS000PS5",
@@ -7186,19 +7211,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/2209/yaHzJ6DN2ycLTYCFyFKCZf4F.jpg"
     },
     {
-      "id": "EP4947-CUSA31380_00-AI20000000000000",
-      "title": "AI: THE SOMNIUM FILES - nirvanA Initiative",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 9.99,
-      "originalPrice": 39.99,
-      "currency": "EUR",
-      "discountPercentage": 75,
-      "url": "https://store.playstation.com/fr-fr/product/EP4947-CUSA31380_00-AI20000000000000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202203/2203/1TwmcUL5fhe2au9NDzeHzRuj.jpg"
-    },
-    {
       "id": "EP6665-PPSA13694_00-AH00000000000000",
       "title": "Animal Hospital",
       "platform": "PS4",
@@ -7210,18 +7222,6 @@
       "discountPercentage": 75,
       "url": "https://store.playstation.com/fr-fr/product/EP6665-PPSA13694_00-AH00000000000000",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/0613/cb596edf9fb6035792f2b921a4ad291eb4547a1081649da6.jpg"
-    },
-    {
-      "id": "EP0102-CUSA08259_00-RCC12BUNDLE00001",
-      "title": "Mega Man Legacy Collection 1 & 2 Combo Pack",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 9.99,
-      "originalPrice": 24.99,
-      "currency": "EUR",
-      "discountPercentage": 60,
-      "url": "https://store.playstation.com/fr-fr/product/EP0102-CUSA08259_00-RCC12BUNDLE00001"
     },
     {
       "id": "EP6260-PPSA05975_00-0317409282769229",
@@ -7354,19 +7354,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2213/9f4bcb52f8fa4b2acf6aeb35e0063b089d802aaab38152db.jpg"
     },
     {
-      "id": "EP1063-PPSA14428_00-CRYDIGITALDELUXE",
-      "title": "CRYMACHINA Digital Deluxe Edition",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 31.99,
-      "originalPrice": 79.99,
-      "currency": "EUR",
-      "discountPercentage": 60,
-      "url": "https://store.playstation.com/fr-fr/product/EP1063-PPSA14428_00-CRYDIGITALDELUXE",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202309/0800/c8dc003a50dc8087f9a63ba769442f2f13a3b3349a505953.png"
-    },
-    {
       "id": "EP4908-CUSA13908_00-LOSTWORDSGAME000",
       "title": "Lost Words: Beyond the Page",
       "platform": "PS4",
@@ -7391,6 +7378,19 @@
       "discountPercentage": 50,
       "url": "https://store.playstation.com/fr-fr/product/EP4902-CUSA24744_00-2736236915304580",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202110/2213/mwbiTNWDhbQVg4z9ST5NmbRF.jpg"
+    },
+    {
+      "id": "EP8204-PPSA16530_00-IREMCOLL000001EU",
+      "title": "Irem Collection Volume 1 PS4 & PS5",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 6.24,
+      "originalPrice": 24.99,
+      "currency": "EUR",
+      "discountPercentage": 75,
+      "url": "https://store.playstation.com/fr-fr/product/EP8204-PPSA16530_00-IREMCOLL000001EU",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/1615/509fb845daa787467f4b9f9b3f05df5137c1c0aaba772928.jpg"
     },
     {
       "id": "EP8204-PPSA24705_00-IREMCOLLECTXXPS5",
@@ -7710,6 +7710,19 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202411/2222/58e33cb078f121601abe72ebf5f76a2d94d8c7a45d2cf2fa.png"
     },
     {
+      "id": "EP5733-CUSA30288_00-9364663270717852",
+      "title": "Vlad Circus: Descend into Madness",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 5.99,
+      "originalPrice": 19.99,
+      "currency": "EUR",
+      "discountPercentage": 70,
+      "url": "https://store.playstation.com/fr-fr/product/EP5733-CUSA30288_00-9364663270717852",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202207/0606/NAMoqHMn1BK2TwboWHbv0W9j.png"
+    },
+    {
       "id": "EP1024-CUSA07627_00-ZEROESCAPE000000",
       "title": "Zero Escape: Zero Time Dilemma",
       "platform": "PS4",
@@ -7899,6 +7912,19 @@
       "url": "https://store.playstation.com/fr-fr/product/EP8915-CUSA05045_00-JBGDRAWFULTWOPS4"
     },
     {
+      "id": "EP6083-PPSA05810_00-4235494782318734",
+      "title": "We Are OFK",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 5.99,
+      "originalPrice": 19.99,
+      "currency": "EUR",
+      "discountPercentage": 70,
+      "url": "https://store.playstation.com/fr-fr/product/EP6083-PPSA05810_00-4235494782318734",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202209/0803/zBnAmWBbU3ZdwauXNI089uUO.png"
+    },
+    {
       "id": "EP2632-CUSA13263_00-FELLSEALPSID2018",
       "title": "Fell Seal: Arbiter's Mark",
       "platform": "PS4",
@@ -7922,19 +7948,6 @@
       "currency": "EUR",
       "discountPercentage": 60,
       "url": "https://store.playstation.com/fr-fr/product/EP4068-CUSA09874_00-VRFC1EUBUNDLE001"
-    },
-    {
-      "id": "EP1662-PPSA03556_00-0215549468794198",
-      "title": "Isonzo",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 7.49,
-      "originalPrice": 29.99,
-      "currency": "EUR",
-      "discountPercentage": 75,
-      "url": "https://store.playstation.com/fr-fr/product/EP1662-PPSA03556_00-0215549468794198",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202110/1210/SmYS03sh1aqEnJauHODwA3kT.png"
     },
     {
       "id": "EP5938-PPSA07058_00-FINALVENDETTAPS5",
@@ -8178,6 +8191,18 @@
       "url": "https://store.playstation.com/fr-fr/product/EP4108-CUSA14014_00-APPA12TOTORI0000"
     },
     {
+      "id": "EP0102-CUSA08259_00-RCC12BUNDLE00001",
+      "title": "Mega Man Legacy Collection 1 & 2 Combo Pack",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 9.99,
+      "originalPrice": 24.99,
+      "currency": "EUR",
+      "discountPercentage": 60,
+      "url": "https://store.playstation.com/fr-fr/product/EP0102-CUSA08259_00-RCC12BUNDLE00001"
+    },
+    {
       "id": "EP0576-CUSA33147_00-KOF13PS4EU000000",
       "title": "THE KING OF FIGHTERS XIII GLOBAL MATCH",
       "platform": "PS4",
@@ -8202,6 +8227,19 @@
       "discountPercentage": 50,
       "url": "https://store.playstation.com/fr-fr/product/EP2885-PPSA20185_00-BUND1ORIGPS5SIEE",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202401/1818/7e9b21b13c2b614fe69a1af355946b6a1b21ae1e75158574.jpg"
+    },
+    {
+      "id": "EP7860-CUSA34949_00-0509191498721696",
+      "title": "Adventure Llama Bundle",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 6.24,
+      "originalPrice": 24.99,
+      "currency": "EUR",
+      "discountPercentage": 75,
+      "url": "https://store.playstation.com/fr-fr/product/EP7860-CUSA34949_00-0509191498721696",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202507/1116/c71975f8704c256eb1add37885ad25ae2c1826a34bf064a0.png"
     },
     {
       "id": "EP4008-CUSA04124_00-BRICKBREAKER0000",
@@ -8358,17 +8396,17 @@
       "url": "https://store.playstation.com/fr-fr/product/EP0036-CUSA12318_00-0000000000000000"
     },
     {
-      "id": "EP6083-PPSA05810_00-4235494782318734",
-      "title": "We Are OFK",
+      "id": "EP7816-PPSA15260_00-0063073300732616",
+      "title": "Volgarr the Viking II [PS4 & PS5]",
       "platform": "PS4",
       "store": "PlayStation Store",
       "region": "FR",
-      "currentPrice": 5.99,
+      "currentPrice": 4.99,
       "originalPrice": 19.99,
       "currency": "EUR",
-      "discountPercentage": 70,
-      "url": "https://store.playstation.com/fr-fr/product/EP6083-PPSA05810_00-4235494782318734",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202209/0803/zBnAmWBbU3ZdwauXNI089uUO.png"
+      "discountPercentage": 75,
+      "url": "https://store.playstation.com/fr-fr/product/EP7816-PPSA15260_00-0063073300732616",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2501/239cdaeedf73164b9abb21eaafc3f569126cac0b02170e94.png"
     },
     {
       "id": "EP1003-CUSA13449_00-CPILOT0000000000",
@@ -8475,16 +8513,16 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/2011/zvvEqRTkLYJlNEKLz4hjwbGz.jpg"
     },
     {
-      "id": "EP0082-CUSA13947_00-ROMANCINGSAGA3HD",
-      "title": "ROMANCING SAGA 3™",
+      "id": "EP3643-CUSA09536_00-0000000MINITGAME",
+      "title": "MINIT",
       "platform": "PS4",
       "store": "PlayStation Store",
       "region": "FR",
-      "currentPrice": 9.59,
-      "originalPrice": 31.99,
+      "currentPrice": 2.49,
+      "originalPrice": 9.99,
       "currency": "EUR",
-      "discountPercentage": 70,
-      "url": "https://store.playstation.com/fr-fr/product/EP0082-CUSA13947_00-ROMANCINGSAGA3HD"
+      "discountPercentage": 75,
+      "url": "https://store.playstation.com/fr-fr/product/EP3643-CUSA09536_00-0000000MINITGAME"
     },
     {
       "id": "EP4064-CUSA08055_00-AVENCOLONY000000",
@@ -8573,19 +8611,6 @@
       "discountPercentage": 80,
       "url": "https://store.playstation.com/fr-fr/product/EP4064-PPSA02849_00-9646093038180996",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202106/2511/hUHHg8eXziN5q59LMr0sVFyp.jpg"
-    },
-    {
-      "id": "EP2696-CUSA55665_00-0000000000000000",
-      "title": "My Horse Stories",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 3.99,
-      "originalPrice": 7.99,
-      "currency": "EUR",
-      "discountPercentage": 50,
-      "url": "https://store.playstation.com/fr-fr/product/EP2696-CUSA55665_00-0000000000000000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2907/766f9d634ce721999cdec83fb40b7d921e8898cc09bad061.jpg"
     },
     {
       "id": "EP4008-CUSA23640_00-0755691819965049",
@@ -8726,19 +8751,6 @@
       "url": "https://store.playstation.com/fr-fr/product/EP1063-CUSA08572_00-KBT4GAME00000001"
     },
     {
-      "id": "EP5733-CUSA30288_00-9364663270717852",
-      "title": "Vlad Circus: Descend into Madness",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 5.99,
-      "originalPrice": 19.99,
-      "currency": "EUR",
-      "discountPercentage": 70,
-      "url": "https://store.playstation.com/fr-fr/product/EP5733-CUSA30288_00-9364663270717852",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202207/0606/NAMoqHMn1BK2TwboWHbv0W9j.png"
-    },
-    {
       "id": "EP8923-CUSA20418_00-DAEEUUNRAILED001",
       "title": "UNRAILED!",
       "platform": "PS4",
@@ -8765,16 +8777,16 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202407/2510/d2a1188495bcf195b3b310f410ec235788d9adf2d0e3ac01.jpg"
     },
     {
-      "id": "EP3643-CUSA09536_00-0000000MINITGAME",
-      "title": "MINIT",
+      "id": "EP3643-CUSA05649_00-0000000000000000",
+      "title": "Mother Russia Bleeds",
       "platform": "PS4",
       "store": "PlayStation Store",
       "region": "FR",
-      "currentPrice": 2.49,
-      "originalPrice": 9.99,
+      "currentPrice": 2.59,
+      "originalPrice": 12.99,
       "currency": "EUR",
-      "discountPercentage": 75,
-      "url": "https://store.playstation.com/fr-fr/product/EP3643-CUSA09536_00-0000000MINITGAME"
+      "discountPercentage": 80,
+      "url": "https://store.playstation.com/fr-fr/product/EP3643-CUSA05649_00-0000000000000000"
     },
     {
       "id": "EP5506-CUSA15575_00-BIGDRUNKSATANICM",
@@ -9018,6 +9030,19 @@
       "discountPercentage": 90,
       "url": "https://store.playstation.com/fr-fr/product/EP4365-PPSA02814_00-0PORTROYALE4EXED",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202010/0514/QjrrTDke5fURbnSE0WqkoYmU.jpg"
+    },
+    {
+      "id": "EP7990-CUSA45480_00-0937128706992054",
+      "title": "Astebros",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 2.59,
+      "originalPrice": 12.99,
+      "currency": "EUR",
+      "discountPercentage": 80,
+      "url": "https://store.playstation.com/fr-fr/product/EP7990-CUSA45480_00-0937128706992054",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202401/2923/8e5f7dfdb10182c9dd0c3a51c742ace930f463684b1eaf6c.jpg"
     },
     {
       "id": "EP2630-CUSA14439_00-0000000000000000",
@@ -9428,6 +9453,19 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202104/1818/Smo30q1G2rnKLge4ZOiBA5jb.png"
     },
     {
+      "id": "EP2696-CUSA55665_00-0000000000000000",
+      "title": "My Horse Stories",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 3.99,
+      "originalPrice": 7.99,
+      "currency": "EUR",
+      "discountPercentage": 50,
+      "url": "https://store.playstation.com/fr-fr/product/EP2696-CUSA55665_00-0000000000000000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2907/766f9d634ce721999cdec83fb40b7d921e8898cc09bad061.jpg"
+    },
+    {
       "id": "EP8204-CUSA20666_00-TURRICANFLASHCEU",
       "title": "Turrican Flashback Collection",
       "platform": "PS4",
@@ -9605,19 +9643,6 @@
       "discountPercentage": 70,
       "url": "https://store.playstation.com/fr-fr/product/UB0245-CUSA53783_00-0582886651087260",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/1616/4d798a4148453b74f3194c5debb0f098d245df0a09a16561.png"
-    },
-    {
-      "id": "EP7990-CUSA45480_00-0937128706992054",
-      "title": "Astebros",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 2.59,
-      "originalPrice": 12.99,
-      "currency": "EUR",
-      "discountPercentage": 80,
-      "url": "https://store.playstation.com/fr-fr/product/EP7990-CUSA45480_00-0937128706992054",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202401/2923/8e5f7dfdb10182c9dd0c3a51c742ace930f463684b1eaf6c.jpg"
     },
     {
       "id": "EP4529-CUSA12596_00-ZOMBIEARMY4COMED",
@@ -9811,18 +9836,6 @@
       "discountPercentage": 80,
       "url": "https://store.playstation.com/fr-fr/product/EP6665-PPSA15733_00-WS00000000000000",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/0909/e7ecc26ebc6249ddf1958da97a6ea3283c2978a89954f465.jpg"
-    },
-    {
-      "id": "EP3643-CUSA05649_00-0000000000000000",
-      "title": "Mother Russia Bleeds",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 2.59,
-      "originalPrice": 12.99,
-      "currency": "EUR",
-      "discountPercentage": 80,
-      "url": "https://store.playstation.com/fr-fr/product/EP3643-CUSA05649_00-0000000000000000"
     },
     {
       "id": "EP5506-CUSA43389_00-LOCOPARENTIS0000",
@@ -10066,6 +10079,31 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0513/3306ec68c0f0a211168c01afa832d97215e0b2d3df275761.jpg"
     },
     {
+      "id": "EP0082-PPSA03840_00-TORDPEPS5EU00000",
+      "title": "Tactics Ogre: Reborn Digital Premium Edition PS4&PS5",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 17.99,
+      "originalPrice": 59.99,
+      "currency": "EUR",
+      "discountPercentage": 70,
+      "url": "https://store.playstation.com/fr-fr/product/EP0082-PPSA03840_00-TORDPEPS5EU00000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/0210/R33Y7MgniAwG00hFFSHxBw9o.png"
+    },
+    {
+      "id": "EP2038-CUSA17623_00-LODERUNNERLEGACY",
+      "title": "Lode Runner Legacy",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 5.99,
+      "originalPrice": 11.99,
+      "currency": "EUR",
+      "discountPercentage": 50,
+      "url": "https://store.playstation.com/fr-fr/product/EP2038-CUSA17623_00-LODERUNNERLEGACY"
+    },
+    {
       "id": "EP4389-CUSA13659_00-SKYDRIFTHDEU0000",
       "title": "Skydrift Infinity",
       "platform": "PS4",
@@ -10281,19 +10319,6 @@
       "discountPercentage": 60,
       "url": "https://store.playstation.com/fr-fr/product/EP0281-PPSA18192_00-0824982786117503",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1111/16e55cebb050a3eeacc7c7af291369774020a315ca023123.png"
-    },
-    {
-      "id": "EP4295-PPSA02876_00-0112819073083830",
-      "title": "Childhood Heroes - 3 en 1",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 9.99,
-      "originalPrice": 49.99,
-      "currency": "EUR",
-      "discountPercentage": 80,
-      "url": "https://store.playstation.com/fr-fr/product/EP4295-PPSA02876_00-0112819073083830",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2815/2baf0c592971c4ef2f40bfa20f960a5488911c3ed3035955.jpg"
     },
     {
       "id": "EP0114-PPSA02184_00-3770829666778947",
@@ -11022,6 +11047,19 @@
       "url": "https://store.playstation.com/fr-fr/product/EP4961-CUSA47127_00-CW4PS40000000001"
     },
     {
+      "id": "EP1245-PPSA03003_00-5237456648762342",
+      "title": "Devastator",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 2.79,
+      "originalPrice": 6.99,
+      "currency": "EUR",
+      "discountPercentage": 60,
+      "url": "https://store.playstation.com/fr-fr/product/EP1245-PPSA03003_00-5237456648762342",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202111/2612/J1a38xX8NHbd6l9AJ76el5NI.jpg"
+    },
+    {
       "id": "EP5335-CUSA27291_00-3370151209054650",
       "title": "Into A Dream",
       "platform": "PS4",
@@ -11378,6 +11416,19 @@
       "url": "https://store.playstation.com/fr-fr/product/EP3617-CUSA07804_00-FIREPROWRESTLING"
     },
     {
+      "id": "EP0811-CUSA17897_00-0628082151534672",
+      "title": "The Crown of Wu: Definitive Edition",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 4.99,
+      "originalPrice": 24.99,
+      "currency": "EUR",
+      "discountPercentage": 80,
+      "url": "https://store.playstation.com/fr-fr/product/EP0811-CUSA17897_00-0628082151534672",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202302/0211/13be71973a48e8edbb272d47d164398ba3abc869b17deed9.jpg"
+    },
+    {
       "id": "EP2483-CUSA05967_00-RHSDDPS4000000AE",
       "title": "Darkest Dungeon®: Ancestral Edition",
       "platform": "PS4",
@@ -11464,19 +11515,6 @@
       "discountPercentage": 80,
       "url": "https://store.playstation.com/fr-fr/product/EP6587-CUSA33930_00-1417669845851221",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202202/2215/okUqP8rQhy9sVOihLpFSIx1z.png"
-    },
-    {
-      "id": "EP6673-CUSA27806_00-1339547042502747",
-      "title": "REKT! High Octane Stunts",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 1.79,
-      "originalPrice": 5.99,
-      "currency": "EUR",
-      "discountPercentage": 70,
-      "url": "https://store.playstation.com/fr-fr/product/EP6673-CUSA27806_00-1339547042502747",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202202/1412/KXCJl22GHzOQiRGv496g4kzE.jpg"
     },
     {
       "id": "EP0177-PPSA01669_00-SMB2021JPDX00000",
@@ -11642,19 +11680,6 @@
       "url": "https://store.playstation.com/fr-fr/product/EP1667-CUSA15220_00-MODERNTALES0SIEE"
     },
     {
-      "id": "EP0811-CUSA17897_00-0628082151534672",
-      "title": "The Crown of Wu: Definitive Edition",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 4.99,
-      "originalPrice": 24.99,
-      "currency": "EUR",
-      "discountPercentage": 80,
-      "url": "https://store.playstation.com/fr-fr/product/EP0811-CUSA17897_00-0628082151534672",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202302/0211/13be71973a48e8edbb272d47d164398ba3abc869b17deed9.jpg"
-    },
-    {
       "id": "EP0896-PPSA06118_00-RAGAMOTOROADERMC",
       "title": "Moto Roader MC PS4 & PS5",
       "platform": "PS4",
@@ -11816,18 +11841,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202008/1315/dCyL7d00uxG6QUKDlNYCImZL.jpg"
     },
     {
-      "id": "EP3643-CUSA07706_00-STRAFEBASEGAME00",
-      "title": "STRAFE",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 2.24,
-      "originalPrice": 14.99,
-      "currency": "EUR",
-      "discountPercentage": 85,
-      "url": "https://store.playstation.com/fr-fr/product/EP3643-CUSA07706_00-STRAFEBASEGAME00"
-    },
-    {
       "id": "EP3643-PPSA09720_00-0438530218578361",
       "title": "McPixel 3",
       "platform": "PS4",
@@ -11839,6 +11852,19 @@
       "discountPercentage": 80,
       "url": "https://store.playstation.com/fr-fr/product/EP3643-PPSA09720_00-0438530218578361",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202302/1322/85c0f1ced1e2d4a4fdd38a51314c41f5389b0c905bea82b8.jpg"
+    },
+    {
+      "id": "EP4295-PPSA02876_00-0112819073083830",
+      "title": "Childhood Heroes - 3 en 1",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 9.99,
+      "originalPrice": 49.99,
+      "currency": "EUR",
+      "discountPercentage": 80,
+      "url": "https://store.playstation.com/fr-fr/product/EP4295-PPSA02876_00-0112819073083830",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2815/2baf0c592971c4ef2f40bfa20f960a5488911c3ed3035955.jpg"
     },
     {
       "id": "EP0102-PPSA08035_00-DELUXEEDITION000",
@@ -12068,6 +12094,18 @@
       "imageUrl": "https://image.api.playstation.com/cdn/EP2119/CUSA09169_00/229aojOxZdBvL7MphICJyNuqRcWAuzpC.jpg"
     },
     {
+      "id": "EP3643-CUSA07706_00-STRAFEBASEGAME00",
+      "title": "STRAFE",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 2.24,
+      "originalPrice": 14.99,
+      "currency": "EUR",
+      "discountPercentage": 85,
+      "url": "https://store.playstation.com/fr-fr/product/EP3643-CUSA07706_00-STRAFEBASEGAME00"
+    },
+    {
       "id": "EP2696-CUSA48344_00-0999675748485393",
       "title": "Bucket Crusher: Complete Edition",
       "platform": "PS4",
@@ -12079,18 +12117,6 @@
       "discountPercentage": 70,
       "url": "https://store.playstation.com/fr-fr/product/EP2696-CUSA48344_00-0999675748485393",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202404/2312/d1d60761f4aecbcca4b513eecb191a6970181e52b73e6756.jpg"
-    },
-    {
-      "id": "EP3540-CUSA26780_00-MAHLUKBUNDLEEUXX",
-      "title": "Mahluk: Dark Demon",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 2.39,
-      "originalPrice": 7.99,
-      "currency": "EUR",
-      "discountPercentage": 70,
-      "url": "https://store.playstation.com/fr-fr/product/EP3540-CUSA26780_00-MAHLUKBUNDLEEUXX"
     },
     {
       "id": "EP4473-CUSA00499_00-STEAMWORLDDIG000",
@@ -12302,19 +12328,6 @@
       "currency": "EUR",
       "discountPercentage": 90,
       "url": "https://store.playstation.com/fr-fr/product/EP0896-CUSA19604_00-RGSTRAWBERRYVINE"
-    },
-    {
-      "id": "EP4539-CUSA15747_00-TAKRBASEGAMEEU00",
-      "title": "Townsmen - A Kingdom Rebuilt",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 5.99,
-      "originalPrice": 29.99,
-      "currency": "EUR",
-      "discountPercentage": 80,
-      "url": "https://store.playstation.com/fr-fr/product/EP4539-CUSA15747_00-TAKRBASEGAMEEU00",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202103/2310/yhkculhn5a2gOATUYqwNkKEj.png"
     },
     {
       "id": "EP5098-PPSA09816_00-1193057821053684",
@@ -13752,19 +13765,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202205/2312/sEymxF7ZvopLrmjjAAbGff0X.png"
     },
     {
-      "id": "EP1245-PPSA03003_00-5237456648762342",
-      "title": "Devastator",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 2.79,
-      "originalPrice": 6.99,
-      "currency": "EUR",
-      "discountPercentage": 60,
-      "url": "https://store.playstation.com/fr-fr/product/EP1245-PPSA03003_00-5237456648762342",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202111/2612/J1a38xX8NHbd6l9AJ76el5NI.jpg"
-    },
-    {
       "id": "EP2723-CUSA06822_00-DFVSEDITIONEU001",
       "title": "Die for Valhalla! - Special Edition",
       "platform": "PS4",
@@ -13932,19 +13932,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202011/0505/EAc38Lqcsirw8qvXsXRLkdnz.png"
     },
     {
-      "id": "EP2363-PPSA24196_00-EU0DSINKER000PS5",
-      "title": "Dragon Sinker: Descendants of Legend",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 7.49,
-      "originalPrice": 14.99,
-      "currency": "EUR",
-      "discountPercentage": 50,
-      "url": "https://store.playstation.com/fr-fr/product/EP2363-PPSA24196_00-EU0DSINKER000PS5",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202407/1008/5b3e1955b55bff431f995199e6005d2c859be67b0a5a5628.png"
-    },
-    {
       "id": "EP3111-CUSA17657_00-JANDUSOFT0000001",
       "title": "DreamBall",
       "platform": "PS4",
@@ -14020,18 +14007,6 @@
       "discountPercentage": 50,
       "url": "https://store.playstation.com/fr-fr/product/HP7021-CUSA51292_00-0981201891627179",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202410/0416/4e1d0c7142657826ec6e087f67292399d9ad7a6c812f9ef6.jpg"
-    },
-    {
-      "id": "EP4108-CUSA06639_00-PIECEGAMEEU00000",
-      "title": "DYNASTY WARRIORS: Godseekers",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 17.99,
-      "originalPrice": 59.99,
-      "currency": "EUR",
-      "discountPercentage": 70,
-      "url": "https://store.playstation.com/fr-fr/product/EP4108-CUSA06639_00-PIECEGAMEEU00000"
     },
     {
       "id": "EP3036-PPSA15928_00-EDFWB2DXEDITION0",
@@ -15558,18 +15533,6 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0512/51710460e675d1237f047debedf81cd45788e1d0b222c250.jpg"
     },
     {
-      "id": "EP2038-CUSA17623_00-LODERUNNERLEGACY",
-      "title": "Lode Runner Legacy",
-      "platform": "PS4",
-      "store": "PlayStation Store",
-      "region": "FR",
-      "currentPrice": 5.99,
-      "originalPrice": 11.99,
-      "currency": "EUR",
-      "discountPercentage": 50,
-      "url": "https://store.playstation.com/fr-fr/product/EP2038-CUSA17623_00-LODERUNNERLEGACY"
-    },
-    {
       "id": "EP0896-PPSA10726_00-RAGAMLOOTBOXLYFE",
       "title": "Lootbox Lyfe+ PS4™ & PS5™",
       "platform": "PS4",
@@ -15659,6 +15622,18 @@
       "discountPercentage": 50,
       "url": "https://store.playstation.com/fr-fr/product/EP5707-CUSA24018_00-KAIRO00000094000",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202211/0804/ePJr5RYy6Hh0i4O2K7VGr8du.png"
+    },
+    {
+      "id": "EP3540-CUSA26780_00-MAHLUKBUNDLEEUXX",
+      "title": "Mahluk: Dark Demon",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 2.39,
+      "originalPrice": 7.99,
+      "currency": "EUR",
+      "discountPercentage": 70,
+      "url": "https://store.playstation.com/fr-fr/product/EP3540-CUSA26780_00-MAHLUKBUNDLEEUXX"
     },
     {
       "id": "EP3111-CUSA25547_00-JANDUSOFT0000001",
@@ -16788,6 +16763,19 @@
       "url": "https://store.playstation.com/fr-fr/product/EP3111-CUSA18026_00-JANDUSOFT0000001"
     },
     {
+      "id": "EP6673-CUSA27806_00-1339547042502747",
+      "title": "REKT! High Octane Stunts",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 1.79,
+      "originalPrice": 5.99,
+      "currency": "EUR",
+      "discountPercentage": 70,
+      "url": "https://store.playstation.com/fr-fr/product/EP6673-CUSA27806_00-1339547042502747",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202202/1412/KXCJl22GHzOQiRGv496g4kzE.jpg"
+    },
+    {
       "id": "EP4897-CUSA54441_00-0358900205830030",
       "title": "Releaseburg",
       "platform": "PS4",
@@ -16966,6 +16954,18 @@
       "discountPercentage": 76,
       "url": "https://store.playstation.com/fr-fr/product/EP5684-CUSA23166_00-6931300281366995",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202002/1119/afpKXqGFHmj6ocXz2EA7z74j.jpg"
+    },
+    {
+      "id": "EP0082-CUSA13947_00-ROMANCINGSAGA3HD",
+      "title": "ROMANCING SAGA 3™",
+      "platform": "PS4",
+      "store": "PlayStation Store",
+      "region": "FR",
+      "currentPrice": 9.59,
+      "originalPrice": 31.99,
+      "currency": "EUR",
+      "discountPercentage": 70,
+      "url": "https://store.playstation.com/fr-fr/product/EP0082-CUSA13947_00-ROMANCINGSAGA3HD"
     },
     {
       "id": "EP3643-CUSA05227_00-RONINEUP40000001",

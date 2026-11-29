@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T20:46:25.700Z",
+  "generatedAt": "2026-11-29T01:54:24.012Z",
   "region": "FR",
   "currency": "EUR",
   "symbol": "€",
@@ -837,16 +837,6 @@
       "tier": "insane"
     },
     {
-      "title": "STRAFE",
-      "url": "https://store.playstation.com/fr-fr/product/EP3643-CUSA07706_00-STRAFEBASEGAME00",
-      "imageUrl": null,
-      "currentPrice": 2.24,
-      "originalPrice": 14.99,
-      "discountPercentage": 85,
-      "score": 93,
-      "tier": "insane"
-    },
-    {
       "title": "Door Kickers: Action Squad",
       "url": "https://store.playstation.com/fr-fr/product/EP3109-CUSA14493_00-DOORKICKERS0SIEE",
       "imageUrl": null,
@@ -859,6 +849,16 @@
     {
       "title": "GAROU: MARK OF THE WOLVES™",
       "url": "https://store.playstation.com/fr-fr/product/EP0576-CUSA05993_00-GAROUMOW00000001",
+      "imageUrl": null,
+      "currentPrice": 2.24,
+      "originalPrice": 14.99,
+      "discountPercentage": 85,
+      "score": 93,
+      "tier": "insane"
+    },
+    {
+      "title": "STRAFE",
+      "url": "https://store.playstation.com/fr-fr/product/EP3643-CUSA07706_00-STRAFEBASEGAME00",
       "imageUrl": null,
       "currentPrice": 2.24,
       "originalPrice": 14.99,
