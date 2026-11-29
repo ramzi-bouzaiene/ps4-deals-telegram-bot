@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-29T01:54:24.012Z",
+  "generatedAt": "2026-11-29T09:55:55.440Z",
   "region": "FR",
   "currency": "EUR",
   "symbol": "€",
   "minimumDealScore": 80,
   "stats": {
-    "total": 1395,
-    "scored60": 1387,
-    "scored80": 980,
+    "total": 1397,
+    "scored60": 1388,
+    "scored80": 977,
     "scored90": 270,
     "avgDiscount": 69,
     "maxScore": 96,
@@ -37,9 +37,9 @@
       "tier": "insane"
     },
     {
-      "title": "Strawberry Vinegar",
-      "url": "https://store.playstation.com/fr-fr/product/EP0896-CUSA19604_00-RGSTRAWBERRYVINE",
-      "imageUrl": null,
+      "title": "SturmFront - The Mutant War: Übel Edition",
+      "url": "https://store.playstation.com/fr-fr/product/EP5098-PPSA09816_00-1193057821053684",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202103/0815/UrWr8IktwiP4RzhmSPX0h4yZ.jpg",
       "currentPrice": 0.99,
       "originalPrice": 9.99,
       "discountPercentage": 90,
@@ -47,9 +47,9 @@
       "tier": "insane"
     },
     {
-      "title": "SturmFront - The Mutant War: Übel Edition",
-      "url": "https://store.playstation.com/fr-fr/product/EP5098-PPSA09816_00-1193057821053684",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202103/0815/UrWr8IktwiP4RzhmSPX0h4yZ.jpg",
+      "title": "Strawberry Vinegar",
+      "url": "https://store.playstation.com/fr-fr/product/EP0896-CUSA19604_00-RGSTRAWBERRYVINE",
+      "imageUrl": null,
       "currentPrice": 0.99,
       "originalPrice": 9.99,
       "discountPercentage": 90,
@@ -70,6 +70,16 @@
       "title": "Surgeon Simulator: Anniversary Edition",
       "url": "https://store.playstation.com/fr-fr/product/EP4491-CUSA00861_00-SURGEONSIM000001",
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/XfRceqkPd7Y4TWKZmYmXDwua.png",
+      "currentPrice": 1.09,
+      "originalPrice": 10.99,
+      "discountPercentage": 90,
+      "score": 96,
+      "tier": "insane"
+    },
+    {
+      "title": "Twins of the Sun: Master Collection",
+      "url": "https://store.playstation.com/fr-fr/product/UB0383-PPSA32320_00-0348830146740933",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/1813/94aa4d39ca7a37adc9b8056b54d304fba55179716b891097.png",
       "currentPrice": 1.09,
       "originalPrice": 10.99,
       "discountPercentage": 90,
@@ -117,6 +127,16 @@
       "tier": "insane"
     },
     {
+      "title": "SteamWorld Heist",
+      "url": "https://store.playstation.com/fr-fr/product/EP4473-CUSA01478_00-SWHCROSSBUY00000",
+      "imageUrl": null,
+      "currentPrice": 1.49,
+      "originalPrice": 14.99,
+      "discountPercentage": 90,
+      "score": 95,
+      "tier": "insane"
+    },
+    {
       "title": "Golazo! Football League",
       "url": "https://store.playstation.com/fr-fr/product/EP4886-CUSA16607_00-GOLAZOFOOTBALLEU",
       "imageUrl": null,
@@ -129,16 +149,6 @@
     {
       "title": "Feudal Alloy",
       "url": "https://store.playstation.com/fr-fr/product/EP4800-CUSA14936_00-0000111122223334",
-      "imageUrl": null,
-      "currentPrice": 1.49,
-      "originalPrice": 14.99,
-      "discountPercentage": 90,
-      "score": 95,
-      "tier": "insane"
-    },
-    {
-      "title": "SteamWorld Heist",
-      "url": "https://store.playstation.com/fr-fr/product/EP4473-CUSA01478_00-SWHCROSSBUY00000",
       "imageUrl": null,
       "currentPrice": 1.49,
       "originalPrice": 14.99,
@@ -267,9 +277,9 @@
       "tier": "insane"
     },
     {
-      "title": "Shinorubi",
-      "url": "https://store.playstation.com/fr-fr/product/EP5098-PPSA09526_00-6878945196780017",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202311/2709/5ae33fb9a38a0e1746931056f07eb2b68173258de7f54ce5.jpg",
+      "title": "2Dark",
+      "url": "https://store.playstation.com/fr-fr/product/EP4008-CUSA04802_00-2DARKTHEGAMEAUI3",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/1414/pAf6qEsfz24UNw54C41tsQc6.jpg",
       "currentPrice": 1.99,
       "originalPrice": 19.99,
       "discountPercentage": 90,
@@ -277,9 +287,19 @@
       "tier": "insane"
     },
     {
-      "title": "2Dark",
-      "url": "https://store.playstation.com/fr-fr/product/EP4008-CUSA04802_00-2DARKTHEGAMEAUI3",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/1414/pAf6qEsfz24UNw54C41tsQc6.jpg",
+      "title": "SteamWorld Dig 2",
+      "url": "https://store.playstation.com/fr-fr/product/EP4473-CUSA07987_00-00SWDIG2CROSSBUY",
+      "imageUrl": null,
+      "currentPrice": 1.99,
+      "originalPrice": 19.99,
+      "discountPercentage": 90,
+      "score": 95,
+      "tier": "insane"
+    },
+    {
+      "title": "Shinorubi",
+      "url": "https://store.playstation.com/fr-fr/product/EP5098-PPSA09526_00-6878945196780017",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202311/2709/5ae33fb9a38a0e1746931056f07eb2b68173258de7f54ce5.jpg",
       "currentPrice": 1.99,
       "originalPrice": 19.99,
       "discountPercentage": 90,
@@ -300,16 +320,6 @@
       "title": "Motorcycle Club",
       "url": "https://store.playstation.com/fr-fr/product/EP4008-CUSA01170_00-MOTORCYCLECLUB00",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/1415/jsqoKX9P7GXf3qneWjn2fovX.jpg",
-      "currentPrice": 1.99,
-      "originalPrice": 19.99,
-      "discountPercentage": 90,
-      "score": 95,
-      "tier": "insane"
-    },
-    {
-      "title": "SteamWorld Dig 2",
-      "url": "https://store.playstation.com/fr-fr/product/EP4473-CUSA07987_00-00SWDIG2CROSSBUY",
-      "imageUrl": null,
       "currentPrice": 1.99,
       "originalPrice": 19.99,
       "discountPercentage": 90,
@@ -367,9 +377,9 @@
       "tier": "insane"
     },
     {
-      "title": "Roguebook - Deluxe Edition",
-      "url": "https://store.playstation.com/fr-fr/product/EP4008-PPSA02076_00-7745972826179288",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202202/0314/HbIlr8QyGOvI0dcFAWPsY8pY.jpg",
+      "title": "Spelunker HD Deluxe",
+      "url": "https://store.playstation.com/fr-fr/product/EP8204-CUSA28751_00-SPELUNKERHDDLXEU",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202107/1614/cIoLICEdJPpMYnrpunYgYDTI.jpg",
       "currentPrice": 2.49,
       "originalPrice": 24.99,
       "discountPercentage": 90,
@@ -377,9 +387,9 @@
       "tier": "insane"
     },
     {
-      "title": "Spelunker HD Deluxe",
-      "url": "https://store.playstation.com/fr-fr/product/EP8204-CUSA28751_00-SPELUNKERHDDLXEU",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202107/1614/cIoLICEdJPpMYnrpunYgYDTI.jpg",
+      "title": "Roguebook - Deluxe Edition",
+      "url": "https://store.playstation.com/fr-fr/product/EP4008-PPSA02076_00-7745972826179288",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202202/0314/HbIlr8QyGOvI0dcFAWPsY8pY.jpg",
       "currentPrice": 2.49,
       "originalPrice": 24.99,
       "discountPercentage": 90,
@@ -397,9 +407,9 @@
       "tier": "insane"
     },
     {
-      "title": "LIMBO & INSIDE Bundle",
-      "url": "https://store.playstation.com/fr-fr/product/EP2054-CUSA01369_00-7598584263277541",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/0815/f15404b5f1b6a6288fb6b6648e094288b4d17f736e0bfbd6.jpg",
+      "title": "Lords of the Fallen - Complete Edition (2014)",
+      "url": "https://store.playstation.com/fr-fr/product/EP4321-CUSA00377_00-COMPLETEBUNDLE01",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/0916/11O7XNf4QLDzVWZUaQol2SzT.png",
       "currentPrice": 2.99,
       "originalPrice": 29.99,
       "discountPercentage": 90,
@@ -407,9 +417,9 @@
       "tier": "insane"
     },
     {
-      "title": "Lords of the Fallen - Complete Edition (2014)",
-      "url": "https://store.playstation.com/fr-fr/product/EP4321-CUSA00377_00-COMPLETEBUNDLE01",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/0916/11O7XNf4QLDzVWZUaQol2SzT.png",
+      "title": "LIMBO & INSIDE Bundle",
+      "url": "https://store.playstation.com/fr-fr/product/EP2054-CUSA01369_00-7598584263277541",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/0815/f15404b5f1b6a6288fb6b6648e094288b4d17f736e0bfbd6.jpg",
       "currentPrice": 2.99,
       "originalPrice": 29.99,
       "discountPercentage": 90,
@@ -837,16 +847,6 @@
       "tier": "insane"
     },
     {
-      "title": "Door Kickers: Action Squad",
-      "url": "https://store.playstation.com/fr-fr/product/EP3109-CUSA14493_00-DOORKICKERS0SIEE",
-      "imageUrl": null,
-      "currentPrice": 2.24,
-      "originalPrice": 14.99,
-      "discountPercentage": 85,
-      "score": 93,
-      "tier": "insane"
-    },
-    {
       "title": "GAROU: MARK OF THE WOLVES™",
       "url": "https://store.playstation.com/fr-fr/product/EP0576-CUSA05993_00-GAROUMOW00000001",
       "imageUrl": null,
@@ -869,6 +869,16 @@
     {
       "title": "THE LAST BLADE 2",
       "url": "https://store.playstation.com/fr-fr/product/EP0576-CUSA04143_00-LASTBLADE2000PS4",
+      "imageUrl": null,
+      "currentPrice": 2.24,
+      "originalPrice": 14.99,
+      "discountPercentage": 85,
+      "score": 93,
+      "tier": "insane"
+    },
+    {
+      "title": "Door Kickers: Action Squad",
+      "url": "https://store.playstation.com/fr-fr/product/EP3109-CUSA14493_00-DOORKICKERS0SIEE",
       "imageUrl": null,
       "currentPrice": 2.24,
       "originalPrice": 14.99,
@@ -917,9 +927,9 @@
       "tier": "insane"
     },
     {
-      "title": "Power Rangers: Battle For The Grid",
-      "url": "https://store.playstation.com/fr-fr/product/EP5002-CUSA15284_00-BATTLEFORTHEGRID",
-      "imageUrl": null,
+      "title": "UNRAILED!",
+      "url": "https://store.playstation.com/fr-fr/product/EP8923-CUSA20418_00-DAEEUUNRAILED001",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202301/2416/gSsG8emmu78TNoqJ2lzsiYXi.jpg",
       "currentPrice": 2.99,
       "originalPrice": 19.99,
       "discountPercentage": 85,
@@ -927,9 +937,9 @@
       "tier": "insane"
     },
     {
-      "title": "UNRAILED!",
-      "url": "https://store.playstation.com/fr-fr/product/EP8923-CUSA20418_00-DAEEUUNRAILED001",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202301/2416/gSsG8emmu78TNoqJ2lzsiYXi.jpg",
+      "title": "Power Rangers: Battle For The Grid",
+      "url": "https://store.playstation.com/fr-fr/product/EP5002-CUSA15284_00-BATTLEFORTHEGRID",
+      "imageUrl": null,
       "currentPrice": 2.99,
       "originalPrice": 19.99,
       "discountPercentage": 85,
@@ -1000,16 +1010,6 @@
       "title": "Need for Speed™ Heat Édition Deluxe",
       "url": "https://store.playstation.com/fr-fr/product/EP0006-CUSA15090_00-DELUXEEDITION000",
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/wztiER7QJkPLq49CG5j5PqZM.png",
-      "currentPrice": 7.99,
-      "originalPrice": 79.99,
-      "discountPercentage": 90,
-      "score": 92,
-      "tier": "insane"
-    },
-    {
-      "title": "Battlefield™ 2042 sur PS5",
-      "url": "https://store.playstation.com/fr-fr/product/EP0006-PPSA01465_00-KINGSTONGAME0000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2515/a34d5dadfc7c63020fcf025fefc74a254855c920899ba0b4.png",
       "currentPrice": 7.99,
       "originalPrice": 79.99,
       "discountPercentage": 90,

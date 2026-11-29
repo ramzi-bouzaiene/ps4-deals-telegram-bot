@@ -12730,6 +12730,11 @@
         "price": 3.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-11-29"
       }
     ]
   },
@@ -47842,6 +47847,24 @@
         "price": 9.99,
         "currency": "EUR",
         "date": "2026-11-27"
+      }
+    ]
+  },
+  "undead-darlings-no-cure-for-love": {
+    "prices": [
+      {
+        "price": 14.99,
+        "currency": "EUR",
+        "date": "2026-11-29"
+      }
+    ]
+  },
+  "wrestlequest": {
+    "prices": [
+      {
+        "price": 8.99,
+        "currency": "EUR",
+        "date": "2026-11-29"
       }
     ]
   }
