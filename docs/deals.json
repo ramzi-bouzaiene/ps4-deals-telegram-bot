@@ -1,25 +1,55 @@
 {
-  "generatedAt": "2026-11-30T01:09:24.092Z",
+  "generatedAt": "2026-11-30T10:19:05.135Z",
   "region": "FR",
   "currency": "EUR",
   "symbol": "€",
   "minimumDealScore": 80,
   "stats": {
-    "total": 1548,
-    "scored60": 1514,
-    "scored80": 1033,
-    "scored90": 330,
+    "total": 1549,
+    "scored60": 1526,
+    "scored80": 1093,
+    "scored90": 343,
     "avgDiscount": 70,
     "maxScore": 96,
-    "maxScoreTitle": "Saints Row: The Third Remastered",
+    "maxScoreTitle": "LIMBO",
     "wishlistCount": 3,
     "wishlistHits": 3
   },
   "deals": [
     {
+      "title": "Violett",
+      "url": "https://store.playstation.com/fr-fr/product/EP3948-CUSA27460_00-1565560635386693",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202104/2714/XkBtB5OueDmpVNOWtgQMUgNB.jpg",
+      "currentPrice": 0.99,
+      "originalPrice": 9.99,
+      "discountPercentage": 90,
+      "score": 96,
+      "tier": "insane"
+    },
+    {
       "title": "Pro Fishing Simulator",
       "url": "https://store.playstation.com/fr-fr/product/EP4008-CUSA12214_00-PFSSIEE000000000",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/1513/1SzCPUj3L9cZqxgmprMCjPqc.jpg",
+      "currentPrice": 0.99,
+      "originalPrice": 9.99,
+      "discountPercentage": 90,
+      "score": 96,
+      "tier": "insane"
+    },
+    {
+      "title": "Season Match 2",
+      "url": "https://store.playstation.com/fr-fr/product/EP1629-CUSA13520_00-SEASONMATCH20000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202301/1611/wTeLSGrh21tFfULQzuTRIVn9.png",
+      "currentPrice": 0.99,
+      "originalPrice": 9.99,
+      "discountPercentage": 90,
+      "score": 96,
+      "tier": "insane"
+    },
+    {
+      "title": "MotoGP™14",
+      "url": "https://store.playstation.com/fr-fr/product/EP4356-CUSA00318_00-MOTOGP1400000000",
+      "imageUrl": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA01168_00/2/i_5fe583e4fd6f94198b9dddf2e8ef303a11a27b5e3972ab84e39941b5daba01fe/i/pic0.png",
       "currentPrice": 0.99,
       "originalPrice": 9.99,
       "discountPercentage": 90,
@@ -57,9 +87,29 @@
       "tier": "insane"
     },
     {
+      "title": "A Hole New World",
+      "url": "https://store.playstation.com/fr-fr/product/EP3540-CUSA08163_00-AHNWBUNDLEPS4VIT",
+      "imageUrl": null,
+      "currentPrice": 0.99,
+      "originalPrice": 9.99,
+      "discountPercentage": 90,
+      "score": 96,
+      "tier": "insane"
+    },
+    {
       "title": "Blocky Farm",
       "url": "https://store.playstation.com/fr-fr/product/EP3948-PPSA18444_00-0777391313944550",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202408/0110/a1f6f6fb83f6d3c0acaaeb2bb1775aa1fdcb179f0b8bb8d0.jpg",
+      "currentPrice": 0.99,
+      "originalPrice": 9.99,
+      "discountPercentage": 90,
+      "score": 96,
+      "tier": "insane"
+    },
+    {
+      "title": "Bridge Constructor",
+      "url": "https://store.playstation.com/fr-fr/product/EP0822-CUSA03760_00-BRIDGECPS4SCEECB",
+      "imageUrl": null,
       "currentPrice": 0.99,
       "originalPrice": 9.99,
       "discountPercentage": 90,
@@ -127,66 +177,6 @@
       "tier": "insane"
     },
     {
-      "title": "Titeuf Mega Party",
-      "url": "https://store.playstation.com/fr-fr/product/EP4295-CUSA17368_00-TITEUFMEGA0000EU",
-      "imageUrl": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA17368_00/3/i_dd68a3a4e4382bfd33c838a9e52b4513da50b145d3dd97161ebff098c068fd9e/i/pic0.png",
-      "currentPrice": 1.49,
-      "originalPrice": 14.99,
-      "discountPercentage": 90,
-      "score": 96,
-      "tier": "insane"
-    },
-    {
-      "title": "WRC 8 FIA World Rally Championship",
-      "url": "https://store.playstation.com/fr-fr/product/EP4008-CUSA15494_00-WRC8SIEE00000000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2109/lGr9J2tYaV8DRsfMPQEI95oC.jpg",
-      "currentPrice": 1.99,
-      "originalPrice": 19.99,
-      "discountPercentage": 90,
-      "score": 96,
-      "tier": "insane"
-    },
-    {
-      "title": "Assault Suit Leynos",
-      "url": "https://store.playstation.com/fr-fr/product/EP4034-CUSA04803_00-ASLEYNOS00000000",
-      "imageUrl": null,
-      "currentPrice": 1.99,
-      "originalPrice": 19.99,
-      "discountPercentage": 90,
-      "score": 96,
-      "tier": "insane"
-    },
-    {
-      "title": "Astérix & Obélix Baffez les tous !",
-      "url": "https://store.playstation.com/fr-fr/product/EP4295-PPSA08576_00-AOSTAPS5000000EU",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202110/1809/NCquYTZcZYDLMTw7rBHjCfu9.png",
-      "currentPrice": 2.49,
-      "originalPrice": 24.99,
-      "discountPercentage": 90,
-      "score": 96,
-      "tier": "insane"
-    },
-    {
-      "title": "Saints Row: The Third Remastered",
-      "url": "https://store.playstation.com/fr-fr/product/EP4062-PPSA02874_00-SRTTRPS5SIEE0000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/ImZCU4uGLhlKjzNWbRVH5TDg.png",
-      "currentPrice": 2.99,
-      "originalPrice": 29.99,
-      "discountPercentage": 90,
-      "score": 96,
-      "tier": "insane"
-    },
-    {
-      "title": "NEW Joe & Mac - Caveman Ninja",
-      "url": "https://store.playstation.com/fr-fr/product/EP4295-PPSA02801_00-JOEANDMACPS500EU",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202207/0416/IiyPPQimPYqGCLSGjlRw5oAp.jpg",
-      "currentPrice": 2.99,
-      "originalPrice": 29.99,
-      "discountPercentage": 90,
-      "score": 96,
-      "tier": "insane"
-    },
-    {
       "title": "Lot Sherlock Holmes : Mystères ténébreux",
       "url": "https://store.playstation.com/fr-fr/product/EP5205-CUSA34152_00-0472824749946652",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/1809/4ca1f64270fc808c03ba0684deddc90111cbf8b469aca0a7.jpg",
@@ -230,6 +220,26 @@
       "title": "Biped",
       "url": "https://store.playstation.com/fr-fr/product/EP6008-PPSA24591_00-0184863662672381",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202003/0310/2Y9EmUfSRfF9RDZ7mua0fpZx.jpg",
+      "currentPrice": 1.49,
+      "originalPrice": 14.99,
+      "discountPercentage": 90,
+      "score": 95,
+      "tier": "insane"
+    },
+    {
+      "title": "Titeuf Mega Party",
+      "url": "https://store.playstation.com/fr-fr/product/EP4295-CUSA17368_00-TITEUFMEGA0000EU",
+      "imageUrl": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA17368_00/3/i_dd68a3a4e4382bfd33c838a9e52b4513da50b145d3dd97161ebff098c068fd9e/i/pic0.png",
+      "currentPrice": 1.49,
+      "originalPrice": 14.99,
+      "discountPercentage": 90,
+      "score": 95,
+      "tier": "insane"
+    },
+    {
+      "title": "MXGP2 - The Official Motocross Videogame",
+      "url": "https://store.playstation.com/fr-fr/product/EP4356-CUSA02022_00-MXGP2FULLGAME000",
+      "imageUrl": null,
       "currentPrice": 1.49,
       "originalPrice": 14.99,
       "discountPercentage": 90,
@@ -327,6 +337,16 @@
       "tier": "insane"
     },
     {
+      "title": "MXGP PRO",
+      "url": "https://store.playstation.com/fr-fr/product/EP4356-CUSA10585_00-MXGP4FULLGAME000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0215/41feccf94cb1c61f28edb60e5e39b10ac66ca65fa0c3917f.jpg",
+      "currentPrice": 1.99,
+      "originalPrice": 19.99,
+      "discountPercentage": 90,
+      "score": 95,
+      "tier": "insane"
+    },
+    {
       "title": "ASTÉRIX & OBÉLIX XXL 2",
       "url": "https://store.playstation.com/fr-fr/product/EP4295-PPSA08164_00-AOXXL2PS500000EU",
       "imageUrl": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA13367_00/3/i_0ea39a637f8c960a674ceda4a5e665307b14c1755517c2138128fc2ada700cae/i/pic0.png",
@@ -367,6 +387,16 @@
       "tier": "insane"
     },
     {
+      "title": "Monster Energy Supercross - The Official Videogame 2",
+      "url": "https://store.playstation.com/fr-fr/product/EP4356-CUSA13214_00-SUPERCROSS2FGAME",
+      "imageUrl": null,
+      "currentPrice": 1.99,
+      "originalPrice": 19.99,
+      "discountPercentage": 90,
+      "score": 95,
+      "tier": "insane"
+    },
+    {
       "title": "Sébastien Loeb Rally EVO",
       "url": "https://store.playstation.com/fr-fr/product/EP4356-CUSA02021_00-SLREVOFULLGAME00",
       "imageUrl": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA05778_00/4/i_27f4ca30f73acaffd4f4f58bf0059667498da057801469ac44bc71360b31726b/i/pic0.png",
@@ -377,9 +407,39 @@
       "tier": "insane"
     },
     {
+      "title": "Gravel",
+      "url": "https://store.playstation.com/fr-fr/product/EP4356-CUSA07863_00-GRAVELFULLGAME00",
+      "imageUrl": null,
+      "currentPrice": 1.99,
+      "originalPrice": 19.99,
+      "discountPercentage": 90,
+      "score": 95,
+      "tier": "insane"
+    },
+    {
       "title": "2Dark",
       "url": "https://store.playstation.com/fr-fr/product/EP4008-CUSA04802_00-2DARKTHEGAMEAUI3",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/1414/pAf6qEsfz24UNw54C41tsQc6.jpg",
+      "currentPrice": 1.99,
+      "originalPrice": 19.99,
+      "discountPercentage": 90,
+      "score": 95,
+      "tier": "insane"
+    },
+    {
+      "title": "WRC 8 FIA World Rally Championship",
+      "url": "https://store.playstation.com/fr-fr/product/EP4008-CUSA15494_00-WRC8SIEE00000000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2109/lGr9J2tYaV8DRsfMPQEI95oC.jpg",
+      "currentPrice": 1.99,
+      "originalPrice": 19.99,
+      "discountPercentage": 90,
+      "score": 95,
+      "tier": "insane"
+    },
+    {
+      "title": "Arkanoid Eternal Battle",
+      "url": "https://store.playstation.com/fr-fr/product/EP4295-PPSA06327_00-ARKEBPS5000000EU",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202210/2408/EnlSePgFs7DjiwIsz8EgaB1k.png",
       "currentPrice": 1.99,
       "originalPrice": 19.99,
       "discountPercentage": 90,
@@ -400,16 +460,6 @@
       "title": "Shinorubi",
       "url": "https://store.playstation.com/fr-fr/product/EP5098-PPSA09526_00-6878945196780017",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202311/2709/5ae33fb9a38a0e1746931056f07eb2b68173258de7f54ce5.jpg",
-      "currentPrice": 1.99,
-      "originalPrice": 19.99,
-      "discountPercentage": 90,
-      "score": 95,
-      "tier": "insane"
-    },
-    {
-      "title": "Arkanoid Eternal Battle",
-      "url": "https://store.playstation.com/fr-fr/product/EP4295-PPSA06327_00-ARKEBPS5000000EU",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202210/2408/EnlSePgFs7DjiwIsz8EgaB1k.png",
       "currentPrice": 1.99,
       "originalPrice": 19.99,
       "discountPercentage": 90,
@@ -447,6 +497,16 @@
       "tier": "insane"
     },
     {
+      "title": "Assault Suit Leynos",
+      "url": "https://store.playstation.com/fr-fr/product/EP4034-CUSA04803_00-ASLEYNOS00000000",
+      "imageUrl": null,
+      "currentPrice": 1.99,
+      "originalPrice": 19.99,
+      "discountPercentage": 90,
+      "score": 95,
+      "tier": "insane"
+    },
+    {
       "title": "Baby Storm",
       "url": "https://store.playstation.com/fr-fr/product/EP3948-CUSA40628_00-0138601061858270",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202304/1807/617397dc99a8f34c95108a03287bbf8aef11399a2a56cfae.png",
@@ -477,11 +537,31 @@
       "tier": "insane"
     },
     {
+      "title": "Little Strays: Legacy Edition",
+      "url": "https://store.playstation.com/fr-fr/product/UB0383-PPSA29189_00-0737391492003484",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/1009/01c9fcedaee09b3d4a667233cc2e804ecf5573ff0e3d7c7d.png",
+      "currentPrice": 2.19,
+      "originalPrice": 21.99,
+      "discountPercentage": 90,
+      "score": 95,
+      "tier": "insane"
+    },
+    {
       "title": "EARTH DEFENSE FORCE4.1 WINGDIVER THE SHOOTER",
       "url": "https://store.playstation.com/fr-fr/product/EP3036-CUSA11309_00-0000000000000000",
       "imageUrl": null,
       "currentPrice": 2.39,
       "originalPrice": 23.99,
+      "discountPercentage": 90,
+      "score": 95,
+      "tier": "insane"
+    },
+    {
+      "title": "House Flipper",
+      "url": "https://store.playstation.com/fr-fr/product/EP5347-CUSA23089_00-HOUSEFLIPPER00EU",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202404/1512/a6d1204cad29d3163048f3e6f97e033daccc277b34d6611d.jpg",
+      "currentPrice": 2.49,
+      "originalPrice": 24.99,
       "discountPercentage": 90,
       "score": 95,
       "tier": "insane"
@@ -507,6 +587,16 @@
       "tier": "insane"
     },
     {
+      "title": "Astérix & Obélix Baffez les tous !",
+      "url": "https://store.playstation.com/fr-fr/product/EP4295-PPSA08576_00-AOSTAPS5000000EU",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202110/1809/NCquYTZcZYDLMTw7rBHjCfu9.png",
+      "currentPrice": 2.49,
+      "originalPrice": 24.99,
+      "discountPercentage": 90,
+      "score": 95,
+      "tier": "insane"
+    },
+    {
       "title": "Roguebook - Deluxe Edition",
       "url": "https://store.playstation.com/fr-fr/product/EP4008-PPSA02076_00-7745972826179288",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202202/0314/HbIlr8QyGOvI0dcFAWPsY8pY.jpg",
@@ -520,6 +610,16 @@
       "title": "Metro Exodus",
       "url": "https://store.playstation.com/fr-fr/product/EP4062-PPSA01749_00-METROEXODUS0GEN9",
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0414/g33sqSWPtRPmejWlhC6hjYoU.png",
+      "currentPrice": 2.99,
+      "originalPrice": 29.99,
+      "discountPercentage": 90,
+      "score": 95,
+      "tier": "insane"
+    },
+    {
+      "title": "Saints Row: The Third Remastered",
+      "url": "https://store.playstation.com/fr-fr/product/EP4062-PPSA02874_00-SRTTRPS5SIEE0000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/ImZCU4uGLhlKjzNWbRVH5TDg.png",
       "currentPrice": 2.99,
       "originalPrice": 29.99,
       "discountPercentage": 90,
@@ -557,6 +657,36 @@
       "tier": "insane"
     },
     {
+      "title": "HITMAN World of Assassination Part One",
+      "url": "https://store.playstation.com/fr-fr/product/EP3969-PPSA01769_00-000000WOAPARTONE",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202311/2009/38fd014dfa784c15fd848a08fdfb9906084e160e24a1db8f.png",
+      "currentPrice": 2.99,
+      "originalPrice": 29.99,
+      "discountPercentage": 90,
+      "score": 95,
+      "tier": "insane"
+    },
+    {
+      "title": "ASTRONEER",
+      "url": "https://store.playstation.com/fr-fr/product/EP2330-PPSA27623_00-ASTRONEER0000000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202112/2003/dKnR2UKOsHU0HohTgWdpkOtU.jpg",
+      "currentPrice": 2.99,
+      "originalPrice": 29.99,
+      "discountPercentage": 90,
+      "score": 95,
+      "tier": "insane"
+    },
+    {
+      "title": "NEW Joe & Mac - Caveman Ninja",
+      "url": "https://store.playstation.com/fr-fr/product/EP4295-PPSA02801_00-JOEANDMACPS500EU",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202207/0416/IiyPPQimPYqGCLSGjlRw5oAp.jpg",
+      "currentPrice": 2.99,
+      "originalPrice": 29.99,
+      "discountPercentage": 90,
+      "score": 95,
+      "tier": "insane"
+    },
+    {
       "title": "Vampire: The Masquerade - Swansong",
       "url": "https://store.playstation.com/fr-fr/product/EP6665-CUSA33241_00-VTMS000000000000",
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202102/0315/XDnzEWWPDuurhBqfpOdV2uYd.jpg",
@@ -587,21 +717,11 @@
       "tier": "insane"
     },
     {
-      "title": "Hunting Simulator 2",
-      "url": "https://store.playstation.com/fr-fr/product/EP4008-CUSA18653_00-HS20SIEE00000000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202102/1614/ph1N96uBAWSgZle81kR1fRWx.jpg",
-      "currentPrice": 3.99,
-      "originalPrice": 39.99,
-      "discountPercentage": 90,
-      "score": 95,
-      "tier": "insane"
-    },
-    {
-      "title": "Avatar The Last Airbender: Quest for Balance",
-      "url": "https://store.playstation.com/fr-fr/product/EP0281-PPSA04341_00-8088311817253850",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2718/802aece37ac11795d94f10efbaf81bc680d8e1e2ab3648be.jpg",
-      "currentPrice": 4.99,
-      "originalPrice": 49.99,
+      "title": "Big Pharma",
+      "url": "https://store.playstation.com/fr-fr/product/EP4886-CUSA17324_00-BIGPHARMA0000000",
+      "imageUrl": null,
+      "currentPrice": 2.99,
+      "originalPrice": 29.99,
       "discountPercentage": 90,
       "score": 95,
       "tier": "insane"
@@ -637,16 +757,6 @@
       "tier": "insane"
     },
     {
-      "title": "LEGO® Les Indestructibles",
-      "url": "https://store.playstation.com/fr-fr/product/EP1018-CUSA09897_00-SHOWTIME00000000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2900/FLVtTp7o5Em9Z0LTBiaf9h7B.png",
-      "currentPrice": 5.39,
-      "originalPrice": 59.99,
-      "discountPercentage": 91,
-      "score": 94,
-      "tier": "insane"
-    },
-    {
       "title": "LEGO® Marvel Super Heroes 2",
       "url": "https://store.playstation.com/fr-fr/product/EP1018-CUSA08476_00-LEGOMARVELSH2001",
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202110/2623/WBLxGcbkb30YvnXMnoY1V1e3.png",
@@ -660,6 +770,16 @@
       "title": "LEGO® NINJAGO®, Le Film : Le Jeu Vidéo",
       "url": "https://store.playstation.com/fr-fr/product/EP1018-CUSA07744_00-LEGONINJAGOMOVIE",
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/Ca4Ktnlx0l3iWZWEg9jHFyWJ.png",
+      "currentPrice": 5.39,
+      "originalPrice": 59.99,
+      "discountPercentage": 91,
+      "score": 94,
+      "tier": "insane"
+    },
+    {
+      "title": "LEGO® Les Indestructibles",
+      "url": "https://store.playstation.com/fr-fr/product/EP1018-CUSA09897_00-SHOWTIME00000000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2900/FLVtTp7o5Em9Z0LTBiaf9h7B.png",
       "currentPrice": 5.39,
       "originalPrice": 59.99,
       "discountPercentage": 91,
@@ -697,9 +817,29 @@
       "tier": "insane"
     },
     {
+      "title": "Hunting Simulator 2",
+      "url": "https://store.playstation.com/fr-fr/product/EP4008-CUSA18653_00-HS20SIEE00000000",
+      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202102/1614/ph1N96uBAWSgZle81kR1fRWx.jpg",
+      "currentPrice": 3.99,
+      "originalPrice": 39.99,
+      "discountPercentage": 90,
+      "score": 94,
+      "tier": "insane"
+    },
+    {
       "title": "Sherlock Holmes The Awakened PS4 & PS5",
       "url": "https://store.playstation.com/fr-fr/product/EP5205-PPSA08069_00-SH3THEAWAKENEDUA",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202207/2812/3oeT2Kw5oaRUa05v2xdPNFON.png",
+      "currentPrice": 3.99,
+      "originalPrice": 39.99,
+      "discountPercentage": 90,
+      "score": 94,
+      "tier": "insane"
+    },
+    {
+      "title": "Monster Energy Supercross - The Official Videogame 5 PS4 & PS5",
+      "url": "https://store.playstation.com/fr-fr/product/EP4356-PPSA04055_00-SUPERCROSS5FGAME",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202112/0210/SU3i2TYgWDmBCKcivN09IznG.jpg",
       "currentPrice": 3.99,
       "originalPrice": 39.99,
       "discountPercentage": 90,
@@ -777,9 +917,29 @@
       "tier": "insane"
     },
     {
+      "title": "Dead Island 2",
+      "url": "https://store.playstation.com/fr-fr/product/EP4062-PPSA03099_00-DI2MAINSIEEPS500",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1012/IEo9RDMLk0ZBQWhbZMN5lV2p.jpg",
+      "currentPrice": 4.99,
+      "originalPrice": 49.99,
+      "discountPercentage": 90,
+      "score": 94,
+      "tier": "insane"
+    },
+    {
       "title": "Sherlock Holmes The Awakened – Deluxe Edition PS4 & PS5",
       "url": "https://store.playstation.com/fr-fr/product/EP5205-PPSA08069_00-SHTADELUXEEDITIO",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202302/2414/946660efe84a8054dea927d318ee33333d3184f5d3e262d4.jpg",
+      "currentPrice": 4.99,
+      "originalPrice": 49.99,
+      "discountPercentage": 90,
+      "score": 94,
+      "tier": "insane"
+    },
+    {
+      "title": "Avatar The Last Airbender: Quest for Balance",
+      "url": "https://store.playstation.com/fr-fr/product/EP0281-PPSA04341_00-8088311817253850",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2718/802aece37ac11795d94f10efbaf81bc680d8e1e2ab3648be.jpg",
       "currentPrice": 4.99,
       "originalPrice": 49.99,
       "discountPercentage": 90,
@@ -797,26 +957,6 @@
       "tier": "insane"
     },
     {
-      "title": "Dying Light 2 Stay Human: Digital Extras Edition PS5",
-      "url": "https://store.playstation.com/fr-fr/product/EP2911-PPSA02262_00-DL2DIGITALEXTRAS",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/3116/e16904227de6316c50721006836e52945200fae0ad35b252.png",
-      "currentPrice": 7.99,
-      "originalPrice": 79.99,
-      "discountPercentage": 90,
-      "score": 94,
-      "tier": "insane"
-    },
-    {
-      "title": "Hogwarts Legacy : L'Héritage de Poudlard : Édition Deluxe digitale",
-      "url": "https://store.playstation.com/fr-fr/product/EP1018-PPSA01603_00-HOGWARTSLGCYDELX",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2716/4ddb6640a270d7a6e022a044102253fa9bbe48233e1ad577.png",
-      "currentPrice": 8.49,
-      "originalPrice": 84.99,
-      "discountPercentage": 90,
-      "score": 94,
-      "tier": "insane"
-    },
-    {
       "title": "The Guy VR",
       "url": "https://store.playstation.com/fr-fr/product/EP2659-CUSA24681_00-2916580547794178",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202110/2216/LC8pgKKqJIBCmLROZuYZ2PGV.jpg",
@@ -824,76 +964,6 @@
       "originalPrice": 9.99,
       "discountPercentage": 86,
       "score": 94,
-      "tier": "insane"
-    },
-    {
-      "title": "MotoGP™14",
-      "url": "https://store.playstation.com/fr-fr/product/EP4356-CUSA00318_00-MOTOGP1400000000",
-      "imageUrl": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA01168_00/2/i_5fe583e4fd6f94198b9dddf2e8ef303a11a27b5e3972ab84e39941b5daba01fe/i/pic0.png",
-      "currentPrice": 0.99,
-      "originalPrice": 9.99,
-      "discountPercentage": 90,
-      "score": 93,
-      "tier": "insane"
-    },
-    {
-      "title": "A Hole New World",
-      "url": "https://store.playstation.com/fr-fr/product/EP3540-CUSA08163_00-AHNWBUNDLEPS4VIT",
-      "imageUrl": null,
-      "currentPrice": 0.99,
-      "originalPrice": 9.99,
-      "discountPercentage": 90,
-      "score": 93,
-      "tier": "insane"
-    },
-    {
-      "title": "Bridge Constructor",
-      "url": "https://store.playstation.com/fr-fr/product/EP0822-CUSA03760_00-BRIDGECPS4SCEECB",
-      "imageUrl": null,
-      "currentPrice": 0.99,
-      "originalPrice": 9.99,
-      "discountPercentage": 90,
-      "score": 93,
-      "tier": "insane"
-    },
-    {
-      "title": "MXGP2 - The Official Motocross Videogame",
-      "url": "https://store.playstation.com/fr-fr/product/EP4356-CUSA02022_00-MXGP2FULLGAME000",
-      "imageUrl": null,
-      "currentPrice": 1.49,
-      "originalPrice": 14.99,
-      "discountPercentage": 90,
-      "score": 93,
-      "tier": "insane"
-    },
-    {
-      "title": "MXGP PRO",
-      "url": "https://store.playstation.com/fr-fr/product/EP4356-CUSA10585_00-MXGP4FULLGAME000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0215/41feccf94cb1c61f28edb60e5e39b10ac66ca65fa0c3917f.jpg",
-      "currentPrice": 1.99,
-      "originalPrice": 19.99,
-      "discountPercentage": 90,
-      "score": 93,
-      "tier": "insane"
-    },
-    {
-      "title": "Monster Energy Supercross - The Official Videogame 2",
-      "url": "https://store.playstation.com/fr-fr/product/EP4356-CUSA13214_00-SUPERCROSS2FGAME",
-      "imageUrl": null,
-      "currentPrice": 1.99,
-      "originalPrice": 19.99,
-      "discountPercentage": 90,
-      "score": 93,
-      "tier": "insane"
-    },
-    {
-      "title": "Little Strays: Legacy Edition",
-      "url": "https://store.playstation.com/fr-fr/product/UB0383-PPSA29189_00-0737391492003484",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/1009/01c9fcedaee09b3d4a667233cc2e804ecf5573ff0e3d7c7d.png",
-      "currentPrice": 2.19,
-      "originalPrice": 21.99,
-      "discountPercentage": 90,
-      "score": 93,
       "tier": "insane"
     },
     {
@@ -937,81 +1007,11 @@
       "tier": "insane"
     },
     {
-      "title": "La Terre du Milieu™:L'Ombre du Mordor-Edition Game of the Year",
-      "url": "https://store.playstation.com/fr-fr/product/EP1018-CUSA02152_00-SHADOWMORDORGOTY",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/OPsTpPQ78RloVgQgjhM0I3GU.jpg",
+      "title": "Monster Energy Supercross 5 - Special Edition PS4 & PS5",
+      "url": "https://store.playstation.com/fr-fr/product/EP4356-PPSA04055_00-SX5SPECIALEDIT00",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202112/0210/KNDmGXaGO7z7uwVPQ6qWRAax.jpg",
       "currentPrice": 5.99,
       "originalPrice": 59.99,
-      "discountPercentage": 90,
-      "score": 93,
-      "tier": "insane"
-    },
-    {
-      "title": "DEMON GAZE EXTRA",
-      "url": "https://store.playstation.com/fr-fr/product/EP8139-CUSA30306_00-DGEXFULLGAME0000",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202111/0906/iXEbdUwtcWhOCoi1GzfdnuVX.jpg",
-      "currentPrice": 5.99,
-      "originalPrice": 59.99,
-      "discountPercentage": 90,
-      "score": 93,
-      "tier": "insane"
-    },
-    {
-      "title": "The Sinking City: Necronomicon Edition",
-      "url": "https://store.playstation.com/fr-fr/product/EP4008-CUSA13152_00-TSCSIEENECROBUN0",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/3014/Bgfw4A4spwY7KoryOqn8L8IU.jpg",
-      "currentPrice": 5.99,
-      "originalPrice": 59.99,
-      "discountPercentage": 90,
-      "score": 93,
-      "tier": "insane"
-    },
-    {
-      "title": "Sherlock Holmes: Crimes and Punishments + Sherlock Holmes: The Devil's Daughter bundle",
-      "url": "https://store.playstation.com/fr-fr/product/EP5205-CUSA26518_00-SHERLOCKHOLMES78",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202109/3014/3zIO2wwbMzHeM9e2akYdXE0m.jpg",
-      "currentPrice": 6.49,
-      "originalPrice": 64.99,
-      "discountPercentage": 90,
-      "score": 93,
-      "tier": "insane"
-    },
-    {
-      "title": "Hogwarts Legacy : L'Héritage de Poudlard, version PS4",
-      "url": "https://store.playstation.com/fr-fr/product/EP1018-CUSA12771_00-HOGWARTSLEGACY01",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/0921/3XopdGAJGRy3xNQKnQDvaCRs.png",
-      "currentPrice": 6.99,
-      "originalPrice": 69.99,
-      "discountPercentage": 90,
-      "score": 93,
-      "tier": "insane"
-    },
-    {
-      "title": "Need for Speed™ Heat",
-      "url": "https://store.playstation.com/fr-fr/product/EP0006-CUSA15090_00-NEEDFORSPEED2020",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202210/3121/KWPE2EWFVWqpyWpO33wgi20f.png",
-      "currentPrice": 6.99,
-      "originalPrice": 69.99,
-      "discountPercentage": 90,
-      "score": 93,
-      "tier": "insane"
-    },
-    {
-      "title": "Borderlands 3 PS4™ &  PS5™",
-      "url": "https://store.playstation.com/fr-fr/product/EP1001-PPSA01463_00-0000000OAKNGSIEE",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0603/D8bqTJ9i0USuwiHsb3ssfNXY.jpg",
-      "currentPrice": 6.99,
-      "originalPrice": 69.99,
-      "discountPercentage": 90,
-      "score": 93,
-      "tier": "insane"
-    },
-    {
-      "title": "The Quarry pour PS4™",
-      "url": "https://store.playstation.com/fr-fr/product/EP1001-CUSA31820_00-1347595747547132",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202203/0501/NTT9SfB3wDOxYDrbNuxlADVU.jpg",
-      "currentPrice": 6.99,
-      "originalPrice": 69.99,
       "discountPercentage": 90,
       "score": 93,
       "tier": "insane"
