@@ -214,6 +214,11 @@
         "price": 14.99,
         "currency": "EUR",
         "date": "2026-11-16"
+      },
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -446,6 +451,11 @@
         "price": 29.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 24.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -1303,6 +1313,11 @@
         "price": 10.49,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 11.54,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -1399,6 +1414,11 @@
         "price": 9.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 14.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -1707,6 +1727,11 @@
         "price": 6.87,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 5.75,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -1898,6 +1923,11 @@
         "price": 6.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 8.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -1934,6 +1964,11 @@
         "price": 19.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 15.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -2016,6 +2051,11 @@
         "price": 9.49,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -2225,6 +2265,11 @@
         "price": 6.59,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 5.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -2561,6 +2606,11 @@
         "price": 4.04,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 6.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -2873,6 +2923,11 @@
         "price": 3.74,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -3008,6 +3063,11 @@
         "price": 7.69,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 6.59,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -3257,6 +3317,11 @@
         "price": 2.88,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 3.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -3669,6 +3734,11 @@
         "price": 2.49,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -3914,6 +3984,11 @@
         "price": 0.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 1.69,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -3923,6 +3998,11 @@
         "price": 0.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 3.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -5382,6 +5462,11 @@
         "price": 34.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 27.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -5454,6 +5539,11 @@
         "price": 6.49,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 3.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -5463,6 +5553,11 @@
         "price": 4.24,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 3.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -5612,6 +5707,11 @@
         "price": 4.85,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 4.04,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -5630,6 +5730,11 @@
         "price": 4.74,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -5748,6 +5853,11 @@
         "price": 9.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -5974,6 +6084,11 @@
         "price": 7.19,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 8.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -6019,6 +6134,11 @@
         "price": 11.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 7.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -6155,6 +6275,11 @@
         "price": 2.49,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -6353,6 +6478,11 @@
         "price": 7.49,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 6.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -6425,6 +6555,11 @@
         "price": 17.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 13.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -6515,6 +6650,11 @@
         "price": 6.24,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -6542,6 +6682,11 @@
         "price": 9.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -6551,6 +6696,11 @@
         "price": 9.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 7.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -6682,6 +6832,11 @@
         "price": 11.54,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 9.89,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -6872,6 +7027,11 @@
         "price": 3.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 3.19,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -7061,6 +7221,11 @@
         "price": 7.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -7079,6 +7244,11 @@
         "price": 3.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 2.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -7120,6 +7290,11 @@
         "price": 2.24,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -7251,6 +7426,11 @@
         "price": 40.49,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 35.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -7260,6 +7440,11 @@
         "price": 4.49,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -7559,6 +7744,11 @@
         "price": 1.94,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 3.29,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -7714,6 +7904,11 @@
         "price": 3.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -7750,6 +7945,11 @@
         "price": 1.94,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 3.29,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -7965,6 +8165,11 @@
         "price": 3.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 3.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -8069,6 +8274,11 @@
         "price": 8.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -8177,6 +8387,11 @@
         "price": 3.74,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -8195,6 +8410,11 @@
         "price": 1.94,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 3.37,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -8358,6 +8578,11 @@
         "price": 1.97,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 3.29,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -8430,6 +8655,11 @@
         "price": 2.09,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 1.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -8525,6 +8755,11 @@
         "price": 2.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 2.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -8557,6 +8792,11 @@
         "price": 3.49,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 2.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -8662,6 +8902,11 @@
         "price": 27.49,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 21.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -8689,6 +8934,11 @@
         "price": 3.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -8743,6 +8993,11 @@
         "price": 9.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 6.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -8784,6 +9039,11 @@
         "price": 3.59,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -8853,6 +9113,11 @@
         "price": 3.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 3.19,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -8898,6 +9163,11 @@
         "price": 12.49,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -8934,6 +9204,11 @@
         "price": 1.94,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 2.59,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -9006,6 +9281,11 @@
         "price": 9.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 7.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -9056,6 +9336,11 @@
         "price": 7.49,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -9074,6 +9359,11 @@
         "price": 2.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 2.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -9110,6 +9400,11 @@
         "price": 7.49,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 6.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -9233,6 +9528,11 @@
         "price": 9.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 7.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -9269,6 +9569,11 @@
         "price": 4.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -9287,6 +9592,11 @@
         "price": 5.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -9296,6 +9606,11 @@
         "price": 9.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -9314,6 +9629,11 @@
         "price": 7.49,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -9405,6 +9725,11 @@
         "price": 2.69,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 2.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -9414,6 +9739,11 @@
         "price": 7.64,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 6.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -9496,6 +9826,11 @@
         "price": 13.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 11.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -9523,6 +9858,11 @@
         "price": 6.74,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -9596,6 +9936,11 @@
         "price": 7.49,
         "currency": "EUR",
         "date": "2026-11-21"
+      },
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -9677,6 +10022,11 @@
         "price": 9.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 24.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -9731,6 +10081,11 @@
         "price": 14.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 11.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -9794,6 +10149,11 @@
         "price": 1.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 3.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -9803,6 +10163,11 @@
         "price": 1.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 3.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -9821,6 +10186,11 @@
         "price": 1.29,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 3.37,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -10239,6 +10609,11 @@
         "price": 4.49,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 3.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -10420,6 +10795,11 @@
         "price": 5.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -10752,6 +11132,11 @@
         "price": 3.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 3.19,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -10970,6 +11355,11 @@
         "price": 5.09,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 4.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -11024,6 +11414,11 @@
         "price": 3.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 1.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -11042,6 +11437,11 @@
         "price": 11.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 9.89,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -11150,6 +11550,11 @@
         "price": 7.49,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -11159,6 +11564,11 @@
         "price": 9.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -11218,6 +11628,11 @@
         "price": 3.49,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 2.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -11571,6 +11986,11 @@
         "price": 8.74,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -11654,6 +12074,11 @@
         "price": 11.24,
         "currency": "EUR",
         "date": "2026-11-21"
+      },
+      {
+        "price": 13.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -11672,6 +12097,11 @@
         "price": 26.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 22.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -11839,6 +12269,11 @@
         "price": 7.49,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -11929,6 +12364,11 @@
         "price": 23.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 17.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -11974,6 +12414,11 @@
         "price": 7.49,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 6.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -12134,6 +12579,11 @@
         "price": 3.95,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 4.82,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -12179,6 +12629,11 @@
         "price": 5.45,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 3.89,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -12260,6 +12715,11 @@
         "price": 1.61,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 1.48,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -12287,6 +12747,11 @@
         "price": 4.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 3.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -12424,6 +12889,11 @@
         "price": 4.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -12497,6 +12967,11 @@
         "price": 13.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 8.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -12711,6 +13186,11 @@
         "price": 6.24,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -12797,6 +13277,11 @@
         "price": 7.64,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 5.09,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -12996,6 +13481,11 @@
         "price": 6.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -13146,6 +13636,11 @@
         "price": 6.79,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 7.19,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -13173,6 +13668,11 @@
         "price": 6.39,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -13218,6 +13718,11 @@
         "price": 7.59,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 6.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -13259,6 +13764,11 @@
         "price": 4.24,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 3.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -13566,6 +14076,11 @@
         "price": 1.79,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 2.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -13715,6 +14230,11 @@
         "price": 2.49,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -13724,6 +14244,11 @@
         "price": 5.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 5.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -13792,6 +14317,11 @@
         "price": 3.49,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 2.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -13801,6 +14331,11 @@
         "price": 4.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 3.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -13986,6 +14521,11 @@
         "price": 9.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 7.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -14167,6 +14707,11 @@
         "price": 2.99,
         "currency": "EUR",
         "date": "2026-10-08"
+      },
+      {
+        "price": 1.31,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -15659,6 +16204,11 @@
         "price": 19.79,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 14.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -16459,6 +17009,11 @@
         "price": 10.49,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 6.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -16603,6 +17158,11 @@
         "price": 3.99,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -17018,6 +17578,11 @@
         "price": 14.99,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 13.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -17113,6 +17678,11 @@
         "price": 9.99,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 13.59,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -17235,6 +17805,11 @@
         "price": 11.99,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 14.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -17366,6 +17941,11 @@
         "price": 11.99,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 8.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -18931,6 +19511,11 @@
         "price": 11.99,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 9.89,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -19075,6 +19660,11 @@
         "price": 6.39,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 5.59,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -19084,6 +19674,11 @@
         "price": 2.24,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 1.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -19093,6 +19688,11 @@
         "price": 1.79,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 1.34,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -19138,6 +19738,11 @@
         "price": 4.99,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 3.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -19147,6 +19752,11 @@
         "price": 5.99,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 6.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -19156,6 +19766,11 @@
         "price": 10.79,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 12.14,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -19165,6 +19780,11 @@
         "price": 7.99,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 8.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -19273,6 +19893,11 @@
         "price": 2.99,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 1.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -19282,6 +19907,11 @@
         "price": 8.99,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -19318,6 +19948,11 @@
         "price": 4.79,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 3.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -19327,6 +19962,11 @@
         "price": 4.79,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 3.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -19336,6 +19976,11 @@
         "price": 7.49,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 6.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -19345,6 +19990,11 @@
         "price": 5.99,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -19354,6 +20004,11 @@
         "price": 10.49,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 8.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -19453,6 +20108,11 @@
         "price": 9.99,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 7.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -19462,6 +20122,11 @@
         "price": 11.99,
         "currency": "EUR",
         "date": "2026-10-21"
+      },
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -19687,6 +20352,11 @@
         "price": 7.19,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -19813,6 +20483,11 @@
         "price": 2.24,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 1.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -19939,6 +20614,11 @@
         "price": 3.49,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 2.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -19948,6 +20628,11 @@
         "price": 3.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 3.19,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -20250,6 +20935,11 @@
         "price": 1.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 0.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -20453,6 +21143,11 @@
         "price": 4.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -20498,6 +21193,11 @@
         "price": 1.59,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 1.19,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -20935,6 +21635,11 @@
         "price": 8.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 15.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -20962,6 +21667,11 @@
         "price": 4.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 2.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -21079,6 +21789,11 @@
         "price": 8.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -21097,6 +21812,11 @@
         "price": 2.24,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 1.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -21106,6 +21826,11 @@
         "price": 2.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 3.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -21138,6 +21863,11 @@
         "price": 1.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 1.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -21201,6 +21931,11 @@
         "price": 39.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 29.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -21282,6 +22017,11 @@
         "price": 4.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 2.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -21327,6 +22067,11 @@
         "price": 4.89,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 4.19,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -21336,6 +22081,11 @@
         "price": 14.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -21372,6 +22122,11 @@
         "price": 9.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -21399,6 +22154,11 @@
         "price": 12.49,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -21687,6 +22447,11 @@
         "price": 6.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -21696,6 +22461,11 @@
         "price": 15.74,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 22.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -21795,6 +22565,11 @@
         "price": 3.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -21822,6 +22597,11 @@
         "price": 2.89,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 4.34,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -22155,6 +22935,11 @@
         "price": 7.49,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -22650,6 +23435,11 @@
         "price": 4.49,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -23186,6 +23976,11 @@
         "price": 4.49,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -23263,6 +24058,11 @@
         "price": 3.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -23272,6 +24072,11 @@
         "price": 8.74,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 11.89,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -23290,6 +24095,11 @@
         "price": 39.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 31.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -23335,6 +24145,11 @@
         "price": 7.49,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -23434,6 +24249,11 @@
         "price": 5.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -23542,6 +24362,11 @@
         "price": 2.69,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 1.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -23659,6 +24484,11 @@
         "price": 5.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -23668,6 +24498,11 @@
         "price": 3.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -23704,6 +24539,11 @@
         "price": 2.24,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 1.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -23785,6 +24625,11 @@
         "price": 2.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 2.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -23794,6 +24639,11 @@
         "price": 4.49,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 3.59,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -24087,6 +24937,11 @@
         "price": 27.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 13.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -24195,6 +25050,11 @@
         "price": 7.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -24294,6 +25154,11 @@
         "price": 11.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 9.59,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -24686,6 +25551,11 @@
         "price": 4.19,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 3.59,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -24848,6 +25718,11 @@
         "price": 2.79,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 2.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -24956,6 +25831,11 @@
         "price": 2.24,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 1.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -24965,6 +25845,11 @@
         "price": 2.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 1.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -24974,6 +25859,11 @@
         "price": 5.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -25091,6 +25981,11 @@
         "price": 17.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 15.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -25510,6 +26405,11 @@
         "price": 5.39,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 3.59,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -25717,6 +26617,11 @@
         "price": 31.49,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 27.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -25789,6 +26694,11 @@
         "price": 2.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 1.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -25807,6 +26717,11 @@
         "price": 49.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 44.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -25816,6 +26731,11 @@
         "price": 34.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 31.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -25888,6 +26808,11 @@
         "price": 4.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 3.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -25924,6 +26849,11 @@
         "price": 4.49,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -25933,6 +26863,11 @@
         "price": 3.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 1.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -25969,6 +26904,11 @@
         "price": 3.49,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -26005,6 +26945,11 @@
         "price": 4.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 6.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -26014,6 +26959,11 @@
         "price": 7.49,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 10.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -26023,6 +26973,11 @@
         "price": 17.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 14.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -26068,6 +27023,11 @@
         "price": 10.14,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 8.69,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -26104,6 +27064,11 @@
         "price": 4.49,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 3.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -26185,6 +27150,11 @@
         "price": 7.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -26194,6 +27164,11 @@
         "price": 20.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 17.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -26203,6 +27178,11 @@
         "price": 6.49,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 4.41,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -26284,6 +27264,11 @@
         "price": 6.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 3.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -26338,6 +27323,11 @@
         "price": 5.49,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 4.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -26446,6 +27436,11 @@
         "price": 2.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -26527,6 +27522,11 @@
         "price": 2.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 3.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -26581,6 +27581,11 @@
         "price": 3.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 3.19,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -26590,6 +27595,11 @@
         "price": 2.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 2.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -26685,6 +27695,11 @@
         "price": 11.99,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 7.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -26730,6 +27745,11 @@
         "price": 5.39,
         "currency": "EUR",
         "date": "2026-10-22"
+      },
+      {
+        "price": 4.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -49978,6 +50998,11 @@
         "price": 14.99,
         "currency": "EUR",
         "date": "2026-11-30"
+      },
+      {
+        "price": 12.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   },
@@ -50014,6 +51039,4137 @@
         "price": 3.24,
         "currency": "EUR",
         "date": "2026-11-30"
+      }
+    ]
+  },
+  "dragon-ball-fighterz-legendary-edition-ps4-ps5": {
+    "prices": [
+      {
+        "price": 29.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "disaster-report-4-summer-memories": {
+    "prices": [
+      {
+        "price": 17.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "rogue-legacy-2": {
+    "prices": [
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "heretic-hexen": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-caligula-effect-2": {
+    "prices": [
+      {
+        "price": 24.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "tokyo-xanadu-ex": {
+    "prices": [
+      {
+        "price": 23.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "starlight-legacy-ps4-ps5": {
+    "prices": [
+      {
+        "price": 6.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "dead-island-series-bundle": {
+    "prices": [
+      {
+        "price": 8.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "void-bastards": {
+    "prices": [
+      {
+        "price": 8.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "unsighted": {
+    "prices": [
+      {
+        "price": 7.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "odin-sphere-leifthrasir": {
+    "prices": [
+      {
+        "price": 14.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "neptunia-x-senran-kagura-ninja-wars": {
+    "prices": [
+      {
+        "price": 13.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "snk-40th-anniversary-collection": {
+    "prices": [
+      {
+        "price": 13.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "nioh-edition-complete": {
+    "prices": [
+      {
+        "price": 15.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "call-of-duty-modern-warfare-ii-pack-cross-gen": {
+    "prices": [
+      {
+        "price": 23.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "pack-call-of-duty-ghosts-et-season-pass": {
+    "prices": [
+      {
+        "price": 35.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "pack-crash-spyro-triple-play": {
+    "prices": [
+      {
+        "price": 34.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "shantae-half-genie-hero": {
+    "prices": [
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "for-honor-edition-ultimate": {
+    "prices": [
+      {
+        "price": 13.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "necromunda-hired-gun": {
+    "prices": [
+      {
+        "price": 7.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "river-city-girls-2": {
+    "prices": [
+      {
+        "price": 19.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "sushi-break-mega-game-bundle": {
+    "prices": [
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "raiden-iv-x-mikado-remix": {
+    "prices": [
+      {
+        "price": 14.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "shantae-half-genie-hero-ultimate-edition": {
+    "prices": [
+      {
+        "price": 14.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "inkulinati": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-king-of-fighters-xv-edition-deluxe-ps4-ps5": {
+    "prices": [
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "gori-cuddly-carnage": {
+    "prices": [
+      {
+        "price": 7.03,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "frane-dragons-odyssey": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "revenant-saga": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-bookwalker-thief-of-tales": {
+    "prices": [
+      {
+        "price": 3.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "graveyard-keeper-last-journey-edition": {
+    "prices": [
+      {
+        "price": 12.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-unfinished-swan": {
+    "prices": [
+      {
+        "price": 6.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-legend-of-heroes-trails-into-reverie": {
+    "prices": [
+      {
+        "price": 29.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "chronos-before-the-ashes": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "climber-sky-is-the-limit": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "shadow-tactics-game-theme": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-silver-case": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "unmetal": {
+    "prices": [
+      {
+        "price": 4.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "call-of-duty-infinite-warfare-digital-deluxe": {
+    "prices": [
+      {
+        "price": 38.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "samurai-shodown": {
+    "prices": [
+      {
+        "price": 8.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "pack-south-park-le-baton-de-la-verite-l-annale-du-destin": {
+    "prices": [
+      {
+        "price": 11.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "call-of-duty-black-ops-4-edition-digitale-deluxe": {
+    "prices": [
+      {
+        "price": 34.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "call-of-duty-wwii-digital-deluxe-edition": {
+    "prices": [
+      {
+        "price": 34.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "not-for-broadcast-complete-edition": {
+    "prices": [
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "spirit-hunters-infinite-horde": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "unruly-heroes": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "pc-club-simulator": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "everhood-eternity-edition": {
+    "prices": [
+      {
+        "price": 4.93,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "othercide": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "when-the-past-was-around": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "crawl": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "perception": {
+    "prices": [
+      {
+        "price": 6.59,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "dragon-ball-xenoverse-1-and-2-bundle": {
+    "prices": [
+      {
+        "price": 15.29,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "noob-les-sans-factions": {
+    "prices": [
+      {
+        "price": 15.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "killallzombies": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "them-bombs": {
+    "prices": [
+      {
+        "price": 1.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "mr-shifty": {
+    "prices": [
+      {
+        "price": 3.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "tools-up-ultimate-edition": {
+    "prices": [
+      {
+        "price": 6.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "neon-drive": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "through-the-nightmares": {
+    "prices": [
+      {
+        "price": 6.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "warhammer-vermintide-2-ultimate-edition": {
+    "prices": [
+      {
+        "price": 8.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "trine-2-complete-story": {
+    "prices": [
+      {
+        "price": 3.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "watch-dogs-2-deluxe-edition": {
+    "prices": [
+      {
+        "price": 8.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "hellsweeper-vr-deluxe-edition": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "onechanbara-z2-chaos": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "guacamelee-super-turbo-championship-edition": {
+    "prices": [
+      {
+        "price": 3.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "haven-deluxe-edition": {
+    "prices": [
+      {
+        "price": 10.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "coffee-talk": {
+    "prices": [
+      {
+        "price": 6.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "digimon-survive": {
+    "prices": [
+      {
+        "price": 7.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "punch-club": {
+    "prices": [
+      {
+        "price": 2.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "path-to-mnemosyne": {
+    "prices": [
+      {
+        "price": 0.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "horatio-goes-snowboarding-ps4-ps5": {
+    "prices": [
+      {
+        "price": 1.95,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "hello-neighbor-2-deluxe-edition": {
+    "prices": [
+      {
+        "price": 14.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "sine-mora-ex": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "strange-brigade": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-suicide-of-rachel-foster": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "martha-is-dead-ps4-ps5": {
+    "prices": [
+      {
+        "price": 8.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "still-joking-visual-novel": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "world-of-outlaws-dirt-racing": {
+    "prices": [
+      {
+        "price": 6.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "warhammer-40-000-inquisitor-martyr": {
+    "prices": [
+      {
+        "price": 7.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "torchlight-ii": {
+    "prices": [
+      {
+        "price": 3.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "motogp22-ps4-ps5": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "hammerwatch": {
+    "prices": [
+      {
+        "price": 2.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "ride-3-gold-edition": {
+    "prices": [
+      {
+        "price": 6.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "punch-club-2-complete-edition": {
+    "prices": [
+      {
+        "price": 6.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "funko-fusion": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "guts-glory": {
+    "prices": [
+      {
+        "price": 3.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "rhythm-sprout": {
+    "prices": [
+      {
+        "price": 3.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "felix-the-reaper": {
+    "prices": [
+      {
+        "price": 0.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "skyhill": {
+    "prices": [
+      {
+        "price": 0.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "monster-energy-supercross-2-special-edition": {
+    "prices": [
+      {
+        "price": 3.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "punch-club-2-fast-forward": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "gravel-special-edition": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-gardens-between": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-technomancer": {
+    "prices": [
+      {
+        "price": 1.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "speedrunners-deluxe-edition": {
+    "prices": [
+      {
+        "price": 4.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "dofamine": {
+    "prices": [
+      {
+        "price": 3.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "trine-bundle": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "bulb-boy": {
+    "prices": [
+      {
+        "price": 1.34,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "cake-invaders-ps4-ps5": {
+    "prices": [
+      {
+        "price": 1.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "call-of-the-wild-the-angler-fishing-starter-pack": {
+    "prices": [
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "cannibal-cuisine": {
+    "prices": [
+      {
+        "price": 1.29,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "cannon-brawl": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "cardpocalypse": {
+    "prices": [
+      {
+        "price": 6.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "cardpocalypse-soundtrack": {
+    "prices": [
+      {
+        "price": 1.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "cardpocalypse-time-warp-edition": {
+    "prices": [
+      {
+        "price": 8.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "catana": {
+    "prices": [
+      {
+        "price": 3.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "cathedral": {
+    "prices": [
+      {
+        "price": 3.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "cats-and-the-other-lives": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "cattch": {
+    "prices": [
+      {
+        "price": 3.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "chenso-club": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "chicken-police-paint-it-red": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "chrome-wolf": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "chronus-arc": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "cilla": {
+    "prices": [
+      {
+        "price": 3.14,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "circuit-breakers": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "clouds-sheep-2": {
+    "prices": [
+      {
+        "price": 1.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "clustertruck": {
+    "prices": [
+      {
+        "price": 3.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "cobra-kai-collection": {
+    "prices": [
+      {
+        "price": 17.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "collapsed": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "course-avec-ryan": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "crazy-chicken-chasse-au-tresor-3": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "crazy-chicken-wanted": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "crazy-strike-bowling-ex": {
+    "prices": [
+      {
+        "price": 5.19,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "crime-opera-ii-the-floodgate-effect-ps4-ps5": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "croixleur-sigma": {
+    "prices": [
+      {
+        "price": 5.59,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "crosak": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "crymachina": {
+    "prices": [
+      {
+        "price": 23.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "crystal-ortha": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "cultist-simulator-anthology-edition": {
+    "prices": [
+      {
+        "price": 14.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "cute-puppy-academy-friends-pack": {
+    "prices": [
+      {
+        "price": 2.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "cute-puppy-academy-legacy-edition": {
+    "prices": [
+      {
+        "price": 2.19,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "cyberdimension-neptunia-4-goddesses-online": {
+    "prices": [
+      {
+        "price": 10.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "cyber-mission-ps4-ps5": {
+    "prices": [
+      {
+        "price": 3.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "cybertd": {
+    "prices": [
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "cybertd-deluxe-edition": {
+    "prices": [
+      {
+        "price": 12.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "damikira-ps4-ps5": {
+    "prices": [
+      {
+        "price": 2.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "dark-nights-with-poe-and-munro": {
+    "prices": [
+      {
+        "price": 5.19,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "dark-quest-2": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "dark-quest-3": {
+    "prices": [
+      {
+        "price": 8.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "dark-quest-4": {
+    "prices": [
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "dawn-of-man": {
+    "prices": [
+      {
+        "price": 12.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "dawn-of-man-planetbase": {
+    "prices": [
+      {
+        "price": 17.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "dead-end-city-ps4-ps5": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "defending-camelot-ps4-ps5": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "desperados-iii": {
+    "prices": [
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "despot-s-game": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "despot-s-game-collector-s-edition": {
+    "prices": [
+      {
+        "price": 5.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "die-with-glory": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "dig-or-die": {
+    "prices": [
+      {
+        "price": 3.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "dinosaurs-mission-dino-camp": {
+    "prices": [
+      {
+        "price": 7.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "diorama-dungeoncrawl-master-of-the-living-castle-ps4-ps5": {
+    "prices": [
+      {
+        "price": 2.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "distrust": {
+    "prices": [
+      {
+        "price": 7.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "do-not-feed-the-monkeys": {
+    "prices": [
+      {
+        "price": 7.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "doug-s-nightmare-ps4-ps5": {
+    "prices": [
+      {
+        "price": 1.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "dragon-ball-the-breakers-special-edition": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "dragon-prana": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "dragon-star-varnir": {
+    "prices": [
+      {
+        "price": 10.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "dread-nautical": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "drive-drive-drive": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "drive-on-moscow": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "drizzlepath-deja-vu-ps4-ps5": {
+    "prices": [
+      {
+        "price": 1.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "dungeonloop": {
+    "prices": [
+      {
+        "price": 2.59,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "dungeon-munchies": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "dungeonoid-2-awakening-ps4-ps5": {
+    "prices": [
+      {
+        "price": 3.14,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "dying-light-human-beast-bundle": {
+    "prices": [
+      {
+        "price": 38.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "earthlock": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "edge-of-sanity-eldritch-edition": {
+    "prices": [
+      {
+        "price": 9.98,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "edna-harvey-harvey-s-new-eyes": {
+    "prices": [
+      {
+        "price": 1.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "edna-harvey-the-breakout-anniversary-edition": {
+    "prices": [
+      {
+        "price": 1.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "eldrador-creatures": {
+    "prices": [
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "embers-of-mirrim": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "emerald-shores": {
+    "prices": [
+      {
+        "price": 1.09,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "escape-from-terror-city-ps4-ps5": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "eternal-exodus": {
+    "prices": [
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "evan-s-remains": {
+    "prices": [
+      {
+        "price": 1.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "eville": {
+    "prices": [
+      {
+        "price": 3.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "explosionade-dx": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "fade-to-silence": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "fairy-fencer-f-advent-dark-force": {
+    "prices": [
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "fairy-fencer-f-refrain-chord": {
+    "prices": [
+      {
+        "price": 12.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "fallen-legion-bundle": {
+    "prices": [
+      {
+        "price": 5.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "farworld-pioneers": {
+    "prices": [
+      {
+        "price": 3.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "fast-food-manager-simulator": {
+    "prices": [
+      {
+        "price": 3.59,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "fast-striker-cross-buy": {
+    "prices": [
+      {
+        "price": 2.44,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "feather": {
+    "prices": [
+      {
+        "price": 2.69,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "filthy-animals-heist-simulator": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "fly-punch-boom": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "forest-camp-story": {
+    "prices": [
+      {
+        "price": 6.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "forest-golf-planner": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "forklift-2024-the-simulation": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "frank-and-drake": {
+    "prices": [
+      {
+        "price": 3.89,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "fred-and-jeff-the-atomic-sulfate-ps4-ps5": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "frogging-up-frog-climb-rage-game": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "furi-edition-modore": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "game-type-dx": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "gelly-break-deluxe": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "generation-zero-story-bundle": {
+    "prices": [
+      {
+        "price": 8.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "geometry-survivor": {
+    "prices": [
+      {
+        "price": 3.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "ghost-sync": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "gimmick-2": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "gimmick-special-edition": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "godlike-burger": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "go-go-jump-ps4-ps5": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "grand-kingdom": {
+    "prices": [
+      {
+        "price": 24.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "grand-prix-story": {
+    "prices": [
+      {
+        "price": 6.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "hammerwatch-pack-heroique": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "hand-in-hand": {
+    "prices": [
+      {
+        "price": 5.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "happy-s-humble-burger-farm": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "hasbro-family-fun-pack": {
+    "prices": [
+      {
+        "price": 11.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "headliner-novinews": {
+    "prices": [
+      {
+        "price": 4.19,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "hello-neighbor-bundle": {
+    "prices": [
+      {
+        "price": 14.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "heroes-of-hammerwatch-ultimate-edition": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "hitchhiker-a-mystery-game": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "hotel-transylvania-3-des-monstres-a-la-mer": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "house-builder": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "i-am-bread": {
+    "prices": [
+      {
+        "price": 3.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "idol-manager": {
+    "prices": [
+      {
+        "price": 12.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "in-my-shadow": {
+    "prices": [
+      {
+        "price": 3.59,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "in-stars-and-time": {
+    "prices": [
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "insurgency-sandstorm-4-year-anniversary-edition": {
+    "prices": [
+      {
+        "price": 44.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "island-flight-simulator": {
+    "prices": [
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "isonzo-first-wave-edition": {
+    "prices": [
+      {
+        "price": 13.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "jankenup": {
+    "prices": [
+      {
+        "price": 3.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "jimbaori-la-guerre-d-onin": {
+    "prices": [
+      {
+        "price": 6.44,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "junior-labyrinth": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "justice-chronicles": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "justice-sucks": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "karma-incarnation-1": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "kero-blaster": {
+    "prices": [
+      {
+        "price": 4.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "kill-it-with-fire-exterminator-edition": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "kingdom-of-arcadia-ps4-ps5": {
+    "prices": [
+      {
+        "price": 1.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "king-of-ping-pong-megamix-ps4-ps5": {
+    "prices": [
+      {
+        "price": 3.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "la-balancoire-magique-de-princesse-pony": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "la-mulana-1-2-bundle": {
+    "prices": [
+      {
+        "price": 10.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "laser-disco-defenders": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "laserlife": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "laserpitium-ps4-ps5": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "legend-of-ixtona": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "legend-of-the-tetrarchs": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "les-3-titres-principaux-de-l-equipe-de-developpement": {
+    "prices": [
+      {
+        "price": 11.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "let-them-come": {
+    "prices": [
+      {
+        "price": 1.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "lil-guardsman": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "lit-bend-the-light": {
+    "prices": [
+      {
+        "price": 3.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "little-droid": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "lot-de-jeux-the-dark-eye": {
+    "prices": [
+      {
+        "price": 4.54,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "lot-edna-harvey": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "lovely-planet": {
+    "prices": [
+      {
+        "price": 2.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "marfusha": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "mary-skelter-finale": {
+    "prices": [
+      {
+        "price": 17.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "ma-vie-avec-les-chevaux": {
+    "prices": [
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "mayhem-in-single-valley": {
+    "prices": [
+      {
+        "price": 3.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "maze-theory-flatscreen-bundle": {
+    "prices": [
+      {
+        "price": 16.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "medusa-and-her-lover": {
+    "prices": [
+      {
+        "price": 10.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "metamorphosis": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "miden-tower": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "monark": {
+    "prices": [
+      {
+        "price": 20.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "monster-dynamite": {
+    "prices": [
+      {
+        "price": 1.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "montezuma-s-revenge-the-40th-anniversary-edition-ps4-ps5": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "moorhuhn-crazy-chicken-xtreme": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "mortal-glory-2": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "mortal-glory-2-dlc": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "mothmen-1966": {
+    "prices": [
+      {
+        "price": 2.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "marchen-forest": {
+    "prices": [
+      {
+        "price": 3.29,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "murderous-muses-ps4-ps5": {
+    "prices": [
+      {
+        "price": 5.59,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "mxgp2-special-edition": {
+    "prices": [
+      {
+        "price": 1.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "nebulas-lasso": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "neko-journey-ps4-ps5": {
+    "prices": [
+      {
+        "price": 3.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "neko-secret-homecoming-light-ps4-ps5": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "nickelodeon-kart-racers-2-grand-prix": {
+    "prices": [
+      {
+        "price": 15.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "nine-parchments": {
+    "prices": [
+      {
+        "price": 3.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "ninja-village": {
+    "prices": [
+      {
+        "price": 6.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "nocturnal-whispers": {
+    "prices": [
+      {
+        "price": 6.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "not-for-broadcast": {
+    "prices": [
+      {
+        "price": 6.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "notice-me-leena-senpai-ps4-ps5": {
+    "prices": [
+      {
+        "price": 3.19,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "no-time-to-explain": {
+    "prices": [
+      {
+        "price": 3.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "one-hell-of-a-ride": {
+    "prices": [
+      {
+        "price": 3.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "one-two-combo-bundle-franchise-punch-club": {
+    "prices": [
+      {
+        "price": 6.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "orangeblood": {
+    "prices": [
+      {
+        "price": 8.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "order-of-battle-world-war-ii": {
+    "prices": [
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "otoko-cross-pretty-boys-breakup-ps4-ps5": {
+    "prices": [
+      {
+        "price": 3.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "otoko-cross-pretty-boys-dropout-ps4-ps5": {
+    "prices": [
+      {
+        "price": 3.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "party-hard": {
+    "prices": [
+      {
+        "price": 3.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "party-hard-2-collector-s-edition": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "pathologic-2": {
+    "prices": [
+      {
+        "price": 8.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "perfect-universe": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "phantom-brave-the-lost-hero-digital-deluxe-edition": {
+    "prices": [
+      {
+        "price": 54.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "phantom-trigger": {
+    "prices": [
+      {
+        "price": 6.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "pig-eat-ball": {
+    "prices": [
+      {
+        "price": 6.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "pillar-deluxe-edition": {
+    "prices": [
+      {
+        "price": 3.29,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "pirates-outlaws": {
+    "prices": [
+      {
+        "price": 6.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "pocket-clothier": {
+    "prices": [
+      {
+        "price": 6.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "pretty-girls-2048-strike-ps4-ps5": {
+    "prices": [
+      {
+        "price": 2.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "pretty-girls-escape-ps4-ps5": {
+    "prices": [
+      {
+        "price": 1.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "pretty-girls-klondike-solitaire-plus-ps4-ps5": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "pretty-girls-mahjong-solitaire-blue-ps4-ps5": {
+    "prices": [
+      {
+        "price": 2.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "pretty-girls-mahjong-solitaire-green-ps4-ps5": {
+    "prices": [
+      {
+        "price": 2.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "pretty-girls-speed-ps4-ps5": {
+    "prices": [
+      {
+        "price": 2.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "pretty-girls-tile-match-ps4-ps5": {
+    "prices": [
+      {
+        "price": 2.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "psycho-pass-mandatory-happiness": {
+    "prices": [
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "quest-hunter": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "qui-l-a-vu": {
+    "prices": [
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "railbreak-the-big-break-collection": {
+    "prices": [
+      {
+        "price": 44.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "renzo-racer": {
+    "prices": [
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "rescue-hq-the-tycoon": {
+    "prices": [
+      {
+        "price": 9.89,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "re-turn-one-way-trip": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "rick-henderson-ps4-ps5": {
+    "prices": [
+      {
+        "price": 2.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "rise-of-insanity": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "rise-of-the-slime": {
+    "prices": [
+      {
+        "price": 1.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "rising-hell": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "river-city-girls-1-2-and-zero-double-dragon-dlc-bundle": {
+    "prices": [
+      {
+        "price": 37.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "river-city-girls-2-double-dragon-dlc-bundle": {
+    "prices": [
+      {
+        "price": 22.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "road-to-ballhalla": {
+    "prices": [
+      {
+        "price": 3.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "road-to-guangdong": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "robodunk": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "robozarro": {
+    "prices": [
+      {
+        "price": 1.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "rogue-sentry-ps4-ps5": {
+    "prices": [
+      {
+        "price": 2.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "roller-drama": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "romance-of-the-three-kingdoms-13": {
+    "prices": [
+      {
+        "price": 17.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "rough-justice-84": {
+    "prices": [
+      {
+        "price": 1.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "roxy-raccoon-s-pinball-panic-ps4-ps5": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "rtk13-fame-and-strategy-expansion-pack-bundle": {
+    "prices": [
+      {
+        "price": 27.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "rule-no-1-ps4-ps5": {
+    "prices": [
+      {
+        "price": 1.97,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "runner3": {
+    "prices": [
+      {
+        "price": 7.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "rush-hour-deluxe-edition-the-ultimate-traffic-jam-game": {
+    "prices": [
+      {
+        "price": 7.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "russian-subway-dogs": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "saga-of-the-moon-priestess-ps4-ps5": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "saint-patrick-s-day-four-game-bundle": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "samurai-bringer": {
+    "prices": [
+      {
+        "price": 3.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "samurai-shodown-v-special": {
+    "prices": [
+      {
+        "price": 2.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "save-koch": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "scotland-yard-a-la-poursuite-de-mister-x": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "scrap-divers": {
+    "prices": [
+      {
+        "price": 1.32,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "scrap-garden": {
+    "prices": [
+      {
+        "price": 3.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "screencheat": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "session-skate-sim-year-one-two-edition": {
+    "prices": [
+      {
+        "price": 23.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "shadwen": {
+    "prices": [
+      {
+        "price": 3.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "shalnor-silverwind-saga-bundle": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "shieldwall": {
+    "prices": [
+      {
+        "price": 8.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey": {
+    "prices": [
+      {
+        "price": 24.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "shoot-1up-dx": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "shoppe-keep": {
+    "prices": [
+      {
+        "price": 3.89,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "shujinkou": {
+    "prices": [
+      {
+        "price": 29.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "silence": {
+    "prices": [
+      {
+        "price": 1.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "sisters-royale": {
+    "prices": [
+      {
+        "price": 2.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "slopecrashers": {
+    "prices": [
+      {
+        "price": 8.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "snk-heroines-tag-team-frenzy": {
+    "prices": [
+      {
+        "price": 24.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "sofiya-and-the-ancient-clan-ps4-ps5": {
+    "prices": [
+      {
+        "price": 2.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "space-accident": {
+    "prices": [
+      {
+        "price": 3.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "space-moth-lunar-edition": {
+    "prices": [
+      {
+        "price": 1.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "space-overlords-cross-buy": {
+    "prices": [
+      {
+        "price": 2.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "spacewing-war-ps4-ps5": {
+    "prices": [
+      {
+        "price": 2.44,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "sphinx-riddles-of-the-nile": {
+    "prices": [
+      {
+        "price": 3.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "spitlings": {
+    "prices": [
+      {
+        "price": 3.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "s-prysm-destroyer-ps4-ps5": {
+    "prices": [
+      {
+        "price": 2.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "stardrone-vr": {
+    "prices": [
+      {
+        "price": 3.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "star-hammer-the-vanguard-prophecy": {
+    "prices": [
+      {
+        "price": 6.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "star-hunter-dx": {
+    "prices": [
+      {
+        "price": 1.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "state-of-mind": {
+    "prices": [
+      {
+        "price": 1.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "story-of-a-gladiator": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "stray-souls": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "streets-of-rogue": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "streets-of-rogue-character-pack-edition": {
+    "prices": [
+      {
+        "price": 5.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "subject-13": {
+    "prices": [
+      {
+        "price": 1.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "summer-games-challenge": {
+    "prices": [
+      {
+        "price": 7.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "summer-sports-games": {
+    "prices": [
+      {
+        "price": 12.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "super-xyx-ps4-ps5": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "supraland-six-inches-under": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "sushi-break-2-mini-game-bundle": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "sushirun-mega-game-bundle": {
+    "prices": [
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "sword-of-elpisia": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "sword-of-the-necromancer": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "takotan": {
+    "prices": [
+      {
+        "price": 2.09,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "tamarak-trail": {
+    "prices": [
+      {
+        "price": 3.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "task-force-kampas": {
+    "prices": [
+      {
+        "price": 1.79,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "tasomachi-behind-the-twilight": {
+    "prices": [
+      {
+        "price": 8.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "team-sonic-racing-super-monkey-ball-banana-blitz-hd": {
+    "prices": [
+      {
+        "price": 17.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "terrifier-the-artcade-game": {
+    "prices": [
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "tesla-force-ps4-ps5": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "tharsis": {
+    "prices": [
+      {
+        "price": 7.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-american-dream": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-bit-trip": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-final-station": {
+    "prices": [
+      {
+        "price": 3.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-galactic-junkers": {
+    "prices": [
+      {
+        "price": 3.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-good-life": {
+    "prices": [
+      {
+        "price": 13.19,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-gravity-trickster-ps4-ps5": {
+    "prices": [
+      {
+        "price": 6.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-hand-of-merlin": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-incredible-adventures-of-van-helsing-complete-trilogy": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-inheritance-of-crimson-manor": {
+    "prices": [
+      {
+        "price": 3.59,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-journey-down-chapter-three": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-journey-down-chapter-two": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-journey-down-trilogy": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-last-kids-on-earth-et-le-sceptre-maudit": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-legend-of-heroes-trails-of-cold-steel-iv": {
+    "prices": [
+      {
+        "price": 20.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-letter-a-horror-visual-novel": {
+    "prices": [
+      {
+        "price": 7.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-long-journey-home": {
+    "prices": [
+      {
+        "price": 1.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-night-of-the-rabbit": {
+    "prices": [
+      {
+        "price": 7.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-path-of-motus-deluxe-edition": {
+    "prices": [
+      {
+        "price": 5.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-perplexing-orb": {
+    "prices": [
+      {
+        "price": 3.09,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-perplexing-orb-2": {
+    "prices": [
+      {
+        "price": 3.14,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-perplexing-orb-bounce-mania": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-pixel-pulps-collection": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-prisoner-of-the-night-ps4-ps5": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-pyraplex": {
+    "prices": [
+      {
+        "price": 6.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-ramen-sensei": {
+    "prices": [
+      {
+        "price": 6.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-unexpected-quest": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "the-wanderer-frankenstein-s-creature": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "they-are-billions": {
+    "prices": [
+      {
+        "price": 11.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "titanium-hound": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "together-we-live": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "torchlight-iii": {
+    "prices": [
+      {
+        "price": 7.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "toren": {
+    "prices": [
+      {
+        "price": 2.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "touhou-double-focus": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "touhou-genso-wanderer": {
+    "prices": [
+      {
+        "price": 14.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "train-valley-2-community-edition": {
+    "prices": [
+      {
+        "price": 11.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "train-valley-collection": {
+    "prices": [
+      {
+        "price": 11.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "train-valley-console-edition-ps4-theme": {
+    "prices": [
+      {
+        "price": 4.19,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "trash-sailors": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "tropicalia-ps4-ps5": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "truth": {
+    "prices": [
+      {
+        "price": 6.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "tsukihime-a-piece-of-blue-glass-moon": {
+    "prices": [
+      {
+        "price": 27.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "twice-reborn-a-vampire-visual-novel-ps4-ps5": {
+    "prices": [
+      {
+        "price": 4.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "ultimate-runner": {
+    "prices": [
+      {
+        "price": 1.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "umurangi-generation-edition-speciale": {
+    "prices": [
+      {
+        "price": 12.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "undercat": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "undungeon": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "unichrome-a-1-bit-unicorn-adventure": {
+    "prices": [
+      {
+        "price": 1.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "until-the-last-plane-ps4-ps5": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "urgence-112-unite-d-intervention": {
+    "prices": [
+      {
+        "price": 14.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "utawarerumono-zan": {
+    "prices": [
+      {
+        "price": 17.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "vagante": {
+    "prices": [
+      {
+        "price": 6.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "vagante-game-theme": {
+    "prices": [
+      {
+        "price": 6.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "valhalla-hills-definitive-edition": {
+    "prices": [
+      {
+        "price": 0.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "varney-lake": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "vegas-tales": {
+    "prices": [
+      {
+        "price": 6.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "venture-towns": {
+    "prices": [
+      {
+        "price": 6.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "venus-improbable-dream-ps4-ps5": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "violet-wisteria-ps4-ps5": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "virtua-fighter-5-ultimate-showdown-jeu-principal-pack-de-tekken-7": {
+    "prices": [
+      {
+        "price": 14.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "virtua-fighter-5-ultimate-showdown-jeu-principal-pack-dlc-yakuza": {
+    "prices": [
+      {
+        "price": 14.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "virtua-fighter-5-ultimate-showdown-jeu-principal-pack-legendaire": {
+    "prices": [
+      {
+        "price": 14.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "warhammer-age-of-sigmar-storm-ground": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "warhammer-chaosbane": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "warhammer-chaosbane-magnus-edition": {
+    "prices": [
+      {
+        "price": 3.74,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "warhammer-vermintide-the-ultimate-edition": {
+    "prices": [
+      {
+        "price": 8.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "weapon-of-choice-dx": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "wildcat-gun-machine": {
+    "prices": [
+      {
+        "price": 1.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "wind-peaks": {
+    "prices": [
+      {
+        "price": 2.39,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "wing-of-darkness": {
+    "prices": [
+      {
+        "price": 2.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "wintermoor-tactics-club": {
+    "prices": [
+      {
+        "price": 4.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "wintermoor-tactics-club-wintermost-edition": {
+    "prices": [
+      {
+        "price": 6.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "witch-on-the-holy-night": {
+    "prices": [
+      {
+        "price": 22.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "ww2-bunker-simulator": {
+    "prices": [
+      {
+        "price": 8.09,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "xeno-crisis": {
+    "prices": [
+      {
+        "price": 9.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "yaga": {
+    "prices": [
+      {
+        "price": 6.24,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "yaga-bad-luck-bundle": {
+    "prices": [
+      {
+        "price": 7.49,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "yam": {
+    "prices": [
+      {
+        "price": 5.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "ys-ix-monstrum-nox": {
+    "prices": [
+      {
+        "price": 23.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  "zen-triple-rpg-bundle": {
+    "prices": [
+      {
+        "price": 17.99,
+        "currency": "EUR",
+        "date": "2026-12-01"
       }
     ]
   }
