@@ -3790,5 +3790,17 @@
   "hell-pie:hot": {
     "lastPrice": 2.49,
     "sentAt": "2026-12-01T14:39:04.995Z"
+  },
+  "path-to-mnemosyne:hot": {
+    "lastPrice": 0.99,
+    "sentAt": "2026-12-02T12:55:28.185Z"
+  },
+  "bridge-constructor:hot": {
+    "lastPrice": 0.99,
+    "sentAt": "2026-12-02T12:55:28.787Z"
+  },
+  "bridge-constructor-the-walking-dead-ps4-ps5:hot": {
+    "lastPrice": 0.99,
+    "sentAt": "2026-12-02T12:55:29.394Z"
   }
 }
