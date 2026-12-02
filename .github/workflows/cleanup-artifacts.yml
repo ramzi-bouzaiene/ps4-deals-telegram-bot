@@ -26,13 +26,18 @@ jobs:
       - name: Disable all other workflows
         if: ${{ inputs.stop_workflows }}
         run: |
-          # Disable every active workflow except this one (re-enable later from the Actions tab).
+          # Disable every active workflow file except this one (re-enable later from the Actions tab).
+          # Only .github/workflows/* files can be disabled; GitHub-managed "dynamic/..." workflows
+          # (Pages, Dependabot, CodeQL default setup) return HTTP 422, so they are skipped.
           self=".github/workflows/cleanup-artifacts.yml"
           gh api --paginate "repos/$REPO/actions/workflows?per_page=100" \
-            -q ".workflows[] | select(.state == \"active\" and .path != \"$self\") | \"\(.id)\t\(.name)\"" |
+            -q ".workflows[] | select(.state == \"active\" and (.path | startswith(\".github/workflows/\")) and .path != \"$self\") | \"\(.id)\t\(.name)\"" |
           while IFS=$'\t' read -r id name; do
-            gh api -X PUT "repos/$REPO/actions/workflows/$id/disable" \
-              && echo "Disabled: $name" | tee -a "$GITHUB_STEP_SUMMARY"
+            if gh api -X PUT "repos/$REPO/actions/workflows/$id/disable" >/dev/null 2>&1; then
+              echo "Disabled: $name" | tee -a "$GITHUB_STEP_SUMMARY"
+            else
+              echo "Skipped (cannot disable): $name" | tee -a "$GITHUB_STEP_SUMMARY"
+            fi
           done
 
       - name: Cancel running and queued runs
@@ -42,7 +47,11 @@ jobs:
             gh api --paginate "repos/$REPO/actions/runs?status=$status&per_page=100" -q '.workflow_runs[].id'
           done | sort -u | while read -r id; do
             [ "$id" = "${{ github.run_id }}" ] && continue
-            gh api -X POST "repos/$REPO/actions/runs/$id/cancel" && echo "Cancelled run $id"
+            if gh api -X POST "repos/$REPO/actions/runs/$id/cancel" >/dev/null 2>&1; then
+              echo "Cancelled run $id"
+            else
+              echo "Could not cancel run $id (probably already finished)"
+            fi
           done
 
       - name: Delete all artifacts
