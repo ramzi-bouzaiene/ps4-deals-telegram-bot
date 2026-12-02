@@ -1,0 +1,68 @@
+name: Cleanup artifacts
+
+# Run manually from the Actions tab: "Cleanup artifacts" → "Run workflow".
+on:
+  workflow_dispatch:
+    inputs:
+      include_caches:
+        description: "Also delete all Actions caches (npm cache etc.)"
+        type: boolean
+        default: false
+      stop_workflows:
+        description: "Cancel running/queued runs and disable every other workflow"
+        type: boolean
+        default: true
+
+permissions:
+  actions: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      REPO: ${{ github.repository }}
+    steps:
+      - name: Disable all other workflows
+        if: ${{ inputs.stop_workflows }}
+        run: |
+          # Disable every active workflow except this one (re-enable later from the Actions tab).
+          self=".github/workflows/cleanup-artifacts.yml"
+          gh api --paginate "repos/$REPO/actions/workflows?per_page=100" \
+            -q ".workflows[] | select(.state == \"active\" and .path != \"$self\") | \"\(.id)\t\(.name)\"" |
+          while IFS=$'\t' read -r id name; do
+            gh api -X PUT "repos/$REPO/actions/workflows/$id/disable" \
+              && echo "Disabled: $name" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
+
+      - name: Cancel running and queued runs
+        if: ${{ inputs.stop_workflows }}
+        run: |
+          for status in in_progress queued waiting pending requested; do
+            gh api --paginate "repos/$REPO/actions/runs?status=$status&per_page=100" -q '.workflow_runs[].id'
+          done | sort -u | while read -r id; do
+            [ "$id" = "${{ github.run_id }}" ] && continue
+            gh api -X POST "repos/$REPO/actions/runs/$id/cancel" && echo "Cancelled run $id"
+          done
+
+      - name: Delete all artifacts
+        run: |
+          # Collect every ID first, then delete, so pagination isn't shifted by deletions.
+          ids=$(gh api --paginate "repos/$REPO/actions/artifacts?per_page=100" -q '.artifacts[].id')
+          count=0
+          for id in $ids; do
+            gh api -X DELETE "repos/$REPO/actions/artifacts/$id" && count=$((count+1))
+          done
+          echo "Deleted $count artifact(s)."
+          echo "Deleted **$count** artifact(s)." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Delete all caches
+        if: ${{ inputs.include_caches }}
+        run: |
+          ids=$(gh api --paginate "repos/$REPO/actions/caches?per_page=100" -q '.actions_caches[].id')
+          count=0
+          for id in $ids; do
+            gh api -X DELETE "repos/$REPO/actions/caches/$id" && count=$((count+1))
+          done
+          echo "Deleted $count cache(s)."
+          echo "Deleted **$count** cache(s)." >> "$GITHUB_STEP_SUMMARY"
